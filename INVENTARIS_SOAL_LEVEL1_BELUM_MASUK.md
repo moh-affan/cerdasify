@@ -346,6 +346,30 @@ Salinan lokal: `~/Downloads/LATIHAN SOAL MTK LEVEL 2 .pdf` (hasil pindai, 4 hala
 | FEXEL Mat L2 | 2, 3, 5, 6, 7, 8, 9, 17, 19, 24, 25 | opsi disesuaikan | Jawaban benar tidak ada di opsi (4.005; 199; 2.550 g; 13 : 12; 52,5 km/jam; 102; 625 cm²; 875 m; 71, 89, 109; A + B = 10; 81 + 121 = 202); satu pengecoh diganti jawaban benar |
 | FEXEL Mat L2 | 15 | opsi disesuaikan | Opsi 1.950–2.250 kuintal 10 kali terlalu besar; jawaban 215 kuintal, opsi diubah menjadi 195–225 kuintal |
 
+## Impor 23-11-2026: KMSI 2026 Final Provinsi Jawa Timur (Tipe B)
+
+Salinan lokal: `~/Downloads/SOAL TIPE B FINPROV JATIM KMSI 2026.pdf` (59 halaman, Matematika/Sains/Bahasa Inggris Level 1–4, tanpa kunci). Hanya Matematika Level 1–2 yang diimpor; semua kunci dihitung ulang dan gambar diambil dari gambar asli PDF (tanpa watermark).
+
+| Sumber | Paket | Soal |
+|---|---|---:|
+| `SOAL TIPE B FINPROV JATIM KMSI 2026.pdf` (Matematika Level 1, hlm. 1–4) | pkg_kmsi_2026_mtk_prov_1 | 35 |
+| 〃 (Matematika Level 2, hlm. 5–9) | pkg_kmsi_2026_mtk_prov_2 | 35 |
+
+Naskah menulis "Kosong = −1"; di paket dipakai `emptyScore: 0` karena aturan bank soal melarang skor kosong negatif.
+
+### Soal yang diubah
+
+| Naskah | No. | Tindakan | Alasan |
+|---|---:|---|---|
+| KMSI 2026 Mat L1 | 4 | pengecoh diganti | Opsi "≠" juga benar untuk 31 … 27; diganti "≤" |
+| KMSI 2026 Mat L1 | 13 | redaksi | "Skor maksimal yang paling mungkin" → "skor yang diperoleh" (skornya sudah pasti 74) |
+| KMSI 2026 Mat L1 | 26 | redaksi | Ditambah "(siang/sore hari)" agar pukul 5 dibaca 17.00 |
+| KMSI 2026 Mat L2 | 3 | redaksi | Naskah menulis "tujuh hari" padahal diagram hanya enam hari |
+| KMSI 2026 Mat L2 | 13 | redaksi | Sama seperti L1 no. 13 |
+| KMSI 2026 Mat L2 | 20 | redaksi | Penulisan bilangan berulang diperjelas: 6 diikuti "5437" sebanyak 9 kali (tafsiran lain tidak punya jawaban di opsi) |
+| KMSI 2026 Mat L2 | 25 | redaksi | Diperjelas: setengah usia Paman Ali *pada saat itu* |
+| KMSI 2026 Mat L2 | 30 | redaksi | Ditambah: perjalanan pulang juga 15 menit (tanpa itu tidak ada opsi yang benar) |
+
 ## Duplikat (tidak dihitung)
 
 | Berkas | Mapel | Keterangan |

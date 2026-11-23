@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q01",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan diagram turus berikut!\n\nJenis makanan yang paling sedikit disukai siswa adalah …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_turus.png",
+    "explanation": "Hitung turusnya: Pecel = 3, Rawon = 1, Sop ayam = 5, Soto = 6. Yang paling sedikit adalah **Rawon** (1 siswa).",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q01_opt_a",
+        "label": "A",
+        "content": "Sop ayam",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q01_opt_b",
+        "label": "B",
+        "content": "Soto",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q01_opt_c",
+        "label": "C",
+        "content": "Rawon",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q01_opt_d",
+        "label": "D",
+        "content": "Pecel",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q02",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Rosa melihat jam dinding pada gambar saat langit masih gelap. Jam itu menunjukkan pukul …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_jam3.png",
+    "explanation": "Jarum pendek menunjuk angka 3 dan jarum panjang menunjuk angka 12, jadi pukul 3 tepat. Langit masih gelap berarti dini hari, yaitu pukul **03.00** (pukul 15.00 adalah sore hari yang masih terang).",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q02_opt_a",
+        "label": "A",
+        "content": "03.00",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q02_opt_b",
+        "label": "B",
+        "content": "15.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q02_opt_c",
+        "label": "C",
+        "content": "02.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q02_opt_d",
+        "label": "D",
+        "content": "14.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q03",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan bilangan-bilangan berikut!\n\n49, 42, 45, 39, 35, 40, 26, 32\n\nUrutan bilangan dari yang terbesar adalah …",
+    "imageUrl": null,
+    "explanation": "Urutkan dari yang terbesar: 49, 45, 42, 40, 39, 35, 32, 26.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q03_opt_a",
+        "label": "A",
+        "content": "49, 45, 42, 40, 39, 35, 32, 26",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q03_opt_b",
+        "label": "B",
+        "content": "45, 42, 49, 40, 39, 32, 35, 26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q03_opt_c",
+        "label": "C",
+        "content": "42, 45, 49, 40, 35, 32, 36, 39",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q03_opt_d",
+        "label": "D",
+        "content": "42, 49, 45, 35, 40, 36, 32, 39",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q04",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan bilangan berikut!\n\n31 … 27\n\nTanda pembanding yang tepat untuk mengisi titik-titik adalah …",
+    "imageUrl": null,
+    "explanation": "31 lebih besar daripada 27, jadi tanda yang tepat adalah $31 > 27$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q04_opt_a",
+        "label": "A",
+        "content": "$>$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q04_opt_b",
+        "label": "B",
+        "content": "$<$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q04_opt_c",
+        "label": "C",
+        "content": "$=$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q04_opt_d",
+        "label": "D",
+        "content": "$\\le$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q05",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan gambar berikut!\n\nNilai $a$ adalah …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_diagram_a.png",
+    "explanation": "Dua bilangan di kiri dijumlahkan menjadi bilangan di kanan: $a + 22 = 37$, sehingga $a = 37 - 22 = 15$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q05_opt_a",
+        "label": "A",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q05_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q05_opt_c",
+        "label": "C",
+        "content": "13",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q05_opt_d",
+        "label": "D",
+        "content": "59",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q06",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Jika berat sebuah semangka sama dengan 4 buah manggis, maka berat 4 semangka sama dengan … manggis.",
+    "imageUrl": null,
+    "explanation": "1 semangka = 4 manggis, maka 4 semangka = $4 \\times 4 = 16$ manggis.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q06_opt_a",
+        "label": "A",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q06_opt_b",
+        "label": "B",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q06_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q06_opt_d",
+        "label": "D",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q07",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola bintang berikut!\n\nPada pola ke-10 terdapat bintang sebanyak …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_pola_bintang.png",
+    "explanation": "Pola ke-$n$ terdiri dari baris berisi 1, 2, …, $n$ bintang: 1, 3, 6, 10, … Pola ke-10 = $1 + 2 + \\dots + 10 = 55$ bintang.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q07_opt_a",
+        "label": "A",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q07_opt_b",
+        "label": "B",
+        "content": "45",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q07_opt_c",
+        "label": "C",
+        "content": "50",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q07_opt_d",
+        "label": "D",
+        "content": "55",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q08",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Umur Erin enam tahun yang lalu adalah 9 tahun, sedangkan umur Rosa lima tahun yang akan datang adalah 13 tahun. Jumlah umur Erin dan Rosa dua tahun yang akan datang adalah … tahun.",
+    "imageUrl": null,
+    "explanation": "Umur Erin sekarang $9 + 6 = 15$, umur Rosa sekarang $13 - 5 = 8$. Dua tahun lagi: $17 + 10 = 27$ tahun.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q08_opt_a",
+        "label": "A",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q08_opt_b",
+        "label": "B",
+        "content": "27",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q08_opt_c",
+        "label": "C",
+        "content": "23",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q08_opt_d",
+        "label": "D",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q09",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Halaman X dan halaman Y adalah dua halaman yang berhadapan dalam sebuah buku. Jika jumlah kedua halaman tersebut adalah 33, maka halaman X adalah …",
+    "imageUrl": null,
+    "explanation": "Halaman yang berhadapan nomornya berurutan. Dua bilangan berurutan berjumlah 33 adalah 16 dan 17. Di antara pilihan, yang mungkin hanya **16**.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q09_opt_a",
+        "label": "A",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q09_opt_b",
+        "label": "B",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q09_opt_c",
+        "label": "C",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q09_opt_d",
+        "label": "D",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q10",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Pada ulangan matematika pertama Hanik memperoleh nilai 89. Nilai ulangan matematika keduanya lebih kecil 13 poin dari nilai ulangan pertama. Nilai ulangan matematika kedua Hanik adalah …",
+    "imageUrl": null,
+    "explanation": "$89 - 13 = 76$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q10_opt_a",
+        "label": "A",
+        "content": "77",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q10_opt_b",
+        "label": "B",
+        "content": "76",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q10_opt_c",
+        "label": "C",
+        "content": "66",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q10_opt_d",
+        "label": "D",
+        "content": "67",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q11",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah bilangan misteri adalah bilangan tiga digit yang hasil kali digit-digitnya sama dengan hasil penjumlahan digit-digitnya. Salah satu bilangan misteri di bawah ini adalah …",
+    "imageUrl": null,
+    "explanation": "Periksa tiap pilihan: 121 → $1\\times2\\times1 = 2$, $1+2+1 = 4$ ✗; 123 → $1\\times2\\times3 = 6$, $1+2+3 = 6$ ✓; 234 → 24 dan 9 ✗; 911 → 9 dan 11 ✗.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q11_opt_a",
+        "label": "A",
+        "content": "121",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q11_opt_b",
+        "label": "B",
+        "content": "123",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q11_opt_c",
+        "label": "C",
+        "content": "234",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q11_opt_d",
+        "label": "D",
+        "content": "911",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q12",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Senja diberi uang saku oleh ayahnya. Sepertiganya ia gunakan untuk bersedekah di kotak amal masjid. Jika uang Senja tersisa Rp15.000, maka uang saku Senja mula-mula adalah …",
+    "imageUrl": null,
+    "explanation": "Sisa uang = $1 - \\frac13 = \\frac23$ bagian = Rp15.000, sehingga $\\frac13$ bagian = Rp7.500 dan uang mula-mula = $3 \\times 7.500 = $ Rp22.500.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q12_opt_a",
+        "label": "A",
+        "content": "Rp20.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q12_opt_b",
+        "label": "B",
+        "content": "Rp21.500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q12_opt_c",
+        "label": "C",
+        "content": "Rp22.500",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q12_opt_d",
+        "label": "D",
+        "content": "Rp25.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q13",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Pada sebuah olimpiade matematika yang terdiri dari 25 soal dibuat aturan: jawaban benar mendapat skor 4, salah mendapat skor $-1$, dan tidak dijawab mendapat skor 0. Zaki menjawab benar 19 soal dan salah 2 soal, sedangkan sisanya tidak dijawab. Skor yang diperoleh Zaki adalah …",
+    "imageUrl": null,
+    "explanation": "Tidak dijawab $= 25 - 19 - 2 = 4$ soal. Skor $= 19 \\times 4 + 2 \\times (-1) + 4 \\times 0 = 76 - 2 = 74$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q13_opt_a",
+        "label": "A",
+        "content": "72",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q13_opt_b",
+        "label": "B",
+        "content": "74",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q13_opt_c",
+        "label": "C",
+        "content": "80",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q13_opt_d",
+        "label": "D",
+        "content": "82",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q14",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Vadya mengecat dinding papan yang panjangnya 75 dm dan lebarnya 32 dm. Setiap 1 kg cat cukup untuk mengecat dinding seluas 4 m². Untuk mengecat seluruh dinding diperlukan cat sebanyak … kg.",
+    "imageUrl": null,
+    "explanation": "75 dm = 7,5 m dan 32 dm = 3,2 m. Luas dinding $= 7{,}5 \\times 3{,}2 = 24$ m². Cat yang diperlukan $= 24 : 4 = 6$ kg.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q14_opt_a",
+        "label": "A",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q14_opt_b",
+        "label": "B",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q14_opt_c",
+        "label": "C",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q14_opt_d",
+        "label": "D",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q15",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Lantai kamar kerja Pak Ali berbentuk persegi panjang dengan panjang 264 cm dan lebar 168 cm akan ditutupi seluruhnya dengan ubin keramik persegi yang identik. Jika tidak boleh ada ubin yang dipotong, panjang sisi ubin terbesar yang mungkin dipakai adalah … cm.",
+    "imageUrl": null,
+    "explanation": "Sisi ubin harus membagi habis 264 dan 168, dan yang terbesar adalah FPB-nya. $264 = 2^3 \\times 3 \\times 11$, $168 = 2^3 \\times 3 \\times 7$, sehingga FPB $= 2^3 \\times 3 = 24$ cm.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q15_opt_a",
+        "label": "A",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q15_opt_b",
+        "label": "B",
+        "content": "27",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q15_opt_c",
+        "label": "C",
+        "content": "29",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q15_opt_d",
+        "label": "D",
+        "content": "32",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q16",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Diketahui $A \\times B \\times C = 105$, $B + C = 12$, dan $A + C = 10$, dengan $A$, $B$, dan $C$ bilangan prima. Nilai $A + B + C$ adalah …",
+    "imageUrl": null,
+    "explanation": "$105 = 3 \\times 5 \\times 7$, jadi $A, B, C$ adalah 3, 5, 7 dalam suatu urutan. $B + C = 12$ berarti $\\{B, C\\} = \\{5, 7\\}$, dan $A + C = 10$ berarti $\\{A, C\\} = \\{3, 7\\}$. Maka $C = 7$, $B = 5$, $A = 3$, dan $A + B + C = 15$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q16_opt_a",
+        "label": "A",
+        "content": "13",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q16_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q16_opt_c",
+        "label": "C",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q16_opt_d",
+        "label": "D",
+        "content": "19",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q17",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan gambar berikut (berlaku untuk soal ini dan soal berikutnya)!\n\nDiketahui berat 1 buku Heni sama dengan berat 10 pensil (setara 500 gram) dan berat 1 buah melon sama dengan berat 8 buah apel (setara 2 kg). Jumlah total berat 4 buku dan 5 buah melon adalah … kg.",
+    "imageUrl": "/uploads/kmsi26_prov_m1_timbangan.png",
+    "explanation": "1 buku = 500 g, maka 4 buku = 2.000 g = 2 kg. 1 melon = 2 kg, maka 5 melon = 10 kg. Total $= 2 + 10 = 12$ kg.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q17_opt_a",
+        "label": "A",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q17_opt_b",
+        "label": "B",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q17_opt_c",
+        "label": "C",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q17_opt_d",
+        "label": "D",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q18",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Perhatikan gambar berikut (sama dengan soal sebelumnya)!\n\nDiketahui berat 1 buku Heni sama dengan berat 10 pensil (setara 500 gram) dan berat 1 buah melon sama dengan berat 8 buah apel (setara 2 kg). Selisih berat 20 buah apel dengan 20 pensil adalah … kg.",
+    "imageUrl": "/uploads/kmsi26_prov_m1_timbangan.png",
+    "explanation": "1 pensil $= 500 : 10 = 50$ g, jadi 20 pensil = 1.000 g = 1 kg. 1 apel $= 2.000 : 8 = 250$ g, jadi 20 apel = 5.000 g = 5 kg. Selisihnya $5 - 1 = 4$ kg.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q18_opt_a",
+        "label": "A",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q18_opt_b",
+        "label": "B",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q18_opt_c",
+        "label": "C",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q18_opt_d",
+        "label": "D",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q19",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Berikut adalah contoh benda yang sering kamu lihat dan berguna dalam kehidupan sehari-hari.\n\nDasar pola bangun datar benda-benda di atas berbentuk …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_roda.png",
+    "explanation": "Roda sepeda, ban, velg, dan kincir semuanya berbentuk bulat, yaitu **lingkaran**.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q19_opt_a",
+        "label": "A",
+        "content": "Segitiga",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q19_opt_b",
+        "label": "B",
+        "content": "Segiempat",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q19_opt_c",
+        "label": "C",
+        "content": "Lingkaran",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q19_opt_d",
+        "label": "D",
+        "content": "Segi-$n$ beraturan",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q20",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah bak mandi jika diisi penuh dapat memuat 180 liter air. Untuk mengisinya diperlukan 25 ember identik. Isi satu ember adalah … liter.",
+    "imageUrl": null,
+    "explanation": "$180 : 25 = 7{,}2$ liter.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q20_opt_a",
+        "label": "A",
+        "content": "6,5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q20_opt_b",
+        "label": "B",
+        "content": "6,75",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q20_opt_c",
+        "label": "C",
+        "content": "7,2",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q20_opt_d",
+        "label": "D",
+        "content": "7,5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q21",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "$8 - 3 + 7 - 2 + 6 - 1 = \\dots$",
+    "imageUrl": null,
+    "explanation": "Hitung dari kiri: $8 - 3 = 5$, $5 + 7 = 12$, $12 - 2 = 10$, $10 + 6 = 16$, $16 - 1 = 15$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q21_opt_a",
+        "label": "A",
+        "content": "13",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q21_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q21_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q21_opt_d",
+        "label": "D",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q22",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Karina membawa uang saku ke sekolah. Ia membeli susu seharga Rp4.000,00 dan donat seharga Rp3.000,00. Sisa uang Karina sekarang Rp13.000,00. Uang saku Karina mula-mula adalah …",
+    "imageUrl": null,
+    "explanation": "Uang mula-mula = sisa + belanja $= 13.000 + 4.000 + 3.000 = $ Rp20.000,00.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q22_opt_a",
+        "label": "A",
+        "content": "Rp17.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q22_opt_b",
+        "label": "B",
+        "content": "Rp19.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q22_opt_c",
+        "label": "C",
+        "content": "Rp20.000,00",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q22_opt_d",
+        "label": "D",
+        "content": "Rp21.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q23",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Ibu memiliki telur seperti pada gambar berikut. Jika Ibu menggunakan 8 telur untuk membuat kue, maka telur yang tersisa adalah … butir.",
+    "imageUrl": "/uploads/kmsi26_prov_m1_telur.png",
+    "explanation": "Ada 2 baris berisi 10 telur, jadi $2 \\times 10 = 20$ telur. Sisa $= 20 - 8 = 12$ butir.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q23_opt_a",
+        "label": "A",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q23_opt_b",
+        "label": "B",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q23_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q23_opt_d",
+        "label": "D",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q24",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Hari ini adalah hari Jumat. Dua hari sebelum kemarin adalah hari …",
+    "imageUrl": null,
+    "explanation": "Kemarin adalah Kamis. Dua hari sebelum Kamis adalah **Selasa**.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q24_opt_a",
+        "label": "A",
+        "content": "Minggu",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q24_opt_b",
+        "label": "B",
+        "content": "Senin",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q24_opt_c",
+        "label": "C",
+        "content": "Selasa",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q24_opt_d",
+        "label": "D",
+        "content": "Rabu",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q25",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jumlah dua bilangan berikutnya dari pola bilangan 3, 6, 9, 12, … adalah …",
+    "imageUrl": null,
+    "explanation": "Pola bertambah 3: bilangan berikutnya 15 dan 18. Jumlahnya $15 + 18 = 33$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q25_opt_a",
+        "label": "A",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q25_opt_b",
+        "label": "B",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q25_opt_c",
+        "label": "C",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q25_opt_d",
+        "label": "D",
+        "content": "33",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q26",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Enggar belajar selama 3 jam. Jika Enggar selesai tepat pada waktu yang ditunjukkan oleh jam pada gambar (siang/sore hari), maka Enggar mulai belajar pada pukul …",
+    "imageUrl": "/uploads/kmsi26_prov_m1_jam5.png",
+    "explanation": "Jam menunjukkan pukul 5 tepat, yaitu pukul 17.00 (sore). Mulai belajar 3 jam sebelumnya: $17.00 - 3$ jam = pukul **14.00**.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q26_opt_a",
+        "label": "A",
+        "content": "13.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q26_opt_b",
+        "label": "B",
+        "content": "14.00",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q26_opt_c",
+        "label": "C",
+        "content": "15.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q26_opt_d",
+        "label": "D",
+        "content": "16.00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q27",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Diketahui:\n\n$$\n\\begin{aligned}\n\\boxtimes + \\boxtimes + \\boxtimes &= 24 \\\\\n\\otimes + \\otimes - 3 &= 17 \\\\\n\\oplus \\times \\oplus + 1 &= 50\n\\end{aligned}\n$$\n\nNilai $\\boxtimes + \\otimes - \\oplus$ adalah …",
+    "imageUrl": null,
+    "explanation": "$3 \\times \\boxtimes = 24 \\Rightarrow \\boxtimes = 8$. $2 \\times \\otimes = 20 \\Rightarrow \\otimes = 10$. $\\oplus \\times \\oplus = 49 \\Rightarrow \\oplus = 7$. Jadi $8 + 10 - 7 = 11$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q27_opt_a",
+        "label": "A",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q27_opt_b",
+        "label": "B",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q27_opt_c",
+        "label": "C",
+        "content": "13",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q27_opt_d",
+        "label": "D",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q28",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Di sebuah kandang terdapat 4 ekor kambing dan 5 ekor ayam. Jumlah seluruh kaki hewan di kandang itu adalah …",
+    "imageUrl": null,
+    "explanation": "Kambing berkaki 4 dan ayam berkaki 2: $4 \\times 4 + 5 \\times 2 = 16 + 10 = 26$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q28_opt_a",
+        "label": "A",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q28_opt_b",
+        "label": "B",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q28_opt_c",
+        "label": "C",
+        "content": "22",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q28_opt_d",
+        "label": "D",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q29",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Amel memiliki 3 lembar uang Rp10.000,00 dan 2 lembar uang Rp5.000,00. Jumlah uang yang Amel miliki adalah …",
+    "imageUrl": null,
+    "explanation": "$3 \\times 10.000 + 2 \\times 5.000 = 30.000 + 10.000 = $ Rp40.000,00.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q29_opt_a",
+        "label": "A",
+        "content": "Rp50.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q29_opt_b",
+        "label": "B",
+        "content": "Rp30.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q29_opt_c",
+        "label": "C",
+        "content": "Rp40.000,00",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q29_opt_d",
+        "label": "D",
+        "content": "Rp20.000,00",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q30",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Lima tahun yang lalu usia Aziza 4 tahun. Usia Aziza tahun depan adalah … tahun.",
+    "imageUrl": null,
+    "explanation": "Usia sekarang $4 + 5 = 9$ tahun, tahun depan $9 + 1 = 10$ tahun.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q30_opt_a",
+        "label": "A",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q30_opt_b",
+        "label": "B",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q30_opt_c",
+        "label": "C",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q30_opt_d",
+        "label": "D",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q31",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Umur Salsa sekarang 4 kali umur Munir. Jumlah umur mereka 4 tahun yang lalu adalah 47 tahun. Selisih umur mereka 4 tahun yang akan datang adalah … tahun.",
+    "imageUrl": null,
+    "explanation": "Misal umur Munir $= m$, Salsa $= 4m$. Empat tahun lalu: $(4m - 4) + (m - 4) = 47 \\Rightarrow 5m = 55 \\Rightarrow m = 11$, Salsa 44 tahun. Selisih umur selalu tetap: $44 - 11 = 33$ tahun.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q31_opt_a",
+        "label": "A",
+        "content": "31",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q31_opt_b",
+        "label": "B",
+        "content": "33",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q31_opt_c",
+        "label": "C",
+        "content": "41",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q31_opt_d",
+        "label": "D",
+        "content": "44",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q32",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Lambang bilangan untuk \"seribu seratus sebelas\" adalah …",
+    "imageUrl": null,
+    "explanation": "Seribu = 1.000, seratus = 100, sebelas = 11. $1.000 + 100 + 11 = 1.111$.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q32_opt_a",
+        "label": "A",
+        "content": "1234",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q32_opt_b",
+        "label": "B",
+        "content": "1231",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q32_opt_c",
+        "label": "C",
+        "content": "1133",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q32_opt_d",
+        "label": "D",
+        "content": "1111",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q33",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Terdapat 26 anak dalam sebuah pesta. Setiap anak laki-laki memegang 3 balon dan setiap anak perempuan memegang 2 balon. Jika jumlah balon ada 67, banyak anak perempuan adalah …",
+    "imageUrl": null,
+    "explanation": "Andaikan semua 26 anak memegang 2 balon: $26 \\times 2 = 52$ balon. Kelebihan $67 - 52 = 15$ balon berasal dari anak laki-laki (masing-masing 1 balon lebih), jadi ada 15 anak laki-laki dan $26 - 15 = 11$ anak perempuan.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q33_opt_a",
+        "label": "A",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q33_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q33_opt_c",
+        "label": "C",
+        "content": "22",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q33_opt_d",
+        "label": "D",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q34",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Uang 7 lembar Rp10.000 dapat ditukar dengan … lembar Rp2.000.",
+    "imageUrl": null,
+    "explanation": "$7 \\times 10.000 = 70.000$, dan $70.000 : 2.000 = 35$ lembar.",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q34_opt_a",
+        "label": "A",
+        "content": "34",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q34_opt_b",
+        "label": "B",
+        "content": "35",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q34_opt_c",
+        "label": "C",
+        "content": "36",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q34_opt_d",
+        "label": "D",
+        "content": "37",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_prov_1_q35",
+    "topicId": "top_kmsi_2026_mtk_prov_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jika $2026 + m^2 = 2107$, maka nilai $m$ adalah …",
+    "imageUrl": null,
+    "explanation": "$m^2 = 2107 - 2026 = 81$, sehingga $m = 9$ (karena $9 \\times 9 = 81$).",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q35_opt_a",
+        "label": "A",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q35_opt_b",
+        "label": "B",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q35_opt_c",
+        "label": "C",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_prov_1_q35_opt_d",
+        "label": "D",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]
