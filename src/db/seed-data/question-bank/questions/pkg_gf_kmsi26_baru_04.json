@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q01",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Kita menuliskan angka $0$ atau $1$ ke dalam setiap kotak pada papan berukuran $6 \\times 6$ sehingga setiap petak berukuran $2 \\times 2$ memuat tepat $3$ angka yang sama. Berapakah jumlah terbesar yang mungkin dari semua angka pada papan tersebut?",
+    "imageUrl": null,
+    "explanation": "Papan $6 \\times 6$ memiliki $3 \\times 3 = 9$ petak berukuran $2 \\times 2$ yang saling terpisah (tidak bertumpuk). Setiap petak $2 \\times 2$ wajib memuat minimal satu angka $0$, sehingga paling sedikit ada $9$ angka $0$. Dengan meletakkan angka $0$ pada posisi baris genap dan kolom genap, setiap petak $2 \\times 2$ memuat tepat satu $0$ dan tiga $1$. Maka jumlah maksimum angka $1$ adalah $6 \\times 6 - 9 = 27$.\n\nKunci Jawaban: **D (27)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q01_opt_a",
+        "label": "A",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q01_opt_b",
+        "label": "B",
+        "content": "36",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q01_opt_c",
+        "label": "C",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q01_opt_d",
+        "label": "D",
+        "content": "27",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q02",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Complete the statement by writing a decimal in the box:\n\n$$542 \\div 10^4 = \\square \\times 100$$",
+    "imageUrl": null,
+    "explanation": "Hitung ruas kiri: $542 \\div 10^4 = 0,0542$. Karena $0,0542 = \\square \\times 100$, bagi kedua ruas dengan $100$ sehingga $\\square = 0,0542 \\div 100 = 0,000542$.\n\nKunci Jawaban: **A (0,000542)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q02_opt_a",
+        "label": "A",
+        "content": "0,000542",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q02_opt_b",
+        "label": "B",
+        "content": "0,0542",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q02_opt_c",
+        "label": "C",
+        "content": "0,00542",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q02_opt_d",
+        "label": "D",
+        "content": "0,542",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q03",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Complete the statement by writing a fraction in the box:\n\n$$5 \\times \\frac{7}{13} \\times 12 = 30 \\times \\square$$",
+    "imageUrl": null,
+    "explanation": "Hitung $5 \\times 12 = 60$. Karena $60 = 30 \\times 2$, maka:\n$$30 \\times \\left(2 \\times \\frac{7}{13}\\right) = 30 \\times \\frac{14}{13}$$\nJadi pecahan di dalam kotak adalah $\\frac{14}{13}$.\n\nKunci Jawaban: **C ($\\frac{14}{13}$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q03_opt_a",
+        "label": "A",
+        "content": "$\\frac{7}{13}$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q03_opt_b",
+        "label": "B",
+        "content": "$\\frac{14}{26}$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q03_opt_c",
+        "label": "C",
+        "content": "$\\frac{14}{13}$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q03_opt_d",
+        "label": "D",
+        "content": "$\\frac{16}{13}$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q04",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Sebuah kotak balok berukuran panjang $5$ kubus satuan, lebar $4$ kubus satuan, dan tinggi $5$ kubus satuan sebagian sudah terisi kubus satuan: lapisan ke-1 (dari bawah) berisi $11$ kubus, lapisan ke-2 (dari bawah) berisi $7$ kubus, lapisan ke-3 (dari bawah) berisi $4$ kubus, lapisan ke-4 (dari bawah) berisi $2$ kubus, lapisan ke-5 (dari bawah) berisi $1$ kubus. Berapa banyak kubus satuan tambahan yang diperlukan untuk memenuhi seluruh kotak tersebut?",
+    "imageUrl": null,
+    "explanation": "Kapasitas penuh kotak $= 5 \\times 4 \\times 5 = 100$ kubus satuan.\nBanyak kubus yang sudah ada $= 11 + 7 + 4 + 2 + 1 = 25$ kubus satuan.\nJadi banyak kubus tambahan yang diperlukan $= 100 - 25 = 75$ kubus satuan.\n\nKunci Jawaban: **B (75)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q04_opt_a",
+        "label": "A",
+        "content": "77",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q04_opt_b",
+        "label": "B",
+        "content": "75",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q04_opt_c",
+        "label": "C",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q04_opt_d",
+        "label": "D",
+        "content": "74",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q05",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jumlah dari $50\\%$ dari $2026$ dan $2026\\%$ dari $50$ adalah …",
+    "imageUrl": null,
+    "explanation": "Karena $a\\%$ dari $b$ sama dengan $b\\%$ dari $a$:\n- $50\\% \\times 2026 = \\frac{50 \\times 2026}{100} = 1013$\n- $2026\\% \\times 50 = 1013$\n\nJumlah keduanya $= 1013 + 1013 = 2026$.\n\nKunci Jawaban: **C (2026)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q05_opt_a",
+        "label": "A",
+        "content": "1013",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q05_opt_b",
+        "label": "B",
+        "content": "2016",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q05_opt_c",
+        "label": "C",
+        "content": "2026",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q05_opt_d",
+        "label": "D",
+        "content": "2036",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q06",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Hasil dari $7 \\times 0 + 6 \\times 4$ adalah …",
+    "imageUrl": null,
+    "explanation": "Kerjakan perkalian lebih dahulu:\n$$7 \\times 0 + 6 \\times 4 = 0 + 24 = 24$$\n\nKunci Jawaban: **C (24)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q06_opt_a",
+        "label": "A",
+        "content": "0",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q06_opt_b",
+        "label": "B",
+        "content": "31",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q06_opt_c",
+        "label": "C",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q06_opt_d",
+        "label": "D",
+        "content": "52",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q07",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Suku berikutnya dari pola $3, 4, 7, 11, 18, \\dots$ adalah …",
+    "imageUrl": null,
+    "explanation": "Pola Fibonacci: $11 + 18 = 29$.\n\nKunci Jawaban: **B (29)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q07_opt_a",
+        "label": "A",
+        "content": "27",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q07_opt_b",
+        "label": "B",
+        "content": "29",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q07_opt_c",
+        "label": "C",
+        "content": "31",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q07_opt_d",
+        "label": "D",
+        "content": "28",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q08",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Nilai $A$ dari perhitungan berikut $9 \\times A = 5 \\times 12 + 4 \\times 12$ adalah …",
+    "imageUrl": null,
+    "explanation": "Gunakan sifat distributif:\n$$5 \\times 12 + 4 \\times 12 = (5 + 4) \\times 12 = 9 \\times 12$$\nMaka $9 \\times A = 9 \\times 12 \\implies A = 12$.\n\nKunci Jawaban: **A (12)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q08_opt_a",
+        "label": "A",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q08_opt_b",
+        "label": "B",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q08_opt_c",
+        "label": "C",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q08_opt_d",
+        "label": "D",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q09",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Di antara pilihan berikut, bangun datar yang tidak memiliki titik sudut adalah …",
+    "imageUrl": null,
+    "explanation": "Lingkaran dibatasi satu garis lengkung tertutup sehingga tidak memiliki titik sudut.\n\nKunci Jawaban: **D (Lingkaran)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q09_opt_a",
+        "label": "A",
+        "content": "Segitiga",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q09_opt_b",
+        "label": "B",
+        "content": "Belah ketupat",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q09_opt_c",
+        "label": "C",
+        "content": "Persegi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q09_opt_d",
+        "label": "D",
+        "content": "Lingkaran",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q10",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Berapakah hasil dari $1\\text{ gross} + 5\\text{ lusin} + 16\\text{ buah} = \\dots\\text{ buah}$?",
+    "imageUrl": null,
+    "explanation": "Konversi satuan ($1\\text{ gross} = 144$, $1\\text{ lusin} = 12$, $1\\text{ kodi} = 20$):\n$$144 + 60 + 16 = 220\\text{ buah}$$\n\nKunci Jawaban: **C (220)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q10_opt_a",
+        "label": "A",
+        "content": "200",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q10_opt_b",
+        "label": "B",
+        "content": "232",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q10_opt_c",
+        "label": "C",
+        "content": "220",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q10_opt_d",
+        "label": "D",
+        "content": "208",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q11",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jumlah usia dari $11$ anak adalah $198$ tahun. Maka jumlah usia mereka $9$ tahun yang akan datang adalah … tahun.",
+    "imageUrl": null,
+    "explanation": "Setiap anak bertambah $9$ tahun, sehingga total pertambahan usia untuk $11$ anak adalah $11 \\times 9 = 99$ tahun.\nJumlah usia $9$ tahun lagi $= 198 + 99 = 297$ tahun.\n\nKunci Jawaban: **B (297)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q11_opt_a",
+        "label": "A",
+        "content": "286",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q11_opt_b",
+        "label": "B",
+        "content": "297",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q11_opt_c",
+        "label": "C",
+        "content": "306",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q11_opt_d",
+        "label": "D",
+        "content": "207",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q12",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jika hasil kali tiga bilangan bulat positif adalah $2028$, maka hasil penjumlahan maksimum dari ketiga bilangan tersebut adalah …",
+    "imageUrl": null,
+    "explanation": "Agar jumlah tiga bilangan bulat positif dengan hasil kali tetap ($2028$) sebesar mungkin, pilih dua bilangan sekecil mungkin yaitu $1$ dan $1$, serta bilangan ketiga $2028$:\n$$1 \\times 1 \\times 2028 = 2028 \\implies 1 + 1 + 2028 = 2030$$\n\nKunci Jawaban: **B (2030)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q12_opt_a",
+        "label": "A",
+        "content": "2031",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q12_opt_b",
+        "label": "B",
+        "content": "2030",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q12_opt_c",
+        "label": "C",
+        "content": "2029",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q12_opt_d",
+        "label": "D",
+        "content": "2028",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q13",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Beberapa persegi panjang kongruen disusun bersinggungan pada sisi pendeknya. Susunan $2$ persegi panjang ($1$ sisi bersinggungan) memiliki keliling $52$ cm, sedangkan susunan $3$ persegi panjang ($2$ sisi bersinggungan) memiliki keliling $74$ cm. Berapakah keliling $1$ persegi panjang tersebut?",
+    "imageUrl": null,
+    "explanation": "Misalkan keliling $1$ persegi panjang adalah $K$ dan panjang sisi yang bersinggungan adalah $s$:\n- $2$ persegi panjang: $2K - 2s = 52$\n- $3$ persegi panjang: $3K - 4s = 74$\n\nKalikan persamaan pertama dengan $2$: $4K - 4s = 104$.\nKurangkan dengan persamaan kedua: $(4K - 4s) - (3K - 4s) = 104 - 74 \\implies K = 30$ cm.\n\nKunci Jawaban: **A (30 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q13_opt_a",
+        "label": "A",
+        "content": "30 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q13_opt_b",
+        "label": "B",
+        "content": "32 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q13_opt_c",
+        "label": "C",
+        "content": "28 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q13_opt_d",
+        "label": "D",
+        "content": "22 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q14",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Banyak pengunjung sebuah perpustakaan meningkat $50\\%$ dari bulan September ke Oktober, kemudian turun $20\\%$ dari Oktober ke November, lalu meningkat $25\\%$ dari November ke Desember. Berapa persentase kenaikan pengunjung dari September ke Desember?",
+    "imageUrl": null,
+    "explanation": "Misalkan pengunjung bulan September $= 100$:\n- Oktober (naik $50\\%$): $100 \\times 1,5 = 150$\n- November (turun $20\\%$): $150 \\times 0,8 = 120$\n- Desember (naik $25\\%$): $120 \\times 1,25 = 150$\n\nKenaikan dari September ke Desember $= 150 - 100 = 50\\%$.\n\nKunci Jawaban: **C (50%)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q14_opt_a",
+        "label": "A",
+        "content": "55%",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q14_opt_b",
+        "label": "B",
+        "content": "65%",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q14_opt_c",
+        "label": "C",
+        "content": "50%",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q14_opt_d",
+        "label": "D",
+        "content": "44%",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q15",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Pada persegi dengan sisi $20$ cm dibuat setengah lingkaran (diameter $20$ cm) dan juring seperdelapan lingkaran (jari-jari $20$ cm) yang saling beririsan di daerah putih $P$. Selisih luas kedua daerah arsir di luar $P$ adalah … $\\text{cm}^2$.",
+    "imageUrl": null,
+    "explanation": "Misalkan luas daerah irisan (putih) adalah $P$. Maka:\n- Daerah arsir pertama $= 50 - P$\n- Daerah arsir kedua $= 50 - P$\n\nSelisih keduanya $= (50 - P) - (50 - P) = 50 - 50 = 0\\text{ cm}^2$.\n\nKunci Jawaban: **B (0)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q15_opt_a",
+        "label": "A",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q15_opt_b",
+        "label": "B",
+        "content": "0",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q15_opt_c",
+        "label": "C",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q15_opt_d",
+        "label": "D",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q16",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Jika $18 \\times 24 = 18 \\times \\oplus - 18 \\times 4$, maka nilai $\\oplus$ adalah …",
+    "imageUrl": null,
+    "explanation": "Kelompokkan faktor $18$ di ruas kanan:\n$$18 \\times 24 = 18 \\times (\\oplus - 4)$$\nMaka $24 = \\oplus - 4 \\implies \\oplus = 24 + 4 = 28$.\n\nKunci Jawaban: **A (28)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q16_opt_a",
+        "label": "A",
+        "content": "28",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q16_opt_b",
+        "label": "B",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q16_opt_c",
+        "label": "C",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q16_opt_d",
+        "label": "D",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q17",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Raka membeli sebuah alat tulis seharga Rp17.500,- dan membayar dengan selembar uang lima puluh ribuan. Kembalian yang diterima Raka adalah Rp …",
+    "imageUrl": null,
+    "explanation": "Kembalian $= 50.000 - 17.500 = 32.500$.\n\nKunci Jawaban: **D (32500)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q17_opt_a",
+        "label": "A",
+        "content": "33000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q17_opt_b",
+        "label": "B",
+        "content": "32000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q17_opt_c",
+        "label": "C",
+        "content": "33500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q17_opt_d",
+        "label": "D",
+        "content": "32500",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q18",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Selisih nilai angka $6$ dan $8$ pada bilangan $5648$ adalah …",
+    "imageUrl": null,
+    "explanation": "Pada bilangan $5648$, angka $6$ menempati ratusan (nilainya $600$) dan angka $8$ menempati satuan (nilainya $8$).\nSelisih nilainya $= 600 - 8 = 592$.\n\nKunci Jawaban: **B (592)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q18_opt_a",
+        "label": "A",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q18_opt_b",
+        "label": "B",
+        "content": "592",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q18_opt_c",
+        "label": "C",
+        "content": "600",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q18_opt_d",
+        "label": "D",
+        "content": "608",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q19",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Hasil dari $6\\text{ windu} + 1\\text{ dekade} = \\dots\\text{ tahun}$.",
+    "imageUrl": null,
+    "explanation": "Ingat: $1\\text{ lustrum} = 5\\text{ tahun}$, $1\\text{ windu} = 8\\text{ tahun}$, $1\\text{ dekade} = 1\\text{ dasawarsa} = 10\\text{ tahun}$, $1\\text{ abad} = 100\\text{ tahun}$.\n$$6 \\times 8 + 10 = 48 + 10 = 58\\text{ tahun}$$\n\nKunci Jawaban: **D (58)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q19_opt_a",
+        "label": "A",
+        "content": "62",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q19_opt_b",
+        "label": "B",
+        "content": "54",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q19_opt_c",
+        "label": "C",
+        "content": "68",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q19_opt_d",
+        "label": "D",
+        "content": "58",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q20",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Diketahui usia Putri 38 tahun, usia Bagas 5 windu, usia Kiki 3 dekade, usia Mona 7 lustrum. Maka yang tertua adalah …",
+    "imageUrl": null,
+    "explanation": "Ubah semua usia ke tahun:\n- Putri $= 38$ tahun\n- Bagas $= 40$ tahun\n- Kiki $= 30$ tahun\n- Mona $= 35$ tahun\n\nJadi yang tertua adalah **Bagas**.\n\nKunci Jawaban: **B (Bagas)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q20_opt_a",
+        "label": "A",
+        "content": "Kiki",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q20_opt_b",
+        "label": "B",
+        "content": "Bagas",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q20_opt_c",
+        "label": "C",
+        "content": "Mona",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q20_opt_d",
+        "label": "D",
+        "content": "Putri",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q21",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "$$-\\frac{1}{5} \\times 2025{,}5050 - 0{,}5050 +0{,}7 \\times 2025{,}5050 +\\frac{1}{2} \\times 2025{,}5050 = \\dots$$",
+    "imageUrl": null,
+    "explanation": "Kelompokkan koefisien di depan $2025{,}5050$:\n$$(-\\frac{1}{5} +0{,}7 +\\frac{1}{2}) \\times 2025{,}5050 - 0{,}5050 = 1 \\times 2025{,}5050 - 0{,}5050 = 2025$$\n\nKunci Jawaban: **B (2025)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q21_opt_a",
+        "label": "A",
+        "content": "2027",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q21_opt_b",
+        "label": "B",
+        "content": "2025",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q21_opt_c",
+        "label": "C",
+        "content": "2024",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q21_opt_d",
+        "label": "D",
+        "content": "2026",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q22",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Digit terakhir dari $65436^1 + 65436^2 + 65436^3 + \\dots + 65436^{2027}$ adalah …",
+    "imageUrl": null,
+    "explanation": "Karena bilangan $65436$ berakhiran angka $6$, maka setiap pangkat bulat positifnya selalu berakhir dengan digit $6$.\nAda $2027$ suku, sehingga digit terakhir jumlahnya sama dengan digit terakhir dari $2027 \\times 6 = 12162$, yaitu **$2$**.\n\nKunci Jawaban: **A (2)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q22_opt_a",
+        "label": "A",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q22_opt_b",
+        "label": "B",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q22_opt_c",
+        "label": "C",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q22_opt_d",
+        "label": "D",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q23",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Berapa banyak bilangan kuadrat sempurna di antara $400$ dan $600$ (inklusif)?",
+    "imageUrl": null,
+    "explanation": "Daftar kuadrat sempurna pada rentang $400$ sampai $600$:\n$20^2 = 400$, $21^2 = 441$, $22^2 = 484$, $23^2 = 529$, $24^2 = 576$.\n\nBanyaknya ada **$5$** bilangan.\n\nKunci Jawaban: **C (5)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q23_opt_a",
+        "label": "A",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q23_opt_b",
+        "label": "B",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q23_opt_c",
+        "label": "C",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q23_opt_d",
+        "label": "D",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q24",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "$7\\text{ km} + 1,8\\text{ hm} - 65,4\\text{ dm} + 9140\\text{ mm} = \\dots\\text{ dam}$",
+    "imageUrl": null,
+    "explanation": "Ubah semua ke $\\text{dam}$:\n- $7\\text{ km} = 700\\text{ dam}$\n- $1,8\\text{ hm} = 18\\text{ dam}$\n- $65,4\\text{ dm} = 0,654\\text{ dam}$\n- $9140\\text{ mm} = 0,914\\text{ dam}$\n\nTotal $= 700 + 18 - 0,654 + 0,914 = 718,26\\text{ dam}$.\n\nKunci Jawaban: **C (718,26)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q24_opt_a",
+        "label": "A",
+        "content": "728,26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q24_opt_b",
+        "label": "B",
+        "content": "718,36",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q24_opt_c",
+        "label": "C",
+        "content": "718,26",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q24_opt_d",
+        "label": "D",
+        "content": "718,16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q25",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Hasil dari $\\dfrac{0,2\\% \\times 0,36\\%}{0,2\\% \\times 0,4\\% \\times 0,5\\%}$ adalah …",
+    "imageUrl": null,
+    "explanation": "Coret $0,2\\%$ pada pembilang dan penyebut serta satu tanda $\\%$:\n$$\\frac{0,36\\%}{0,4\\% \\times 0,5\\%} = \\frac{0,36}{0,4 \\times 0,005} = \\frac{0,36}{0,002} = 180$$\n\nKunci Jawaban: **B (180)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q25_opt_a",
+        "label": "A",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q25_opt_b",
+        "label": "B",
+        "content": "180",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q25_opt_c",
+        "label": "C",
+        "content": "230",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q25_opt_d",
+        "label": "D",
+        "content": "130",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q26",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Tahun ini usia Aisyah dan Bella masing-masing $12$ dan $16$ tahun. Berapa tahun lagi agar jumlah usia mereka menjadi $44$ tahun?",
+    "imageUrl": null,
+    "explanation": "Jumlah usia sekarang $= 12 + 16 = 28$ tahun.\nKekurangan $= 44 - 28 = 16$ tahun. Karena ada $2$ orang, dibagi $2$: $16 \\div 2 = 8$ tahun lagi.\n\nKunci Jawaban: **C (8 tahun)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q26_opt_a",
+        "label": "A",
+        "content": "16 tahun",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q26_opt_b",
+        "label": "B",
+        "content": "10 tahun",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q26_opt_c",
+        "label": "C",
+        "content": "8 tahun",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q26_opt_d",
+        "label": "D",
+        "content": "6 tahun",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q27",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Bibi membagikan $36$ permen kepada keempat keponakannya yaitu A, B, C, dan D secara berurutan satu per satu mulai dari A. Permen terakhir akan diterima oleh …",
+    "imageUrl": null,
+    "explanation": "Pembagian berulang tiap $4$ permen: $36 = 4 \\times 9 + 0$. Karena habis dibagi $4$ (sisa $0$), permen terakhir jatuh pada anak ke-4 yaitu **D**.\n\nKunci Jawaban: **B (D)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q27_opt_a",
+        "label": "A",
+        "content": "A",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q27_opt_b",
+        "label": "B",
+        "content": "D",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q27_opt_c",
+        "label": "C",
+        "content": "B",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q27_opt_d",
+        "label": "D",
+        "content": "C",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q28",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Dalam sebuah barisan, Salsa berada di urutan ke-$10$ dari depan dan urutan ke-$15$ dari belakang. Jumlah seluruh anak dalam barisan tersebut adalah … anak.",
+    "imageUrl": null,
+    "explanation": "Karena Salsa terhitung dua kali (dari depan dan dari belakang): $10 + 15 - 1 = 24$ anak.\n\nKunci Jawaban: **C (24)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q28_opt_a",
+        "label": "A",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q28_opt_b",
+        "label": "B",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q28_opt_c",
+        "label": "C",
+        "content": "24",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q28_opt_d",
+        "label": "D",
+        "content": "23",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q29",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Ada $24$ buku di rak kiri dan $8$ buku di rak kanan. Agar kedua rak berisi buku sama banyak, buku yang harus dipindahkan dari rak kiri ke rak kanan sebanyak … buku.",
+    "imageUrl": null,
+    "explanation": "Banyak buku yang dipindahkan $= (24 - 8) \\div 2 = 16 \\div 2 = 8$ buku (masing-masing rak menjadi $16$ buku).\n\nKunci Jawaban: **C (8)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q29_opt_a",
+        "label": "A",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q29_opt_b",
+        "label": "B",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q29_opt_c",
+        "label": "C",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q29_opt_d",
+        "label": "D",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q30",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Paman membeli $100$ kue dan membagikannya kepada $7$ anak secara merata. Kue yang tersisa sebanyak …",
+    "imageUrl": null,
+    "explanation": "Bagi $100$ dengan $7$: $100 = 7 \\times 14 + 2$, sehingga tersisa **$2$** kue.\n\nKunci Jawaban: **C (2)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q30_opt_a",
+        "label": "A",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q30_opt_b",
+        "label": "B",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q30_opt_c",
+        "label": "C",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q30_opt_d",
+        "label": "D",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q31",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Tes matematika diberikan kepada tiga kelas dengan jumlah seluruh siswa $50$ orang. Nilai rata-rata kelas pertama, kedua, dan ketiga masing-masing adalah $8$, $7,5$, dan $\\frac{15}{2}$. Jika banyak siswa kelas pertama $10$ orang, dan banyak siswa kelas ketiga $8$ orang lebih banyak dari kelas kedua, maka nilai rata-rata seluruh siswa adalah …",
+    "imageUrl": null,
+    "explanation": "Cari banyak siswa tiap kelas:\n- $n_1 = 10$, sisa $n_2 + n_3 = 40$.\n- Karena $n_3 = n_2 + 8$, maka $2n_2 + 8 = 40 \\implies n_2 = 16$ dan $n_3 = 24$.\n\nTotal nilai $= (10 \\times 8) + (16 \\times 7,5) + (24 \\times 7,5) = 80 + 120 + 180 = 380$.\nRata-rata seluruh siswa $= \\frac{380}{50} = 7,6$.\n\n*Soal ini aslinya setara isian singkat babak Grand Final.*\n\nKunci Jawaban: **D (7,6)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q31_opt_a",
+        "label": "A",
+        "content": "8,1",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q31_opt_b",
+        "label": "B",
+        "content": "7,35",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q31_opt_c",
+        "label": "C",
+        "content": "7,85",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q31_opt_d",
+        "label": "D",
+        "content": "7,6",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q32",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Diketahui $A$, $B$, dan $C$ adalah bilangan bulat yang memenuhi:\n\n$$A - 2026 = B + 2024 = C + 100$$\n\nUrutan dari bilangan terkecil adalah …",
+    "imageUrl": null,
+    "explanation": "Misalkan nilai persamaan sama dengan $0$: diperoleh $A = 2026$, $B = -2024$, dan $C = -100$.\nUrutan dari bilangan terkecil adalah **$B, C, A$**.\n\n*Soal ini aslinya setara isian singkat babak Grand Final.*\n\nKunci Jawaban: **B ($B, C, A$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q32_opt_a",
+        "label": "A",
+        "content": "$B, A, C$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q32_opt_b",
+        "label": "B",
+        "content": "$B, C, A$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q32_opt_c",
+        "label": "C",
+        "content": "$A, B, C$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q32_opt_d",
+        "label": "D",
+        "content": "$A, C, B$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q33",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sudut terkecil yang dibentuk jarum jam dan jarum menit pada pukul $14.40$ adalah …",
+    "imageUrl": null,
+    "explanation": "Pukul $14.40$ sama dengan pukul $02.40$ ($H = 2, M = 40$).\nGunakan rumus sudut jarum jam:\n$$\\theta = |30H - 5{,}5M| = |60 - 220| = 160^\\circ$$\nKarena sudah kurang dari $180^\\circ$, sudut terkecilnya adalah $160^\\circ$.\n\n*Soal ini aslinya setara isian singkat babak Grand Final.*\n\nKunci Jawaban: **B ($160^\\circ$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q33_opt_a",
+        "label": "A",
+        "content": "$170^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q33_opt_b",
+        "label": "B",
+        "content": "$160^\\circ$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q33_opt_c",
+        "label": "C",
+        "content": "$155^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q33_opt_d",
+        "label": "D",
+        "content": "$165^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q34",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Pada sebuah lingkaran berpusat di $O$, diameter tegak $AE$ memotong tegak lurus tali busur $BC$ di titik $M$ sehingga $\\angle OMC = 90^\\circ$ dan $\\angle OCM = 40^\\circ$. Besar sudut keliling $\\angle BAE$ adalah …",
+    "imageUrl": null,
+    "explanation": "1. Pada segitiga siku-siku $\\triangle OMC$: $\\angle MOC = 180^\\circ - 90^\\circ - 40^\\circ = 50^\\circ$.\n2. Karena diameter $AE \\perp BC$, maka simetris sehingga $\\angle BOE = \\angle MOB = \\angle MOC = 50^\\circ$.\n3. Sudut keliling $\\angle BAE$ menghadap busur $BE$ yang sama dengan sudut pusat $\\angle BOE$, sehingga:\n$$\\angle BAE = \\frac{1}{2} \\times 50^\\circ = 25^\\circ$$\n\n*Soal ini aslinya setara isian singkat babak Grand Final.*\n\nKunci Jawaban: **D ($25^\\circ$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q34_opt_a",
+        "label": "A",
+        "content": "$50^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q34_opt_b",
+        "label": "B",
+        "content": "$35^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q34_opt_c",
+        "label": "C",
+        "content": "$40^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q34_opt_d",
+        "label": "D",
+        "content": "$25^\\circ$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_gf_kmsi26_baru_04_q35",
+    "topicId": "top_gf_kmsi26_baru",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Melanjutkan lingkaran berpusat di $O$ dengan diameter tegak $AE \\perp BC$ di titik $M$ dan $\\angle OCM = 40^\\circ$. Jika jari-jari $OD$ tegak lurus $AE$ ($\\angle AOD = 90^\\circ$, titik $D$ di sisi yang sama dengan $C$), maka besar sudut keliling $\\angle CBD$ adalah …",
+    "imageUrl": null,
+    "explanation": "1. Dari $\\triangle OMC$ diperoleh $\\angle COE = \\angle MOC = 90^\\circ - 40^\\circ = 50^\\circ$.\n2. Karena $AOE$ garis lurus ($180^\\circ$) dan $\\angle AOD = 90^\\circ$, maka sudut pusat:\n$$\\angle COD = 180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ$$\n3. Sudut keliling $\\angle CBD$ menghadap busur $CD$, sehingga:\n$$\\angle CBD = \\frac{1}{2} \\times 40^\\circ = 20^\\circ$$\n\n*Soal ini aslinya setara isian singkat babak Grand Final.*\n\nKunci Jawaban: **C ($20^\\circ$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q35_opt_a",
+        "label": "A",
+        "content": "$25^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q35_opt_b",
+        "label": "B",
+        "content": "$35^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q35_opt_c",
+        "label": "C",
+        "content": "$20^\\circ$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_gf_kmsi26_baru_04_q35_opt_d",
+        "label": "D",
+        "content": "$40^\\circ$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]

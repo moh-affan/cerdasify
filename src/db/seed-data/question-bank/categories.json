@@ -110,5 +110,12 @@
     "slug": "olimpiade-fexel",
     "description": "Latihan soal Olimpiade FEXEL Matematika tingkat SD.",
     "orderIndex": 0
+  },
+  {
+    "id": "cat_persiapan_gf_kmsi_2026",
+    "name": "Persiapan Grand Final KMSI 2026 (Matematika Level 1)",
+    "slug": "persiapan-grand-final-kmsi-2026",
+    "description": "20 paket simulasi khusus setara Grand Final Nasional KMSI 2025 Matematika Level 1 (Kelas 1–2): 10 paket soal baru orisinal dan 10 paket kurasi bank soal setara.",
+    "orderIndex": 1
   }
 ]
