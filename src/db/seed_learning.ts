@@ -36,6 +36,7 @@ import { matematikaFaseD } from './seed-data/learning/matematika-fase-d';
 import { matematikaFaseEF } from './seed-data/learning/matematika-fase-ef';
 import { matematikaOlimpiade } from './seed-data/learning/matematika-olimpiade';
 import { matematikaKmsiJsoLevel1, matematikaKmsiJsoLevel2 } from './seed-data/learning/matematika-kmsi-jso';
+import { matematikaGrandFinalL1 } from './seed-data/learning/matematika-grand-final-l1';
 import { englishPhaseB } from './seed-data/learning/english-phase-b';
 import { ipaFaseAB } from './seed-data/learning/ipa-fase-ab';
 import { bahasaIndonesiaFaseAB } from './seed-data/learning/bahasa-indonesia-fase-ab';
@@ -235,6 +236,10 @@ const CONTENT_SETS: { meta: SetMeta; entries: Entry[] }[] = [
   {
     meta: { subjectId: 'subj_math', type: 'LESSON', phaseMin: 'B', phaseMax: 'C', orderBase: 8470 },
     entries: matematikaKmsiJsoLevel2.map(fromLesson),
+  },
+  {
+    meta: { subjectId: 'subj_math', type: 'LESSON', phaseMin: 'A', phaseMax: 'B', orderBase: 8485 },
+    entries: matematikaGrandFinalL1.map(fromLesson),
   },
   {
     meta: { subjectId: 'subj_science', type: 'LESSON', phaseMin: 'A', phaseMax: 'B', orderBase: 8500 },
