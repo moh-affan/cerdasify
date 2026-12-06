@@ -5,6 +5,7 @@ import { buildCrosswordLayout, normalizeAnswer } from './crossword';
 import type { ArcadeMath, ArcadeRule, DefenseConfig, FallingConfig, RunnerConfig } from './arcade';
 import {
   OPS,
+  QURAN_AYAT_MODES,
   VOCAB_MODES,
   type CrossMathConfig,
   type CrosswordConfig,
@@ -16,6 +17,7 @@ import {
   type MathSprintConfig,
   type MemoryConfig,
   type Op,
+  type QuranAyatConfig,
   type VocabCard,
   type VocabConfig,
 } from './types';
@@ -286,6 +288,33 @@ export function validateGameData(engine: GameEngine, rawConfig: unknown, rawItem
         if (bad.length) throw new GameDataError(`Mode SPELL/TYPE butuh kata satu kata huruf saja: ${bad.join(', ')}`);
       }
       return { config, items, warnings };
+    }
+    case 'QURAN_AYAT': {
+      const mode = oneOf(c, 'mode', QURAN_AYAT_MODES, 'LENGKAPI_AYAT');
+      const surahMin = int(c, 'surahMin', 78, 114, 105);
+      const surahMax = int(c, 'surahMax', surahMin, 114, 114);
+      const blankMin = mode === 'LENGKAPI_AYAT' ? int(c, 'blankMin', 1, 6, 1) : undefined;
+      const blankMax = mode === 'LENGKAPI_AYAT' ? int(c, 'blankMax', blankMin!, 8, blankMin!) : undefined;
+      const config: QuranAyatConfig = {
+        mode,
+        level: int(c, 'level', 1, 10, 1),
+        surahMin,
+        surahMax,
+        rounds: int(c, 'rounds', 3, 20, 8),
+        ...(mode !== 'LENGKAPI_AYAT' ? { options: int(c, 'options', 2, 4, 4) } : {}),
+        ...(mode === 'TEBAK_AYAT' ? { guessTarget: oneOf(c, 'guessTarget', ['SURAH', 'SURAH_AYAT'] as const, 'SURAH') } : {}),
+        ...(mode === 'LENGKAPI_AYAT'
+          ? { blankMin, blankMax, distractors: int(c, 'distractors', 0, 6, 2) }
+          : {}),
+        ...(c.showLatin ? { showLatin: true } : {}),
+        ...(c.showMeaning ? { showMeaning: true } : {}),
+        ...(c.showSurahHint ? { showSurahHint: true } : {}),
+        ...(typeof c.nextSlug === 'string' && c.nextSlug.trim() ? { nextSlug: c.nextSlug.trim() } : {}),
+      };
+      if (mode === 'TEBAK_AYAT' && config.guessTarget === 'SURAH' && surahMax - surahMin + 1 < (config.options ?? 3)) {
+        throw new GameDataError('Rentang surat terlalu sempit untuk jumlah pilihan Tebak Surat');
+      }
+      return { config, items: null, warnings };
     }
   }
 }

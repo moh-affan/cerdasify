@@ -10,6 +10,7 @@ import { buildMemoryBoard, replayMemory, type MemoryLogEntry } from './memory';
 import { replaySprint, sprintLogPlausible, type SprintLogEntry } from './math-sprint';
 import { replayCrossMath, type CrossMathRoundLog } from './crossmath';
 import { gradeVocab, type VocabAnswer, type VocabRoundItem } from './vocab';
+import { buildQuranRound, gradeQuranRound, isValidQuranLog } from './quran';
 import {
   balloonResult,
   buildDefenseSchedule,
@@ -42,6 +43,7 @@ import type {
   MathSprintConfig,
   MemoryConfig,
   PlayableSet,
+  QuranAyatConfig,
   VocabCard,
 } from './types';
 
@@ -248,6 +250,12 @@ export function gradeLog(params: {
       if (!round || !Array.isArray(log) || log.length !== round.length) return { ok: false, reason: 'Jawaban tidak sesuai ronde' };
       const deck = items as VocabCard[];
       const { results, ...result } = gradeVocab(round, deck, log as VocabAnswer[]);
+      return { ok: true, result, review: { results } };
+    }
+    case 'QURAN_AYAT': {
+      const round = buildQuranRound(seed, config as QuranAyatConfig);
+      if (!round.length || !isValidQuranLog(round, log)) return { ok: false, reason: 'Jawaban tidak sesuai ronde' };
+      const { results, ...result } = gradeQuranRound(round, log);
       return { ok: true, result, review: { results } };
     }
   }

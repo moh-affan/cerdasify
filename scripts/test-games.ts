@@ -12,7 +12,9 @@ import { buildMemoryBoard, replayMemory, type MemoryLogEntry } from '../src/lib/
 import { applyOp, checkCrossMath, COL_EQ, generateCrossMath, replayCrossMath, ROW_EQ, type CrossMathAnswer } from '../src/lib/games/crossmath';
 import { checkCrossword, entryCells, gradeCrossword, publicCrossword } from '../src/lib/games/crossword';
 import { buildVocabRound, gradeVocab, nextMastery, wordKey } from '../src/lib/games/vocab';
-import type { CrossMathConfig, CrosswordItems, MathSprintConfig, MemoryConfig, Op, VocabCard, VocabConfig } from '../src/lib/games/types';
+import { JUZ30_SURAHS } from '../src/lib/games/juz30-data';
+import { buildQuranRound, gradeQuranRound, isValidQuranLog, type QuranAnswer } from '../src/lib/games/quran';
+import type { CrossMathConfig, CrosswordItems, MathSprintConfig, MemoryConfig, Op, QuranAyatConfig, VocabCard, VocabConfig } from '../src/lib/games/types';
 import { mulberry32 } from '../src/lib/games/rng';
 import {
   balloonResult,
@@ -343,6 +345,85 @@ test('Jaga Benteng: jawaban bulat (termasuk soal cerita bos), jawab tepat waktu 
       assert.ok(Number.isInteger(wp.answer) && wp.answer >= (math.allowNegative ? -100 : 0), `soal cerita: ${wp.text} = ${wp.answer}`);
     }
   }
+});
+
+test('Tantangan Ayat Juz 30: 37 surat lengkap, deterministik, level makin sulit, replay & validasi log', () => {
+  assert.equal(JUZ30_SURAHS.length, 37, 'Juz 30 harus terdiri dari 37 surat (78–114)');
+  assert.equal(JUZ30_SURAHS[0].num, 78);
+  assert.equal(JUZ30_SURAHS[36].num, 114);
+
+  const quranSets = validated.filter((v) => v.s.engine === 'QURAN_AYAT');
+  assert.equal(quranSets.length, 20, 'Harus ada 20 set Juz 30 (4 mode × 5 level)');
+
+  const slugSet = new Set(GAME_SETS.map((s) => s.slug));
+  for (const { s, config } of quranSets) {
+    const cfg = config as QuranAyatConfig;
+    if (cfg.nextSlug) assert.ok(slugSet.has(cfg.nextSlug), `${s.slug}: nextSlug ${cfg.nextSlug} tidak ditemukan`);
+
+    for (let seed = 1; seed <= 15; seed++) {
+      const round = buildQuranRound(seed, cfg);
+      assert.deepEqual(buildQuranRound(seed, cfg), round, `${s.slug}: tidak deterministik`);
+      assert.equal(round.length, cfg.rounds, `${s.slug}: jumlah soal harus ${cfg.rounds}`);
+
+      const perfectLog: QuranAnswer[] = round.map((q) => {
+        if (q.kind === 'CHOICE') {
+          assert.equal(q.options.length, cfg.options ?? 4, `${s.slug}: jumlah opsi pill`);
+          assert.equal(new Set(q.options.map((o) => o.label)).size, q.options.length, `${s.slug}: opsi pill ganda`);
+          assert.ok(q.correctIndex >= 0 && q.correctIndex < q.options.length);
+          return q.correctIndex;
+        }
+        assert.ok(q.blankIndices.length >= 1, `${s.slug}: minimal 1 kata hilang`);
+        assert.ok(q.blankIndices.length <= (cfg.blankMax ?? 6), `${s.slug}: kata hilang melebihi batas`);
+        const expected = q.blankIndices.map((idx) => q.words[idx]);
+        // Pastikan setiap kata yang hilang tersedia di pill
+        const pool = [...q.pills];
+        for (const w of expected) {
+          const pos = pool.indexOf(w);
+          assert.ok(pos >= 0, `${s.slug}: kata hilang "${w}" tidak ada di pill`);
+          pool.splice(pos, 1);
+        }
+        return expected;
+      });
+
+      assert.equal(isValidQuranLog(round, perfectLog), true);
+      const perfectRes = gradeQuranRound(round, perfectLog);
+      assert.equal(perfectRes.correct, cfg.rounds, `${s.slug}: jawaban sempurna harus benar semua`);
+      assert.equal(perfectRes.stars, 3, `${s.slug}: jawaban sempurna harus ★★★`);
+      assert.ok(perfectRes.score > 0);
+
+      // Jawaban salah semua = 0 bintang, skor 0 (tidak pernah minus)
+      const wrongLog: QuranAnswer[] = round.map((q) =>
+        q.kind === 'CHOICE' ? (q.correctIndex + 1) % q.options.length : q.blankIndices.map(() => '__salah__')
+      );
+      const wrongRes = gradeQuranRound(round, wrongLog);
+      assert.equal(wrongRes.correct, 0);
+      assert.equal(wrongRes.score, 0);
+      assert.equal(wrongRes.stars, 0);
+
+      // Log cacat ditolak validator
+      assert.equal(isValidQuranLog(round, []), false);
+      assert.equal(isValidQuranLog(round, 'invalid'), false);
+    }
+  }
+
+  // Pastikan Lengkapi Ayat semakin tinggi level semakin banyak kata yang hilang
+  const avgBlanks = (slug: string) => {
+    const cfg = quranSets.find((v) => v.s.slug === slug)!.config as QuranAyatConfig;
+    let sum = 0;
+    let count = 0;
+    for (let seed = 1; seed <= 20; seed++) {
+      for (const q of buildQuranRound(seed, cfg)) {
+        if (q.kind === 'BLANK') {
+          sum += q.blankIndices.length;
+          count++;
+        }
+      }
+    }
+    return sum / count;
+  };
+  assert.ok(avgBlanks('lengkapi-ayat-juz30-lv1') < avgBlanks('lengkapi-ayat-juz30-lv2'));
+  assert.ok(avgBlanks('lengkapi-ayat-juz30-lv2') < avgBlanks('lengkapi-ayat-juz30-lv4'));
+  assert.ok(avgBlanks('lengkapi-ayat-juz30-lv4') < avgBlanks('lengkapi-ayat-juz30-lv5'));
 });
 
 console.log(`\n${passed} uji lolos.`);

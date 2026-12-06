@@ -27,6 +27,7 @@ const ENGINES: Record<PlayableSet['engine'], React.ComponentType<EngineProps>> =
   CROSSMATH: dynamic(() => import('./CrossMath'), { loading: Loading }),
   CROSSWORD: dynamic(() => import('./Crossword'), { loading: Loading }),
   VOCAB_PICTURE: dynamic(() => import('./VocabPicture'), { loading: Loading }),
+  QURAN_AYAT: dynamic(() => import('./QuranAyat'), { loading: Loading }),
   BALLOON_POP: dynamic(() => import('./BalloonPop'), { loading: Loading }),
   CATCHER: dynamic(() => import('./Catcher'), { loading: Loading }),
   LANE_RUNNER: dynamic(() => import('./LaneRunner'), { loading: Loading }),

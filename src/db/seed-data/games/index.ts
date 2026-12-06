@@ -10,6 +10,7 @@ import type {
   GameEngine,
   MathSprintConfig,
   MemoryConfig,
+  QuranAyatConfig,
   VocabCard,
   VocabConfig,
 } from '../../../lib/games/types';
@@ -48,6 +49,7 @@ export interface SeedGameSet {
 const MATH = 'subj_math';
 const ENGLISH = 'subj_english';
 const SCIENCE = 'subj_science';
+const ISLAM = 'subj_islam';
 
 const sprint = (
   slug: string,
@@ -415,4 +417,94 @@ const ARCADE_SETS: SeedGameSet[] = [
   }),
 ];
 
-export const GAME_SETS: SeedGameSet[] = [...MATH_SETS, ...ENGLISH_SETS, ...SCIENCE_SETS, ...ARCADE_SETS];
+const quran = (
+  slug: string,
+  title: string,
+  description: string,
+  emoji: string,
+  config: QuranAyatConfig
+): SeedGameSet => ({
+  slug,
+  engine: 'QURAN_AYAT',
+  subjectId: ISLAM,
+  phaseMin: 'A',
+  phaseMax: 'L',
+  title,
+  description,
+  emoji,
+  config,
+});
+
+// ─── Pendidikan Agama Islam (Hafalan Juz 30 Berlevel) ───────────────────────
+
+const ISLAM_SETS: SeedGameSet[] = [
+  // Lengkapi Kata Hilang (makin tinggi level, makin banyak kata hilang & pengecoh)
+  quran('lengkapi-ayat-juz30-lv1', 'Lengkapi Ayat Juz 30 · Level 1', 'Isi 1 kata yang hilang dengan klik pill. Surat Al-Fil s.d. An-Nas.', '🧩', {
+    mode: 'LENGKAPI_AYAT', level: 1, surahMin: 105, surahMax: 114, rounds: 8, blankMin: 1, blankMax: 1, distractors: 2, showLatin: true, showMeaning: true, nextSlug: 'lengkapi-ayat-juz30-lv2',
+  }),
+  quran('lengkapi-ayat-juz30-lv2', 'Lengkapi Ayat Juz 30 · Level 2', 'Isi 2 kata yang hilang dengan klik pill. Surat Al-Qadr s.d. An-Nas.', '🧩', {
+    mode: 'LENGKAPI_AYAT', level: 2, surahMin: 97, surahMax: 114, rounds: 8, blankMin: 2, blankMax: 2, distractors: 2, showMeaning: true, nextSlug: 'lengkapi-ayat-juz30-lv3',
+  }),
+  quran('lengkapi-ayat-juz30-lv3', 'Lengkapi Ayat Juz 30 · Level 3', 'Isi 2–3 kata yang hilang dengan klik pill. Surat Asy-Syams s.d. Al-Humazah.', '🧩', {
+    mode: 'LENGKAPI_AYAT', level: 3, surahMin: 91, surahMax: 104, rounds: 8, blankMin: 2, blankMax: 3, distractors: 3, showMeaning: true, nextSlug: 'lengkapi-ayat-juz30-lv4',
+  }),
+  quran('lengkapi-ayat-juz30-lv4', 'Lengkapi Ayat Juz 30 · Level 4', 'Isi 3–4 kata yang hilang tanpa bantuan Latin/arti. Surat An-Naba’ s.d. Al-Balad.', '🧩', {
+    mode: 'LENGKAPI_AYAT', level: 4, surahMin: 78, surahMax: 90, rounds: 10, blankMin: 3, blankMax: 4, distractors: 3, nextSlug: 'lengkapi-ayat-juz30-lv5',
+  }),
+  quran('lengkapi-ayat-juz30-lv5', 'Lengkapi Ayat Juz 30 · Level 5', 'Tantangan Master! Isi 4–5 kata hilang dari seluruh Juz 30 tanpa bantuan.', '🏆', {
+    mode: 'LENGKAPI_AYAT', level: 5, surahMin: 78, surahMax: 114, rounds: 10, blankMin: 4, blankMax: 5, distractors: 4,
+  }),
+
+  // Sambung Ayat
+  quran('sambung-ayat-juz30-lv1', 'Sambung Ayat Juz 30 · Level 1', 'Pilih lanjutan ayat berikutnya (3 pilihan). Surat Al-Fil s.d. An-Nas.', '🔗', {
+    mode: 'SAMBUNG_AYAT', level: 1, surahMin: 105, surahMax: 114, rounds: 8, options: 3, showSurahHint: true, showLatin: true, showMeaning: true, nextSlug: 'sambung-ayat-juz30-lv2',
+  }),
+  quran('sambung-ayat-juz30-lv2', 'Sambung Ayat Juz 30 · Level 2', 'Sambung ayat Surat Al-Qadr s.d. An-Nas dengan 3 pilihan pill.', '🔗', {
+    mode: 'SAMBUNG_AYAT', level: 2, surahMin: 97, surahMax: 114, rounds: 8, options: 3, showSurahHint: true, showMeaning: true, nextSlug: 'sambung-ayat-juz30-lv3',
+  }),
+  quran('sambung-ayat-juz30-lv3', 'Sambung Ayat Juz 30 · Level 3', 'Sambung ayat Surat Asy-Syams s.d. Al-Humazah (4 pilihan, pengecoh dari surat sama).', '🔗', {
+    mode: 'SAMBUNG_AYAT', level: 3, surahMin: 91, surahMax: 104, rounds: 8, options: 4, showSurahHint: true, nextSlug: 'sambung-ayat-juz30-lv4',
+  }),
+  quran('sambung-ayat-juz30-lv4', 'Sambung Ayat Juz 30 · Level 4', 'Sambung ayat Surat An-Naba’ s.d. Al-Balad (4 pilihan tanpa bantuan).', '🔗', {
+    mode: 'SAMBUNG_AYAT', level: 4, surahMin: 78, surahMax: 90, rounds: 10, options: 4, showSurahHint: true, nextSlug: 'sambung-ayat-juz30-lv5',
+  }),
+  quran('sambung-ayat-juz30-lv5', 'Sambung Ayat Juz 30 · Level 5', 'Tantangan Master! Sambung ayat seluruh Juz 30 tanpa petunjuk nama surat.', '🏆', {
+    mode: 'SAMBUNG_AYAT', level: 5, surahMin: 78, surahMax: 114, rounds: 10, options: 4,
+  }),
+
+  // Tebak Ayat
+  quran('tebak-ayat-juz30-lv1', 'Tebak Ayat Juz 30 · Level 1', 'Tebak nama surat dari ayat yang muncul. Surat Al-Fil s.d. An-Nas.', '🔍', {
+    mode: 'TEBAK_AYAT', level: 1, surahMin: 105, surahMax: 114, rounds: 8, options: 3, guessTarget: 'SURAH', showLatin: true, showMeaning: true, nextSlug: 'tebak-ayat-juz30-lv2',
+  }),
+  quran('tebak-ayat-juz30-lv2', 'Tebak Ayat Juz 30 · Level 2', 'Tebak nama surat dari 4 pilihan. Surat Al-Qadr s.d. An-Nas.', '🔍', {
+    mode: 'TEBAK_AYAT', level: 2, surahMin: 97, surahMax: 114, rounds: 8, options: 4, guessTarget: 'SURAH', showMeaning: true, nextSlug: 'tebak-ayat-juz30-lv3',
+  }),
+  quran('tebak-ayat-juz30-lv3', 'Tebak Ayat Juz 30 · Level 3', 'Tebak nama surat sekaligus nomor ayatnya! Surat Al-Qadr s.d. An-Nas.', '🔍', {
+    mode: 'TEBAK_AYAT', level: 3, surahMin: 97, surahMax: 114, rounds: 8, options: 4, guessTarget: 'SURAH_AYAT', showMeaning: true, nextSlug: 'tebak-ayat-juz30-lv4',
+  }),
+  quran('tebak-ayat-juz30-lv4', 'Tebak Ayat Juz 30 · Level 4', 'Tebak surat & nomor ayat tanpa bantuan. Surat An-Naba’ s.d. Al-Balad.', '🔍', {
+    mode: 'TEBAK_AYAT', level: 4, surahMin: 78, surahMax: 90, rounds: 10, options: 4, guessTarget: 'SURAH_AYAT', nextSlug: 'tebak-ayat-juz30-lv5',
+  }),
+  quran('tebak-ayat-juz30-lv5', 'Tebak Ayat Juz 30 · Level 5', 'Tantangan Master! Tebak surat & nomor ayat dari seluruh Juz 30.', '🏆', {
+    mode: 'TEBAK_AYAT', level: 5, surahMin: 78, surahMax: 114, rounds: 10, options: 4, guessTarget: 'SURAH_AYAT',
+  }),
+
+  // Sebut Ayat
+  quran('sebut-ayat-juz30-lv1', 'Sebut Ayat Juz 30 · Level 1', 'Diberikan nama surat & nomor ayat, pilih bunyi ayatnya. Al-Fil s.d. An-Nas.', '📖', {
+    mode: 'SEBUT_AYAT', level: 1, surahMin: 105, surahMax: 114, rounds: 8, options: 3, showLatin: true, showMeaning: true, nextSlug: 'sebut-ayat-juz30-lv2',
+  }),
+  quran('sebut-ayat-juz30-lv2', 'Sebut Ayat Juz 30 · Level 2', 'Pilih bunyi ayat yang tepat dari Surat Al-Qadr s.d. An-Nas.', '📖', {
+    mode: 'SEBUT_AYAT', level: 2, surahMin: 97, surahMax: 114, rounds: 8, options: 3, showMeaning: true, nextSlug: 'sebut-ayat-juz30-lv3',
+  }),
+  quran('sebut-ayat-juz30-lv3', 'Sebut Ayat Juz 30 · Level 3', 'Pilih bunyi ayat Surat Asy-Syams s.d. Al-Humazah (pengecoh ayat tetangga).', '📖', {
+    mode: 'SEBUT_AYAT', level: 3, surahMin: 91, surahMax: 104, rounds: 8, options: 4, showMeaning: true, nextSlug: 'sebut-ayat-juz30-lv4',
+  }),
+  quran('sebut-ayat-juz30-lv4', 'Sebut Ayat Juz 30 · Level 4', 'Pilih bunyi ayat Surat An-Naba’ s.d. Al-Balad tanpa bantuan Latin/arti.', '📖', {
+    mode: 'SEBUT_AYAT', level: 4, surahMin: 78, surahMax: 90, rounds: 10, options: 4, nextSlug: 'sebut-ayat-juz30-lv5',
+  }),
+  quran('sebut-ayat-juz30-lv5', 'Sebut Ayat Juz 30 · Level 5', 'Tantangan Master! Sebut bunyi ayat dari seluruh Juz 30 tanpa bantuan.', '🏆', {
+    mode: 'SEBUT_AYAT', level: 5, surahMin: 78, surahMax: 114, rounds: 10, options: 4,
+  }),
+];
+
+export const GAME_SETS: SeedGameSet[] = [...MATH_SETS, ...ENGLISH_SETS, ...SCIENCE_SETS, ...ISLAM_SETS, ...ARCADE_SETS];

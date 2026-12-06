@@ -72,6 +72,26 @@ const TEMPLATES: Record<GameEngine, { config: object; help: string[] }> = {
       'options: jumlah pilihan (2–6). Untuk SPELL/TYPE kata harus satu kata huruf a–z.',
     ],
   },
+  QURAN_AYAT: {
+    config: {
+      mode: 'LENGKAPI_AYAT',
+      level: 1,
+      surahMin: 105,
+      surahMax: 114,
+      rounds: 8,
+      blankMin: 1,
+      blankMax: 1,
+      distractors: 2,
+      showLatin: true,
+      showMeaning: true,
+    },
+    help: [
+      'mode: LENGKAPI_AYAT (isi kata hilang pakai pill) · SAMBUNG_AYAT · TEBAK_AYAT · SEBUT_AYAT',
+      'level: 1–5 · surahMin / surahMax: rentang nomor surat Juz 30 (78–114) · rounds: jumlah soal (3–20)',
+      'LENGKAPI_AYAT: blankMin/blankMax (jumlah kata hilang) · distractors (pill pengecoh)',
+      'TEBAK_AYAT: guessTarget SURAH atau SURAH_AYAT · options: jumlah pill pilihan (2–4) · showLatin / showMeaning / showSurahHint / nextSlug',
+    ],
+  },
   BALLOON_POP: {
     config: { durationSec: 60, waveSec: 20, pace: 'normal', rules: [{ type: 'MULTIPLE', n: 3, max: 30 }, { type: 'EVEN', max: 20 }] },
     help: RULE_HELP,

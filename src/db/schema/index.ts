@@ -241,6 +241,7 @@ export const gameSets = pgTable('game_sets', {
       'CROSSMATH',
       'CROSSWORD',
       'VOCAB_PICTURE',
+      'QURAN_AYAT',
       'BALLOON_POP',
       'CATCHER',
       'LANE_RUNNER',

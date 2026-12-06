@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { Amiri } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { db } from '@/db';
 import { gameProgress, gameSets, users } from '@/db/schema';
@@ -9,6 +10,8 @@ import { contentMatchesPhase, gradeToPhase, isKidsPhase } from '@/lib/learning';
 import { gameLimitStatus, isContentVocabSet, toPlayableSet } from '@/lib/games/server';
 import GamePlayer from '@/components/games/GamePlayer';
 import { and, eq } from 'drizzle-orm';
+
+const arabicFont = Amiri({ subsets: ['arabic'], weight: ['400', '700'], variable: '--font-arabic', display: 'swap' });
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ konten?: string }> };
 
@@ -59,13 +62,15 @@ export default async function PlayGamePage({ params, searchParams }: Props) {
   const displayPhase = userPhase && contentMatchesPhase(userPhase, row.phaseMin, row.phaseMax) ? userPhase : row.phaseMin;
 
   return (
-    <GamePlayer
-      set={set}
-      isLoggedIn={!!user}
-      best={progress ? { stars: progress.bestStars, score: progress.bestScore, plays: progress.plays } : null}
-      kids={isKidsPhase(displayPhase)}
-      remainingMinutes={limit?.remaining ?? null}
-      backHref={contentVocab && konten ? `/belajar/${konten}` : '/bermain'}
-    />
+    <div className={set.engine === 'QURAN_AYAT' ? arabicFont.variable : undefined}>
+      <GamePlayer
+        set={set}
+        isLoggedIn={!!user}
+        best={progress ? { stars: progress.bestStars, score: progress.bestScore, plays: progress.plays } : null}
+        kids={isKidsPhase(displayPhase)}
+        remainingMinutes={limit?.remaining ?? null}
+        backHref={contentVocab && konten ? `/belajar/${konten}` : '/bermain'}
+      />
+    </div>
   );
 }

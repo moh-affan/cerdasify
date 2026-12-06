@@ -6,6 +6,7 @@ export const GAME_ENGINES = [
   'CROSSMATH',
   'CROSSWORD',
   'VOCAB_PICTURE',
+  'QURAN_AYAT',
   // Arcade
   'BALLOON_POP',
   'CATCHER',
@@ -63,6 +64,15 @@ export const ENGINE_INFO: Record<GameEngine, { label: string; emoji: string; how
       'Kenali kata baru beserta gambar dan suaranya.',
       'Jawab tantangan: pilih kata, pilih gambar, atau susun hurufnya.',
       'Kata yang sering salah akan muncul lagi agar cepat hafal.',
+    ],
+  },
+  QURAN_AYAT: {
+    label: 'Tantangan Ayat Juz 30',
+    emoji: '📖',
+    howTo: [
+      'Baca petunjuk atau potongan ayat Al-Qur’an Juz 30 dengan teliti.',
+      'Ketuk pill jawaban untuk memilih ayat atau mengisi kata yang hilang.',
+      'Semakin tinggi level, cakupan surat makin luas dan tantangan makin seru!',
     ],
   },
   BALLOON_POP: {
@@ -177,12 +187,44 @@ export interface VocabConfig {
   speak: boolean;
 }
 
+export const QURAN_AYAT_MODES = ['LENGKAPI_AYAT', 'SAMBUNG_AYAT', 'TEBAK_AYAT', 'SEBUT_AYAT'] as const;
+export type QuranAyatMode = (typeof QURAN_AYAT_MODES)[number];
+
+export interface QuranAyatConfig {
+  mode: QuranAyatMode;
+  /** Nomor level (1–5) */
+  level: number;
+  /** Rentang nomor surat Juz 30 (78–114, inklusif) */
+  surahMin: number;
+  surahMax: number;
+  /** Jumlah soal per sesi */
+  rounds: number;
+  /** Jumlah pilihan pill untuk TEBAK_AYAT / SAMBUNG_AYAT / SEBUT_AYAT (3–4) */
+  options?: number;
+  /** Target tebakan untuk TEBAK_AYAT: nama surat saja atau surat + nomor ayat */
+  guessTarget?: 'SURAH' | 'SURAH_AYAT';
+  /** Untuk LENGKAPI_AYAT: jumlah minimal & maksimal kata yang hilang */
+  blankMin?: number;
+  blankMax?: number;
+  /** Untuk LENGKAPI_AYAT: jumlah pill kata pengecoh tambahan */
+  distractors?: number;
+  /** Tampilkan transliterasi Latin */
+  showLatin?: boolean;
+  /** Tampilkan terjemahan bahasa Indonesia */
+  showMeaning?: boolean;
+  /** Tampilkan nama surat di soal Sambung Ayat */
+  showSurahHint?: boolean;
+  /** Slug level berikutnya (opsional, untuk tombol lanjut level) */
+  nextSlug?: string;
+}
+
 export type GameConfig =
   | MathSprintConfig
   | MemoryConfig
   | CrossMathConfig
   | CrosswordConfig
   | VocabConfig
+  | QuranAyatConfig
   | import('./arcade').FallingConfig
   | import('./arcade').RunnerConfig
   | import('./arcade').DefenseConfig;
