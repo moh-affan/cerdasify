@@ -5226,6 +5226,69 @@
     ]
   },
   {
+    "id": "pkg_uraian_gfn_mtk_l1_02",
+    "title": "Latihan Uraian Grand Final Nasional Matematika Level 1 — Paket 02 (Kelas 1–2, 20 Soal)",
+    "slug": "latihan-uraian-grand-final-nasional-matematika-level-1-paket-02",
+    "categoryId": "cat_olimpiade_sd",
+    "type": "PRACTICE",
+    "durationMinutes": 90,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": -1,
+      "emptyScore": 0,
+      "passingScore": 48
+    },
+    "isPublished": true,
+    "questions": [
+      "q_uraian_gfn_l1_21",
+      "q_uraian_gfn_l1_22",
+      "q_uraian_gfn_l1_23",
+      "q_uraian_gfn_l1_24",
+      "q_uraian_gfn_l1_25",
+      "q_uraian_gfn_l1_26",
+      "q_uraian_gfn_l1_27",
+      "q_uraian_gfn_l1_28",
+      "q_uraian_gfn_l1_29",
+      "q_uraian_gfn_l1_30",
+      "q_uraian_gfn_l1_31",
+      "q_uraian_gfn_l1_32",
+      "q_uraian_gfn_l1_33",
+      "q_uraian_gfn_l1_34",
+      "q_uraian_gfn_l1_35",
+      "q_uraian_gfn_l1_36",
+      "q_uraian_gfn_l1_37",
+      "q_uraian_gfn_l1_38",
+      "q_uraian_gfn_l1_39",
+      "q_uraian_gfn_l1_40"
+    ]
+  },
+  {
+    "id": "pkg_uraian_kmsi25_gf_l1_isian",
+    "title": "Olimpiade KMSI 2025 — Isian Singkat Grand Final Nasional Matematika Level 1 (Format Uraian, 5 Soal)",
+    "slug": "olimpiade-kmsi-2025-isian-singkat-grand-final-matematika-level-1-uraian",
+    "categoryId": "cat_olimpiade_kmsi",
+    "type": "PRACTICE",
+    "durationMinutes": 25,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": -1,
+      "emptyScore": 0,
+      "passingScore": 12
+    },
+    "isPublished": true,
+    "questions": [
+      "q_uraian_gfn_l1_20",
+      "q_uraian_gfn_l1_16",
+      "q_uraian_gfn_l1_17",
+      "q_isian_kmsi25_gf_l1_04",
+      "q_isian_kmsi25_gf_l1_05"
+    ]
+  },
+  {
     "id": "pkg_venus3_2025_mtk_a",
     "title": "Kompetisi VENUS ke-3 2025 — Babak Final Matematika Level A (Kelas 1–2)",
     "slug": "kompetisi-venus-3-2025-final-matematika-level-a",

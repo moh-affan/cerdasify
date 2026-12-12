@@ -16,10 +16,31 @@ import type { BankPackage, BankQuestion } from '../src/db/export_question_bank';
 const ROOT = path.join(__dirname, '..');
 const BANK = path.join(ROOT, 'src/db/seed-data/question-bank');
 const packageId = process.argv[2] || 'pkg_uraian_gfn_mtk_l1_01';
-const outFile = path.resolve(ROOT, process.argv[3] || 'data/Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_01_A5.pdf');
 
+/** Teks sampul per paket; paket lain memakai judul paket dari bank soal. */
+interface Preset { title: string; sub: string; label: string; file: string; source?: string }
+const PRESETS: Record<string, Preset> = {
+  pkg_uraian_gfn_mtk_l1_01: {
+    title: 'Latihan Soal Uraian<br>Grand Final Nasional', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Paket 01',
+    label: 'Uraian GF · Level 1', file: 'Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_01_A5.pdf',
+  },
+  pkg_uraian_gfn_mtk_l1_02: {
+    title: 'Latihan Soal Uraian<br>Grand Final Nasional', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Paket 02',
+    label: 'Uraian GF · Level 1 · P02', file: 'Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_02_A5.pdf',
+  },
+  pkg_uraian_kmsi25_gf_l1_isian: {
+    title: 'Isian Singkat<br>Grand Final KMSI 2025', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Format Diketahui–Ditanya–Jawab',
+    label: 'Isian GF KMSI 2025 · Level 1', file: 'Lembar_Isian_Singkat_Grand_Final_KMSI_2025_Matematika_Level_1_A5.pdf',
+    source: 'Kelima soal ini adalah bagian <strong>Isian Singkat</strong> naskah asli Grand Final Nasional KMSI 2025 Matematika Level 1, ditulis ulang dalam format uraian.',
+  },
+};
+const preset: Preset = PRESETS[packageId] ?? { title: '', sub: '', label: 'Soal Uraian', file: `Lembar_Uraian_${packageId}_A5.pdf` };
+const outFile = path.resolve(ROOT, process.argv[3] || path.join('data', preset.file));
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const pkg = (JSON.parse(fs.readFileSync(path.join(BANK, 'packages.json'), 'utf8')) as BankPackage[]).find((p) => p.id === packageId);
 if (!pkg) throw new Error(`Paket ${packageId} tidak ditemukan di bank soal`);
+if (!preset.title) preset.title = esc(pkg.title);
 const allQuestions = new Map<string, BankQuestion>();
 for (const f of fs.readdirSync(path.join(BANK, 'questions'))) {
   for (const q of JSON.parse(fs.readFileSync(path.join(BANK, 'questions', f), 'utf8')) as BankQuestion[]) allQuestions.set(q.id, q);
@@ -32,7 +53,6 @@ const questions = pkg.questions.map((id) => {
 });
 
 // ─── Markdown + KaTeX mini (cukup untuk isi bank soal: paragraf, daftar, tebal/miring, rumus) ─────────
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const tex = (src: string, displayMode: boolean) =>
   katex.renderToString(src, { throwOnError: false, errorColor: '#ef4444', displayMode, output: 'html' });
 
@@ -69,14 +89,22 @@ function markdown(src: string): string {
 }
 
 const stars = (d: string) => ({ EASY: '★☆☆☆', MEDIUM: '★★☆☆', HARD: '★★★☆', HOTS: '★★★★' })[d] ?? '';
+/** Gambar soal dari public/uploads, disematkan sebagai file:// agar ikut tercetak. */
+function figure(url: string | null | undefined): string {
+  if (!url) return '';
+  const file = path.join(ROOT, 'public', url.replace(/^\//, ''));
+  if (!fs.existsSync(file)) throw new Error(`Gambar ${url} tidak ditemukan`);
+  return `<div class="figure"><img src="file://${file}" alt=""></div>`;
+}
 const finalKey = (q: BankQuestion) => inline(q.answerKey!.accepted[0]) + (q.answerKey!.unit ? ` ${esc(q.answerKey!.unit)}` : '');
 
 // ─── Halaman ───────────────────────────────────────────────────────────────
 const cover = `
 <section class="page cover">
   <div class="brand">Cerdasify · Lembar Latihan</div>
-  <h1>Latihan Soal Uraian<br>Grand Final Nasional</h1>
-  <div class="sub">Matematika Level 1 (Kelas 1–2 SD) · Paket 01</div>
+  <h1>${preset.title}</h1>
+  <div class="sub">${preset.sub}</div>
+  ${preset.source ? `<div class="source">${preset.source}</div>` : ''}
   <table class="identity">
     <tr><td>Nama</td><td class="blank"></td></tr>
     <tr><td>Kelas</td><td class="blank"></td></tr>
@@ -89,7 +117,7 @@ const cover = `
       <li>Ada <strong>${questions.length} soal uraian</strong>. Waktu yang disarankan ${pkg.durationMinutes} menit.</li>
       <li>Baca soal pelan-pelan, lalu isi kolom <strong>Diketahui</strong> (informasi dari soal) dan <strong>Ditanya</strong> (apa yang dicari).</li>
       <li>Tulis langkah hitunganmu di kolom <strong>Jawab</strong>. Langkah yang rapi membantu kamu menemukan kesalahan.</li>
-      <li>Tulis hasilnya di kotak <strong>Jawaban akhir</strong>, lengkap dengan satuannya (misalnya tahun, buku, roda).</li>
+      <li>Tulis hasilnya di kotak <strong>Jawaban akhir</strong>, lengkap dengan satuannya (misalnya tahun, buku, derajat).</li>
       <li>Bintang ★ menunjukkan tingkat kesulitan. Kerjakan yang mudah dulu bila waktunya terbatas.</li>
       <li>Kunci dan pembahasan ada di halaman belakang. Periksa setelah selesai mengerjakan, ya!</li>
     </ol>
@@ -101,8 +129,8 @@ const pages = questions
   .map(
     (q, i) => `
 <section class="page soal">
-  <header><span class="no">${i + 1}</span><span class="stars" title="Tingkat kesulitan">${stars(q.difficulty)}</span><span class="pk">Uraian GF · Level 1</span></header>
-  <div class="question">${markdown(q.content)}</div>
+  <header><span class="no">${i + 1}</span><span class="stars" title="Tingkat kesulitan">${stars(q.difficulty)}</span><span class="pk">${preset.label}</span></header>
+  <div class="question">${markdown(q.content)}${figure(q.imageUrl)}</div>
   <div class="box known"><div class="label">Diketahui</div><div class="lines l3"></div></div>
   <div class="box asked"><div class="label">Ditanya</div><div class="lines l2"></div></div>
   <div class="box work"><div class="label">Jawab</div><div class="lines grow"></div></div>
@@ -154,6 +182,8 @@ body { font-family: 'Noto Sans', 'DejaVu Sans', sans-serif; font-size: 10.5pt; c
 p { margin: 0 0 2mm; }
 ul { margin: 0 0 2mm; padding-left: 5mm; }
 .display { margin: 1.5mm 0; text-align: center; }
+.figure { text-align: center; margin: 1mm 0; } .figure img { max-height: 42mm; max-width: 70%; }
+.cover .source { font-size: 8.5pt; color: #334155; background: #fef3c7; border-radius: 2mm; padding: 2mm 3mm; }
 
 .cover { justify-content: flex-start; gap: 4mm; }
 .cover .brand { font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; color: #4f46e5; font-weight: 700; }

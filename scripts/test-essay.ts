@@ -38,6 +38,10 @@ const cases: [string, EssayAnswerKey, boolean][] = [
   ['0', key('O'), false],
   ['1234.324 dam', key('1234,324'), true],
   ['x = 8', key('8'), true],
+  ['pukul 10.00', key('10.00'), true],
+  ['Pukul 10:00', key('10.00'), true],
+  ['10.30', key('10.00'), false],
+  ['Sabtu', key('Sabtu'), true],
 ];
 for (const [answer, k, expected] of cases) {
   assert.equal(isEssayFinalCorrect(answer, k), expected, `"${answer}" vs ${JSON.stringify(k.accepted)}`);

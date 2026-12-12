@@ -1,0 +1,36 @@
+[
+  {
+    "id": "q_isian_kmsi25_gf_l1_04",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Tentukan besar sudut $x$ pada gambar di bawah ini! ($O$ adalah pusat lingkaran.)",
+    "imageUrl": "/uploads/kmsi25_gf_m1_q34.png",
+    "answerKey": {
+      "accepted": [
+        "$30^\\circ$"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- O pusat lingkaran; Garis tegak dari A melalui O adalah diameter; sebut ujung bawahnya E. Diameter ini memotong tali busur BC tegak lurus di M.\n- ∠OCB = 30°.\n\n**Ditanya:** Besar sudut $x = \\angle BAE$.\n\n**Jawab:**\nPada segitiga $OMC$, sudut $M = 90^\\circ$ dan sudut $C = 30^\\circ$. Jumlah sudut segitiga $180^\\circ$, jadi $\\angle MOC = 180^\\circ - 90^\\circ - 30^\\circ = 60^\\circ$.\n\nDiameter $AE$ tegak lurus $BC$ sehingga gambar setengah kiri dan kanan simetris: $\\angle MOB = \\angle MOC = 60^\\circ$. Sudut pusat $\\angle BOE = 60^\\circ$.\n\nSudut $x$ (di titik $A$, pada tepi lingkaran) menghadap busur $BE$ yang sama. Sudut keliling besarnya setengah sudut pusat: $x = 60^\\circ : 2 = 30^\\circ$.\n\n**Jawaban akhir:** $30^\\circ$\n\n*Sumber: Grand Final KMSI 2025 Matematika Level 1 (isian singkat nomor 4).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_isian_kmsi25_gf_l1_05",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Tentukan besar sudut $y$ pada gambar di bawah ini! ($O$ adalah pusat lingkaran.)",
+    "imageUrl": "/uploads/kmsi25_gf_m1_q34.png",
+    "answerKey": {
+      "accepted": [
+        "$15^\\circ$"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- O pusat lingkaran; ∠AOD = 90° (OD mendatar).\n- Diameter tegak AE (E ujung bawah, tanpa label di gambar) memotong BC tegak lurus di M; ∠OCB = 30°.\n\n**Ditanya:** Besar sudut $y = \\angle CBD$.\n\n**Jawab:**\nDari segitiga $OMC$: $\\angle MOC = 180^\\circ - 90^\\circ - 30^\\circ = 60^\\circ$ (diukur dari garis $OE$ ke bawah).\n\nGaris $OD$ tegak lurus $AE$, jadi $\\angle DOE = 90^\\circ$. Maka sudut pusat $\\angle COD = 90^\\circ - 60^\\circ = 30^\\circ$.\n\nSudut $y$ (di titik $B$, pada tepi lingkaran) menghadap busur $CD$, sehingga $y = 30^\\circ : 2 = 15^\\circ$.\n\n**Jawaban akhir:** $15^\\circ$\n\n*Sumber: Grand Final KMSI 2025 Matematika Level 1 (isian singkat nomor 5).*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

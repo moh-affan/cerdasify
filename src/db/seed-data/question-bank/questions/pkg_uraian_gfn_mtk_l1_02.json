@@ -1,0 +1,343 @@
+[
+  {
+    "id": "q_uraian_gfn_l1_21",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Dina merayakan ulang tahun dan mengundang Ghaitsa, Rosa, Erin, dan Hanik. Setiap orang yang ada di pesta (termasuk Dina) berjabat tangan tepat satu kali dengan setiap orang lainnya. Berapa banyak jabat tangan yang terjadi?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "10"
+      ],
+      "unit": "jabat tangan"
+    },
+    "explanation": "**Diketahui:**\n- Orang di pesta: Dina, Ghaitsa, Rosa, Erin, Hanik (5 orang).\n- Setiap dua orang berjabat tangan tepat satu kali.\n\n**Ditanya:** Banyak jabat tangan.\n\n**Jawab:**\nHitung satu per satu agar tidak ada yang dihitung dua kali:\n\nDina berjabat tangan dengan $4$ orang lain.\n\nGhaitsa dengan $3$ orang yang belum (Rosa, Erin, Hanik).\n\nRosa dengan $2$ orang (Erin, Hanik), lalu Erin dengan $1$ orang (Hanik).\n\nJumlah $= 4 + 3 + 2 + 1 = 10$ jabat tangan.\n\n**Jawaban akhir:** 10 jabat tangan\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_22",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Seutas tali panjangnya $2$ meter. Tali itu dipotong-potong sehingga setiap potongan panjangnya $25$ cm. Berapa kali tali itu harus dipotong?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "7"
+      ],
+      "unit": "kali"
+    },
+    "explanation": "**Diketahui:**\n- Panjang tali 2 m = 200 cm.\n- Panjang setiap potongan 25 cm.\n\n**Ditanya:** Banyak kali memotong.\n\n**Jawab:**\n$2$ m $= 200$ cm.\n\nBanyak potongan $= 200 : 25 = 8$ potong.\n\nUntuk mendapat $8$ potong cukup memotong $8 - 1 = 7$ kali (potongan terakhir sudah terbentuk sendiri).\n\n**Jawaban akhir:** 7 kali\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_23",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Ani memberikan setengah kelerengnya kepada Budi. Lalu Ani memberikan setengah dari sisa kelerengnya kepada Cici. Sekarang kelereng Ani tinggal $6$ butir. Berapa banyak kelereng Ani mula-mula?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "24"
+      ],
+      "unit": "butir"
+    },
+    "explanation": "**Diketahui:**\n- Ani memberi 1/2 kelereng kepada Budi.\n- Lalu memberi 1/2 dari sisanya kepada Cici.\n- Sisa kelereng Ani 6 butir.\n\n**Ditanya:** Banyak kelereng Ani mula-mula.\n\n**Jawab:**\nHitung mundur dari akhir.\n\nSetelah memberi Cici, sisa $6$ adalah setengah dari kelereng sebelumnya, jadi sebelum memberi Cici Ani punya $6 \\times 2 = 12$ butir.\n\n$12$ butir adalah setengah dari kelereng mula-mula, jadi mula-mula $12 \\times 2 = 24$ butir.\n\nPeriksa: $24 \\to$ beri Budi $12$, sisa $12 \\to$ beri Cici $6$, sisa $6$. ✔\n\n**Jawaban akhir:** 24 butir\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_24",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Isi kantong A tiga kali isi kantong B. Jika $10$ kelereng dari kantong A dipindahkan ke kantong B, isi kedua kantong menjadi sama banyak. Berapa isi kantong A mula-mula?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "30"
+      ],
+      "unit": "kelereng"
+    },
+    "explanation": "**Diketahui:**\n- Kantong A = 3 × kantong B.\n- Setelah 10 kelereng A dipindah ke B, isinya sama.\n\n**Ditanya:** Isi kantong A mula-mula.\n\n**Jawab:**\nMisalkan kantong B berisi $1$ bagian, kantong A berisi $3$ bagian. Selisihnya $2$ bagian.\n\nMemindahkan $10$ kelereng membuat selisih berkurang $10 + 10 = 20$, sehingga selisih menjadi $0$. Jadi $2$ bagian $= 20$, $1$ bagian $= 10$.\n\nKantong B $= 10$, kantong A $= 3 \\times 10 = 30$ kelereng.\n\nPeriksa: $30 - 10 = 20$ dan $10 + 10 = 20$. ✔\n\n**Jawaban akhir:** 30 kelereng\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_25",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jumlah umur tiga bersaudara adalah $30$ tahun. Umur mereka berselisih $3$ tahun berturut-turut (adik, kakak tengah, kakak sulung). Berapa umur kakak sulung?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "13"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Jumlah umur tiga bersaudara 30 tahun.\n- Selisih umur berurutan 3 tahun.\n\n**Ditanya:** Umur kakak sulung.\n\n**Jawab:**\nMisalkan umur adik $= \\square$. Kakak tengah $= \\square + 3$, kakak sulung $= \\square + 6$.\n\n$\\square + \\square + 3 + \\square + 6 = 30$, jadi $3 \\times \\square + 9 = 30$.\n\n$3 \\times \\square = 21$, sehingga $\\square = 7$.\n\nUmur: $7$, $10$, $13$. Periksa: $7 + 10 + 13 = 30$. ✔\n\n**Jawaban akhir:** 13 tahun\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_26",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Sebuah kebun berbentuk persegi panjang berukuran $20$ m $\\times$ $10$ m. Di sekeliling kebun ditanam pohon setiap $5$ m, termasuk di setiap pojok kebun. Berapa banyak pohon yang ditanam?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "12"
+      ],
+      "unit": "pohon"
+    },
+    "explanation": "**Diketahui:**\n- Kebun persegi panjang 20 m × 10 m.\n- Pohon ditanam setiap 5 m di sekeliling kebun, termasuk pojok.\n\n**Ditanya:** Banyak pohon.\n\n**Jawab:**\nKeliling kebun $= 20 + 10 + 20 + 10 = 60$ m.\n\nPohon ditanam mengelilingi kebun (jalurnya tertutup, kembali ke titik awal), jadi banyak pohon $=$ banyak jarak $= 60 : 5 = 12$ pohon.\n\nPeriksa per sisi: sisi panjang ada $20 : 5 = 4$ jarak, sisi pendek $10 : 5 = 2$ jarak; $4 + 2 + 4 + 2 = 12$. ✔\n\n**Jawaban akhir:** 12 pohon\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_27",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Tanggal $1$ Januari $2027$ jatuh pada hari Jumat. Tahun $2027$ bukan tahun kabisat. Pada hari apakah tanggal $1$ Januari $2028$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Sabtu",
+        "hari Sabtu"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 1 Januari 2027 hari Jumat.\n- 2027 bukan tahun kabisat, jadi ada 365 hari.\n\n**Ditanya:** Hari pada 1 Januari 2028.\n\n**Jawab:**\nDari $1$ Januari $2027$ ke $1$ Januari $2028$ ada $365$ hari.\n\nSatu minggu $= 7$ hari. $365 : 7 = 52$ minggu sisa $1$ hari.\n\n$52$ minggu kembali ke hari Jumat, lalu maju $1$ hari menjadi **Sabtu**.\n\n**Jawaban akhir:** Sabtu\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_28",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Kak Rosa bersepeda sejauh $30$ km dengan kecepatan $12$ km per jam. Ia berangkat pukul $07.00$ dan beristirahat satu kali selama $30$ menit. Pukul berapa Kak Rosa tiba?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "10.00"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Jarak 30 km, kecepatan 12 km per jam.\n- Berangkat pukul 07.00.\n- Istirahat 30 menit.\n\n**Ditanya:** Waktu tiba.\n\n**Jawab:**\nDalam $1$ jam Kak Rosa menempuh $12$ km.\n\n$2$ jam $= 24$ km, sisa $30 - 24 = 6$ km, yaitu setengah dari $12$ km, butuh $30$ menit. Jadi waktu bersepeda $= 2$ jam $30$ menit.\n\nTotal waktu $= 2$ jam $30$ menit $+ 30$ menit istirahat $= 3$ jam.\n\nTiba pukul $07.00 + 3$ jam $= 10.00$.\n\n**Jawaban akhir:** pukul 10.00\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_29",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Di sebuah kandang ada ayam dan kambing. Jumlah kepalanya $20$ dan jumlah kakinya $56$. Berapa banyak ayam di kandang itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "12"
+      ],
+      "unit": "ekor"
+    },
+    "explanation": "**Diketahui:**\n- Jumlah kepala 20 (ayam + kambing).\n- Jumlah kaki 56.\n- Ayam berkaki 2, kambing berkaki 4.\n\n**Ditanya:** Banyak ayam.\n\n**Jawab:**\nMisalkan dulu semua $20$ hewan adalah ayam: kakinya $20 \\times 2 = 40$.\n\nKaki yang kurang $= 56 - 40 = 16$.\n\nSetiap ayam yang diganti kambing menambah $2$ kaki, jadi banyak kambing $= 16 : 2 = 8$ ekor.\n\nBanyak ayam $= 20 - 8 = 12$ ekor.\n\nPeriksa: $12 \\times 2 + 8 \\times 4 = 24 + 32 = 56$. ✔\n\n**Jawaban akhir:** 12 ekor ayam\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_30",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Siti mempunyai $15$ koin yang terdiri atas koin Rp$500$ dan koin Rp$1.000$. Jumlah uangnya Rp$11.000$. Berapa banyak koin Rp$500$ milik Siti?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "8"
+      ],
+      "unit": "koin"
+    },
+    "explanation": "**Diketahui:**\n- Ada 15 koin: koin Rp500 dan Rp1.000.\n- Jumlah uang Rp11.000.\n\n**Ditanya:** Banyak koin Rp500.\n\n**Jawab:**\nMisalkan dulu semua $15$ koin adalah Rp$500$: jumlahnya $15 \\times 500 =$ Rp$7.500$.\n\nKurang $11.000 - 7.500 =$ Rp$3.500$.\n\nMengganti satu koin Rp$500$ dengan Rp$1.000$ menambah Rp$500$, jadi banyak koin Rp$1.000$ $= 3.500 : 500 = 7$.\n\nBanyak koin Rp$500$ $= 15 - 7 = 8$.\n\nPeriksa: $8 \\times 500 + 7 \\times 1.000 = 4.000 + 7.000 = 11.000$. ✔\n\n**Jawaban akhir:** 8 koin\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_31",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Dalam sebuah antrean, Ali berada di urutan ke-$3$ dari depan dan Budi berada di urutan ke-$4$ dari belakang. Di antara Ali dan Budi ada $9$ orang. Berapa banyak orang dalam antrean itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "16"
+      ],
+      "unit": "orang"
+    },
+    "explanation": "**Diketahui:**\n- Ali urutan ke-3 dari depan.\n- Budi urutan ke-4 dari belakang.\n- Di antara Ali dan Budi ada 9 orang.\n\n**Ditanya:** Banyak orang dalam antrean.\n\n**Jawab:**\nDi depan Ali ada $2$ orang.\n\nDi belakang Budi ada $3$ orang.\n\nBanyak orang $= 2 + 1$ (Ali) $+ 9 + 1$ (Budi) $+ 3 = 16$ orang.\n\n**Jawaban akhir:** 16 orang\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_32",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Perhatikan persamaan berikut.\n\n$$\\begin{aligned} \\Diamond + \\Diamond + \\Diamond &= 24 \\\\ \\square + \\square + \\Diamond &= 20 \\\\ \\bigcirc + \\square + \\Diamond &= 18 \\end{aligned}$$\n\nBerapakah nilai dari $\\Diamond \\times \\bigcirc + \\square$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "38"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $\\Diamond + \\Diamond + \\Diamond = 24$\n- $\\square + \\square + \\Diamond = 20$\n- $\\bigcirc + \\square + \\Diamond = 18$\n\n**Ditanya:** Nilai $\\Diamond \\times \\bigcirc + \\square$.\n\n**Jawab:**\nDari persamaan pertama: $\\Diamond = 24 : 3 = 8$.\n\nPersamaan kedua: $\\square + \\square + 8 = 20$, jadi $\\square + \\square = 12$ dan $\\square = 6$.\n\nPersamaan ketiga: $\\bigcirc + 6 + 8 = 18$, jadi $\\bigcirc = 4$.\n\n$\\Diamond \\times \\bigcirc + \\square = 8 \\times 4 + 6 = 32 + 6 = 38$ (kali dikerjakan lebih dulu).\n\n**Jawaban akhir:** 38\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_33",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Penjumlahan bersusun berikut bernilai benar. $A$ dan $B$ adalah angka.\n\n$$\\begin{array}{r} 4\\,6\\,A \\\\ B\\,7 \\\\ \\hline 5\\,6\\,3 \\end{array} +$$\n\nBerapakah nilai $A \\times B - 5$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "49"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 46A + B7 = 563 (A dan B angka 0–9).\n\n**Ditanya:** Nilai $A \\times B - 5$.\n\n**Jawab:**\nKolom satuan: $A + 7$ berakhiran $3$. Karena $A$ paling besar $9$, maka $A + 7 = 13$, jadi $A = 6$ dan ada simpanan $1$.\n\nKolom puluhan: $6 + B + 1$ berakhiran $6$, jadi $6 + B + 1 = 16$, $B = 9$, simpanan $1$.\n\nKolom ratusan: $4 + 1 = 5$. ✔ (Periksa: $466 + 97 = 563$.)\n\n$A \\times B - 5 = 6 \\times 9 - 5 = 54 - 5 = 49$.\n\n**Jawaban akhir:** 49\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_34",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Sebuah bilangan dua angka memiliki jumlah angka-angkanya $9$. Jika angka puluhan dan angka satuannya ditukar, bilangan itu bertambah $27$. Bilangan berapakah itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "36"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan dua angka, jumlah kedua angkanya 9.\n- Jika angkanya ditukar, bilangan bertambah 27.\n\n**Ditanya:** Bilangan tersebut.\n\n**Jawab:**\nBilangan dua angka dengan jumlah angka $9$: $18, 27, 36, 45, 54, 63, 72, 81, 90$.\n\nAgar bertambah setelah ditukar, angka satuan harus lebih besar dari puluhan: $18, 27, 36, 45$.\n\nCoba: $81 - 18 = 63$, $72 - 27 = 45$, $63 - 36 = 27$ ✔, $54 - 45 = 9$.\n\nJadi bilangannya $36$.\n\n**Jawaban akhir:** 36\n\n*Sumber: diadaptasi dari Latihan Grand Final Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_35",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Pak Akbar membeli $126$ bola untuk sekolahnya: bola basket, bola sepak, dan bola voli. Banyak bola basket dua kali banyak bola sepak, dan banyak bola sepak $6$ lebih sedikit daripada bola voli. Berapa banyak bola basket?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "60"
+      ],
+      "unit": "bola"
+    },
+    "explanation": "**Diketahui:**\n- Total bola 126.\n- Bola basket = 2 × bola sepak.\n- Bola sepak = bola voli − 6.\n\n**Ditanya:** Banyak bola basket.\n\n**Jawab:**\nMisalkan bola sepak $= \\square$. Bola basket $= 2 \\times \\square$, bola voli $= \\square + 6$.\n\nJumlah: $\\square + 2 \\times \\square + \\square + 6 = 4 \\times \\square + 6 = 126$.\n\n$4 \\times \\square = 120$, jadi $\\square = 30$.\n\nBola sepak $30$, bola basket $60$, bola voli $36$. Periksa: $30 + 60 + 36 = 126$. ✔\n\n**Jawaban akhir:** 60 bola basket\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_36",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Dani memiliki koin Rp$100$ yang banyaknya dua kali banyak koin Rp$500$-nya. Nilai seluruh koin Rp$100$ dan Rp$500$ milik Dani adalah Rp$8.400$. Berapa selisih banyak koin Rp$100$ dan koin Rp$500$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "12"
+      ],
+      "unit": "koin"
+    },
+    "explanation": "**Diketahui:**\n- Banyak koin Rp100 = 2 × banyak koin Rp500.\n- Nilai seluruh koin Rp8.400.\n\n**Ditanya:** Selisih banyak koin Rp100 dan Rp500.\n\n**Jawab:**\nKelompokkan: setiap $1$ koin Rp$500$ berpasangan dengan $2$ koin Rp$100$. Nilai satu kelompok $= 500 + 2 \\times 100 =$ Rp$700$.\n\nBanyak kelompok $= 8.400 : 700 = 12$.\n\nJadi ada $12$ koin Rp$500$ dan $24$ koin Rp$100$.\n\nSelisih $= 24 - 12 = 12$ koin.\n\n**Jawaban akhir:** 12 koin\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_37",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Layla membeli $90$ buah jeruk. Sebanyak $\\frac{2}{5}$ bagian diberikan kepada teman-teman sekelasnya, $\\frac{1}{6}$ bagian disimpan di kulkas, dan sisanya dimakan habis selama $13$ hari dengan banyak yang sama setiap hari. Berapa jeruk yang dimakan Layla setiap hari?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "3"
+      ],
+      "unit": "buah"
+    },
+    "explanation": "**Diketahui:**\n- Jumlah jeruk 90 buah.\n- 2/5 bagian diberikan, 1/6 bagian disimpan.\n- Sisanya dimakan selama 13 hari.\n\n**Ditanya:** Banyak jeruk yang dimakan setiap hari.\n\n**Jawab:**\n$\\frac{2}{5}$ dari $90$: $90 : 5 = 18$, lalu $18 \\times 2 = 36$ buah diberikan.\n\n$\\frac{1}{6}$ dari $90$: $90 : 6 = 15$ buah disimpan.\n\nSisa $= 90 - 36 - 15 = 39$ buah.\n\nSetiap hari $= 39 : 13 = 3$ buah.\n\n**Jawaban akhir:** 3 buah\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_38",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Operasi $\\#$ didefinisikan dengan aturan $a \\# b = b \\times (a + 1) - a$. Berapakah nilai $2 \\# (1 \\# 3)$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "13"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $a \\# b = b \\times (a + 1) - a$.\n\n**Ditanya:** Nilai $2 \\# (1 \\# 3)$.\n\n**Jawab:**\nKerjakan yang di dalam kurung dulu.\n\n$1 \\# 3 = 3 \\times (1 + 1) - 1 = 3 \\times 2 - 1 = 5$.\n\n$2 \\# 5 = 5 \\times (2 + 1) - 2 = 5 \\times 3 - 2 = 13$.\n\n**Jawaban akhir:** 13\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_39",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Jumlah tiga bilangan asli yang berbeda adalah $20$. Bilangan pertama besarnya $4$ kali jumlah bilangan kedua dan ketiga. Berapakah hasil kali ketiga bilangan itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "48"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Tiga bilangan asli berbeda, jumlahnya 20.\n- Bilangan pertama = 4 × (bilangan kedua + bilangan ketiga).\n\n**Ditanya:** Hasil kali ketiga bilangan.\n\n**Jawab:**\nMisalkan (kedua $+$ ketiga) $= 1$ bagian, maka bilangan pertama $= 4$ bagian. Jumlah semua $= 5$ bagian $= 20$, jadi $1$ bagian $= 4$.\n\nBilangan pertama $= 16$, dan kedua $+$ ketiga $= 4$.\n\nDua bilangan asli berbeda yang jumlahnya $4$: $1$ dan $3$ (karena $2 + 2$ tidak berbeda).\n\nHasil kali $= 16 \\times 1 \\times 3 = 48$.\n\n**Jawaban akhir:** 48\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_40",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Erin mengikuti lomba matematika yang terdiri dari $30$ soal. Jawaban benar diberi nilai $4$, jawaban salah diberi nilai $-2$, dan soal yang tidak dijawab diberi nilai $-1$. Erin menjawab $25$ soal dan $3$ di antaranya salah. Berapa nilai Erin?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "77"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 30 soal; benar +4, salah −2, tidak dijawab −1.\n- Erin menjawab 25 soal, 3 salah.\n\n**Ditanya:** Nilai Erin.\n\n**Jawab:**\nSoal benar $= 25 - 3 = 22$. Soal tidak dijawab $= 30 - 25 = 5$.\n\nNilai benar $= 22 \\times 4 = 88$.\n\nNilai salah $= 3 \\times (-2) = -6$, artinya dikurangi $6$.\n\nNilai kosong $= 5 \\times (-1) = -5$, artinya dikurangi $5$.\n\nNilai Erin $= 88 - 6 - 5 = 77$.\n\n**Jawaban akhir:** 77\n\n*Sumber: diadaptasi dari Grand Final JSO 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

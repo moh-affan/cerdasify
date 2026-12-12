@@ -128,7 +128,8 @@ function parseNumeric(s: string): number | null {
  */
 function extractNumber(s: string): number | null {
   let t = stripNotation(s);
-  t = t.replace(/^(?:[a-z]\s*=\s*|rp\.?\s*)/, '');
+  t = t.replace(/^(?:[a-z]\s*=\s*|rp\.?\s*|pukul\s+|jam\s+)/, '');
+  t = t.replace(/^(\d{1,2}):(\d{2})\b/, '$1.$2'); // waktu "10:00" = "10.00"
   const m = t.match(/^(-?[\d.,]+(?:\s+\d+\s*\/\s*\d+|\s*\/\s*-?[\d.,]+)?|\(\s*-?[\d.,]+\s*\)\s*\/\s*\(\s*-?[\d.,]+\s*\))\s*(.*)$/);
   if (!m) return null;
   const rest = m[2].replace(/^,?-$/, '').trim(); // "Rp22.500,-"
