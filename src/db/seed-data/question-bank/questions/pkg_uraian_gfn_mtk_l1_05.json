@@ -1,0 +1,345 @@
+[
+  {
+    "id": "q_uraian_gfn_l1_81",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Dutra sekarang berumur 11 tahun. Dani berumur 4 tahun lebih tua dari Dutra, dan Dina berumur 2 tahun lebih muda dari Dani. Umur Dina sekarang adalah ... tahun.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "13"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Dutra berumur 11 tahun.\n- Dani 4 tahun lebih tua dari Dutra.\n- Dina 2 tahun lebih muda dari Dani.\n\n**Ditanya:** Umur Dina sekarang.\n\n**Jawab:**\nDani = 11 + 4 = 15 tahun. Dina = 15 − 2 = **13** tahun.\n\n**Jawaban akhir:** 13 tahun\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 2; kunci asli: 13).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_82",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Ibu memiliki 3 uang lembar masing-masing Rp2.000,00 dan 3 uang logam masing-masing Rp500,00. Jumlah uang yang dimiliki Ibu adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Rp7.500,00",
+        "7500"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 3 lembar uang Rp2.000.\n- 3 keping uang logam Rp500.\n\n**Ditanya:** Jumlah uang Ibu.\n\n**Jawab:**\n3 × 2.000 = 6.000 dan 3 × 500 = 1.500. Jumlah 6.000 + 1.500 = **Rp7.500**.\n\n**Jawaban akhir:** Rp7.500,00\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 1; kunci asli: 7.500).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_83",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Pak Ali mempunyai 5 ekor kuda. Jika 2 ekor kuda dijual, maka banyaknya kaki hewan peliharaan Pak Ali yang tersisa adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "12"
+      ],
+      "unit": "kaki"
+    },
+    "explanation": "**Diketahui:**\n- Pak Ali punya 5 ekor kuda.\n- 2 ekor kuda dijual.\n- Seekor kuda berkaki 4.\n\n**Ditanya:** Banyak kaki kuda yang tersisa.\n\n**Jawab:**\nSisa kuda 5 − 2 = 3 ekor. Kaki = 3 × 4 = **12**.\n\n**Jawaban akhir:** 12 kaki\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 12; kunci asli: 12).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_84",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Dalam sebuah antrean ada 5 anak di depan Akbar, sedangkan Wima tepat berada di belakang Akbar. Di belakang Wima ada 7 anak. Berapa jumlah anak dalam antrean?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "14"
+      ],
+      "unit": "anak"
+    },
+    "explanation": "**Diketahui:**\n- Di depan Akbar ada 5 anak.\n- Wima tepat di belakang Akbar.\n- Di belakang Wima ada 7 anak.\n\n**Ditanya:** Jumlah anak dalam antrean.\n\n**Jawab:**\n5 + Akbar + Wima + 7 = 5 + 1 + 1 + 7 = **14** anak.\n\n**Jawaban akhir:** 14 anak\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 13; kunci asli: 14).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_85",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Wima membaca buku dari halaman 12 sampai halaman 33. Berapa halaman buku yang telah dibaca Wima?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "22"
+      ],
+      "unit": "halaman"
+    },
+    "explanation": "**Diketahui:**\n- Wima membaca dari halaman 12 sampai halaman 33.\n\n**Ditanya:** Banyak halaman yang dibaca.\n\n**Jawab:**\n33 − 12 + 1 = **22 halaman** (halaman 12 ikut dibaca).\n\n**Jawaban akhir:** 22 halaman\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 37; kunci asli: 22 halaman).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_86",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Pada bilangan 4096, nilai tempat ratusan ditempati oleh angka ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "0"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 4096.\n\n**Ditanya:** Angka yang menempati nilai tempat ratusan.\n\n**Jawab:**\n4096: 4 ribuan, 0 ratusan, 9 puluhan, 6 satuan. Jadi angka **0**.\n\n**Jawaban akhir:** 0\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 38; kunci asli: 0).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_87",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Jumlah usia Ayah dan Ibu saat ini adalah 70 tahun. Lima tahun yang akan datang, jumlah usia mereka adalah ... tahun.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "80"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Jumlah usia Ayah dan Ibu sekarang 70 tahun.\n\n**Ditanya:** Jumlah usia mereka 5 tahun lagi.\n\n**Jawab:**\nMasing-masing bertambah 5 tahun, jadi jumlahnya bertambah 10: 70 + 10 = **80** tahun.\n\n**Jawaban akhir:** 80 tahun\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 39; kunci asli: 80).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_88",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Di kantin sekolah terdapat 15 meja makan. Tiap meja ditempati 6 siswa. Dari semua siswa di kantin itu terdapat 36 siswa yang makan bakso. Tentukan banyaknya siswa di kantin yang tidak makan bakso.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "54"
+      ],
+      "unit": "siswa"
+    },
+    "explanation": "**Diketahui:**\n- Ada 15 meja, tiap meja 6 siswa.\n- 36 siswa makan bakso.\n\n**Ditanya:** Banyak siswa yang tidak makan bakso.\n\n**Jawab:**\nJumlah siswa 15 × 6 = 90. Yang tidak makan bakso 90 − 36 = **54**.\n\n**Jawaban akhir:** 54 siswa\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 40; kunci asli: 54).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_89",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Pak Ali adalah seorang peternak yang handal dan terkenal di desanya. Beliau mempunyai sapi sebanyak 10 ekor, kambing 25 ekor, dan ayam petelur 30 ekor. Banyak jumlah keseluruhan kaki hewan ternak yang dimiliki Pak Ali adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "200"
+      ],
+      "unit": "kaki"
+    },
+    "explanation": "**Diketahui:**\n- Sapi 10 ekor, kambing 25 ekor, ayam 30 ekor.\n- Sapi dan kambing berkaki 4, ayam berkaki 2.\n\n**Ditanya:** Jumlah seluruh kaki hewan ternak.\n\n**Jawab:**\nSapi 10 × 4 = 40, kambing 25 × 4 = 100, ayam 30 × 2 = 60. Total **200 kaki**.\n\n**Jawaban akhir:** 200 kaki\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 18; kunci asli: 200 kaki).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_90",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Jika berat sebuah semangka sama dengan 4 buah manggis, maka berat 4 semangka sama dengan ... manggis.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "16"
+      ],
+      "unit": "manggis"
+    },
+    "explanation": "**Diketahui:**\n- Berat 1 semangka = berat 4 manggis.\n\n**Ditanya:** Berat 4 semangka sama dengan berapa manggis.\n\n**Jawab:**\n4 × 4 = **16** manggis.\n\n**Jawaban akhir:** 16 manggis\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 31; kunci asli: 16).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_91",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Ada 15 anak yang sedang antre membeli es krim. Rosa berada di urutan ke-5 dari depan, sedangkan Erin berada di urutan ke-3 dari belakang. Banyaknya anak yang berada di antara Rosa dan Erin adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "7"
+      ],
+      "unit": "anak"
+    },
+    "explanation": "**Diketahui:**\n- Ada 15 anak dalam antrean.\n- Rosa urutan ke-5 dari depan.\n- Erin urutan ke-3 dari belakang.\n\n**Ditanya:** Banyak anak di antara Rosa dan Erin.\n\n**Jawab:**\nErin di urutan 15 − 3 + 1 = 13 dari depan. Di antara urutan 5 dan 13 ada urutan 6 sampai 12, yaitu **7** anak.\n\n**Jawaban akhir:** 7 anak\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 36; kunci asli: 7).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_92",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Perhatikan penjumlahan berikut.\n\n$$\\begin{array}{r} A\\,B \\\\ A\\,B \\\\ A\\,B \\\\ \\hline 1\\,6\\,8 \\end{array} +$$\n\nMaka nilai dari A adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "5"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- AB + AB + AB = 168 (penjumlahan bersusun, A dan B angka).\n\n**Ditanya:** Nilai A.\n\n**Jawab:**\nAB + AB + AB = 3 × AB = 168, jadi AB = 168 : 3 = 56. Nilai A = **5** (B = 6).\n\n**Jawaban akhir:** 5\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 14; kunci asli: 5).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_93",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Di halaman sekolah terdapat tumpukan bata sebanyak 121 buah. Bata-bata itu harus dipindahkan ke tempat lain. Berapa orang anak diperlukan untuk memindahkannya jika banyaknya anak sama dengan banyaknya bata yang dipindahkan setiap anak?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "11"
+      ],
+      "unit": "anak"
+    },
+    "explanation": "**Diketahui:**\n- Ada 121 bata.\n- Banyak anak = banyak bata yang dipindahkan setiap anak.\n\n**Ditanya:** Banyak anak yang diperlukan.\n\n**Jawab:**\nCari bilangan yang dikali dirinya sendiri sama dengan 121: 11 × 11 = 121. Jadi diperlukan **11** anak, masing-masing memindahkan 11 bata.\n\n**Jawaban akhir:** 11 anak\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 16; kunci asli: 11).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_94",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Luas sebuah kebun durian Pak Yasin yang berbentuk persegi sama dengan luas sebuah sawahnya yang berbentuk persegi panjang. Jika diketahui panjang persegi panjangnya 36 m dan lebarnya 16 m, berapa panjang sisi persegi kebun milik Pak Yasin tersebut?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "24"
+      ],
+      "unit": "m"
+    },
+    "explanation": "**Diketahui:**\n- Luas kebun persegi = luas sawah persegi panjang.\n- Sawah: panjang 36 m, lebar 16 m.\n\n**Ditanya:** Panjang sisi kebun persegi.\n\n**Jawab:**\nLuas sawah 36 × 16 = 576 m². Sisi persegi × sisi persegi = 576, dan 24 × 24 = 576. Jadi sisinya **24** m.\n\n**Jawaban akhir:** 24 m\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 19; kunci asli: 24).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_95",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Selisih uang Adik dan Kakak Rp20.000,00. Dua kali uang Kakak ditambah uang Adik berjumlah Rp50.000,00. Uang Adik tiga kali uang Kakak. Jumlah uang mereka sebenarnya adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Rp40.000,00",
+        "40000"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Uang Adik = 3 × uang Kakak.\n- 2 × uang Kakak + uang Adik = Rp50.000.\n- Selisih uang mereka Rp20.000.\n\n**Ditanya:** Jumlah uang Adik dan Kakak.\n\n**Jawab:**\nUang Adik = 3 × uang Kakak. 2 × Kakak + 3 × Kakak = 5 × Kakak = 50.000, jadi Kakak = 10.000 dan Adik = 30.000 (selisih 20.000 ✓). Jumlah uang mereka **Rp40.000,00**.\n\n**Jawaban akhir:** Rp40.000,00\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 10; kunci asli: Rp40.000,00).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_96",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Diketahui 30% dari suatu bilangan sama dengan 60% dari bilangan lainnya. Jika jumlah kedua bilangan tersebut sama dengan 45, maka selisih kedua bilangan tersebut adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "15"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 30% bilangan pertama = 60% bilangan kedua.\n- Jumlah kedua bilangan 45.\n\n**Ditanya:** Selisih kedua bilangan.\n\n**Jawab:**\n30% bilangan pertama = 60% bilangan kedua, jadi bilangan pertama 2 kali bilangan kedua. 3 bagian = 45, 1 bagian = 15. Bilangannya 30 dan 15, selisih **15**.\n\n**Jawaban akhir:** 15\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2025 Matematika Level 1 (nomor 30; kunci asli: 15).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_97",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "2026 + 6202 = 2222 + 0000 + 2222 + …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "3784",
+        "3.784"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 2026 + 6202 = 2222 + 0000 + 2222 + ….\n\n**Ditanya:** Bilangan yang mengisi titik-titik.\n\n**Jawab:**\nRuas kiri = 8.228. Ruas kanan sudah 4.444. Yang kurang = 8.228 − 4.444 = **3.784**.\n\n**Jawaban akhir:** 3784\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 15; kunci asli: 3784).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_98",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Perhatikan pola berikut:\n\n$$\\begin{array}{c} 1 \\\\ 2\\quad 4 \\\\ 3\\quad 6\\quad 9 \\\\ 4\\quad A\\quad 12\\quad 16 \\\\ 5\\quad B\\quad E\\quad 20\\quad F \\\\ 6\\quad C\\quad D\\quad 24\\quad G\\quad H \\end{array}$$\n\nJika pola dilanjutkan sampai baris ke-7, maka jumlah angka pada baris ke-7 adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "196"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Baris ke-n berisi n, 2n, 3n, …, n × n.\n\n**Ditanya:** Jumlah angka pada baris ke-7.\n\n**Jawab:**\nBaris ke-7: 7, 14, 21, 28, 35, 42, 49 = 7 × (1 + 2 + … + 7) = 7 × 28 = **196**.\n\n**Jawaban akhir:** 196\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 2; kunci asli: 196).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_99",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Sebuah taman berbentuk lingkaran berjari-jari 14 meter. Intan berlari mengelilingi taman sejauh 6 km. Banyak putaran minimal yang harus ia tempuh adalah … (π = 22/7)",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "69"
+      ],
+      "unit": "putaran"
+    },
+    "explanation": "**Diketahui:**\n- Taman lingkaran berjari-jari 14 m, π = 22/7.\n- Intan berlari sejauh (paling sedikit) 6 km.\n\n**Ditanya:** Banyak putaran minimal.\n\n**Jawab:**\nKeliling = 2 × 22/7 × 14 = 88 m. 6 km = 6.000 m. 6.000 : 88 = 68,18… → agar mencapai 6 km dibutuhkan minimal **69** putaran.\n\n**Jawaban akhir:** 69 putaran\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 21; kunci asli: 69).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_100",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Hanik menulis angka berurutan dari 1 sampai 111 seperti berikut.\n\n12345678910111213141516…..107108109110111\n\nBanyak digit angka yang belum tertulis (tertutup tanda titik-titik) adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "187"
+      ],
+      "unit": "digit"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 1 sampai 111 ditulis berurutan.\n- Yang tampak: 1–16 dan 107–111.\n\n**Ditanya:** Banyak digit yang tertutup titik-titik.\n\n**Jawab:**\nTotal digit 1–111: 9 (1–9) + 180 (10–99) + 36 (100–111) = 225.\nYang sudah tertulis: 1–16 → 9 + 14 = 23 digit, dan 107–111 → 5 × 3 = 15 digit. Total 38.\nBelum tertulis = 225 − 38 = **187**.\n\n**Jawaban akhir:** 187 digit\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 5; kunci asli: 187).*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

@@ -1,0 +1,345 @@
+[
+  {
+    "id": "q_uraian_gfn_l1_61",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Tiga setengah lusin = … buah.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "42"
+      ],
+      "unit": "buah"
+    },
+    "explanation": "**Diketahui:**\n- 1 lusin = 12 buah.\n- Banyak barang: tiga setengah lusin.\n\n**Ditanya:** Banyak barang dalam buah.\n\n**Jawab:**\n1 lusin = 12. 3½ × 12 = 36 + 6 = **42** buah.\n\n**Jawaban akhir:** 42 buah\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 4; kunci asli: 42).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_62",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Kak Rosa menukarkan selembar uang sepuluh ribuan ke uang logam lima ratusan. Kak Rosa akan mendapatkan uang logam lima ratusan sebanyak .... buah",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "20"
+      ],
+      "unit": "keping"
+    },
+    "explanation": "**Diketahui:**\n- Selembar uang Rp10.000 ditukar dengan uang logam Rp500.\n\n**Ditanya:** Banyak uang logam Rp500 yang didapat.\n\n**Jawab:**\n10.000 : 500 = **20** keping.\n\n**Jawaban akhir:** 20 keping\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 6; kunci asli: 20).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_63",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Jika masing-masing kotak diganti dengan bilangan 21, 13, 23, dan 19 tanpa pengulangan sehingga\n\nA < B < C < D\n\nmaka isi kotak C adalah bilangan …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "21"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 21, 13, 23, 19 diisikan ke kotak A, B, C, D tanpa pengulangan.\n- A < B < C < D.\n\n**Ditanya:** Isi kotak C.\n\n**Jawab:**\nUrutkan: 13 < 19 < 21 < 23. Kotak C (urutan ketiga) = **21**.\n\n**Jawaban akhir:** 21\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 7; kunci asli: 21).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_64",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan bahwa:\n\n2 ⊗ 5 = 2 + 5\n8 ⊝ 5 = 8 − 5\n\nMaka hasil dari 3 ⊗ 5 + 5 ⊝ 3 adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "10"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- 2 ⊗ 5 = 2 + 5, artinya ⊗ berarti tambah.\n- 8 ⊝ 5 = 8 − 5, artinya ⊝ berarti kurang.\n\n**Ditanya:** Hasil 3 ⊗ 5 + 5 ⊝ 3.\n\n**Jawab:**\n3 ⊗ 5 = 3 + 5 = 8 dan 5 ⊝ 3 = 5 − 3 = 2. Jumlahnya **10**.\n\n**Jawaban akhir:** 10\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 9; kunci asli: 10).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_65",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola bilangan berikut:\n\n1, 2, 4, ∆, 11, 16\n\nMaka hasil dari ∆ + 3 adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "10"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Pola bilangan 1, 2, 4, ∆, 11, 16.\n\n**Ditanya:** Hasil ∆ + 3.\n\n**Jawab:**\nSelisihnya bertambah: +1, +2, +3, +4, +5. ∆ = 4 + 3 = 7 (cek: 7 + 4 = 11). ∆ + 3 = **10**.\n\n**Jawaban akhir:** 10\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 8; kunci asli: 10).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_66",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Jam tangan Erin menunjukkan pukul 13.28, sedangkan jam dindingnya menunjukkan pukul 15.13. Selisih kedua jam tersebut adalah … menit.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "105"
+      ],
+      "unit": "menit"
+    },
+    "explanation": "**Diketahui:**\n- Jam tangan menunjukkan pukul 13.28.\n- Jam dinding menunjukkan pukul 15.13.\n\n**Ditanya:** Selisih kedua jam dalam menit.\n\n**Jawab:**\n13.28 → 14.28 = 60 menit, 14.28 → 15.13 = 45 menit. Total **105 menit**.\n\n**Jawaban akhir:** 105 menit\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 11; kunci asli: 105).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_67",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "26 jam 26 menit = … menit.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "1586",
+        "1.586"
+      ],
+      "unit": "menit"
+    },
+    "explanation": "**Diketahui:**\n- Waktu 26 jam 26 menit.\n- 1 jam = 60 menit.\n\n**Ditanya:** Waktu tersebut dalam menit.\n\n**Jawab:**\n26 × 60 = 1.560, ditambah 26 → **1.586** menit.\n\n**Jawaban akhir:** 1586 menit\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 24; kunci asli: 1586).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_68",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Angka-angka 2, 4, dan 7 digunakan untuk menyusun bilangan 2 angka $\\overline{AB}$ (angka tidak berulang). Selisih bilangan terbesar dengan bilangan terkecil yang dapat disusun adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "50"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Angka 2, 4, dan 7 disusun menjadi bilangan 2 angka tanpa pengulangan.\n\n**Ditanya:** Selisih bilangan terbesar dan terkecil yang dapat disusun.\n\n**Jawab:**\nTerbesar 74, terkecil 24. Selisih 74 − 24 = **50**.\n\n**Jawaban akhir:** 50\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 26; kunci asli: 50).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_69",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah kue ulang tahun bundar dipotong 3 kali melalui titik tengahnya sehingga besar potongannya sama. Banyak potongan kue yang didapat adalah … potong.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "6"
+      ],
+      "unit": "potong"
+    },
+    "explanation": "**Diketahui:**\n- Kue bundar dipotong 3 kali lurus melalui titik tengahnya.\n- Besar potongannya sama.\n\n**Ditanya:** Banyak potongan kue.\n\n**Jawab:**\nSetiap potongan lurus melalui titik tengah membelah kue menjadi 2 bagian di kedua sisi. 3 potongan → 3 × 2 = **6** potong.\n\n**Jawaban akhir:** 6 potong\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 12; kunci asli: 6).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_70",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Karina dan Rahmah pergi bersama ke perpustakaan pada suatu hari. Karina pergi ke perpustakaan setiap 6 hari, sedangkan Rahmah setiap 8 hari. Mereka akan bersama-sama ke perpustakaan lagi setelah … hari.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "24"
+      ],
+      "unit": "hari"
+    },
+    "explanation": "**Diketahui:**\n- Karina ke perpustakaan setiap 6 hari.\n- Rahmah setiap 8 hari.\n- Hari ini mereka pergi bersama.\n\n**Ditanya:** Setelah berapa hari mereka bersama lagi.\n\n**Jawab:**\nSoal \"bersama lagi\" memakai KPK. KPK(6, 8) = **24** hari.\n\n**Jawaban akhir:** 24 hari\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 13; kunci asli: 24).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_71",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Pak Yasin menulis bilangan mulai dari 1 hingga 24 di papan tulis: 1, 2, 3, 4, 5, …, 22, 23, 24. Banyak angka 2 yang telah ditulis adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "8"
+      ],
+      "unit": "angka"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 1 sampai 24 ditulis di papan.\n\n**Ditanya:** Banyak angka 2 yang ditulis.\n\n**Jawab:**\nSatuan 2: 2, 12, 22 → 3. Puluhan 2: 20–24 → 5. Total **8**.\n\n**Jawaban akhir:** 8 angka\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 20; kunci asli: 8).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_72",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Nilai dari penjumlahan bilangan berurutan 1, 2, 3, 1, 2, 3, 1, 2, 3, … hingga 27 bilangan adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "54"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Barisan 1, 2, 3, 1, 2, 3, … diulang.\n- Dijumlahkan sampai 27 bilangan.\n\n**Ditanya:** Jumlah 27 bilangan pertama.\n\n**Jawab:**\n27 bilangan = 9 kelompok (1, 2, 3). Setiap kelompok berjumlah 6. 9 × 6 = **54**.\n\n**Jawaban akhir:** 54\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 19; kunci asli: 54).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_73",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jarak rumah Vadya ke sekolah 450 meter, sedangkan rumah Enggar 625 meter dari sekolah dengan arah yang berlawanan. Sepulang sekolah Vadya pergi ke rumah Enggar lalu kembali ke rumahnya. Jarak yang ditempuh Vadya pulang pergi (rumah Vadya – rumah Enggar – rumah Vadya) adalah … meter.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "2150",
+        "2.150"
+      ],
+      "unit": "meter"
+    },
+    "explanation": "**Diketahui:**\n- Rumah Vadya 450 m dari sekolah.\n- Rumah Enggar 625 m dari sekolah, arahnya berlawanan.\n- Vadya pergi ke rumah Enggar lalu kembali ke rumahnya.\n\n**Ditanya:** Jarak pulang pergi rumah Vadya – rumah Enggar – rumah Vadya.\n\n**Jawab:**\nKarena arahnya berlawanan, rumah Vadya ke rumah Enggar = 450 + 625 = 1.075 m. Pulang pergi = 2 × 1.075 = **2.150 m**.\n\n**Jawaban akhir:** 2150 meter\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 23; kunci asli: 2.150).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_74",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Sebidang tanah panjangnya 12 meter dan lebarnya 5 meter. Jika tanah tersebut dijual dengan harga Rp25.000,00/m², harga jual seluruh tanah tersebut adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Rp1.500.000,00",
+        "1500000"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Tanah berukuran 12 m × 5 m.\n- Harga Rp25.000 setiap m².\n\n**Ditanya:** Harga jual seluruh tanah.\n\n**Jawab:**\nLuas = 12 × 5 = 60 m². Harga = 60 × 25.000 = **Rp1.500.000**. (Rp850.000 adalah jawaban jika memakai keliling.)\n\n**Jawaban akhir:** Rp1.500.000,00\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 34; kunci asli: Rp1.500.000,00).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_75",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Perhatikan bahwa:\n\n⊗ + ⊝ + ⊠ = 12\n⊗ × ⊝ = 12\n⊝ + 1 = ⊠\n\nMaka hasil dari ⊗ × ⊠ adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "15"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- ⊗ + ⊝ + ⊠ = 12.\n- ⊗ × ⊝ = 12.\n- ⊝ + 1 = ⊠.\n\n**Ditanya:** Hasil ⊗ × ⊠.\n\n**Jawab:**\nCoba pasangan kali 12 untuk (⊗, ⊝): (3, 4) → ⊠ = 5, jumlah 3 + 4 + 5 = 12 ✓. Pasangan lain tidak menghasilkan 12. ⊗ × ⊠ = 3 × 5 = **15**.\n\n**Jawaban akhir:** 15\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 16; kunci asli: 15).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_76",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jarak kota A dan B sejauh 60 km. Seorang pelajar pulang dari kota B ke kota A naik sepeda dengan kecepatan 15 km/jam. Ia berangkat pukul 07.00. Di tengah perjalanan ia istirahat 2 kali, masing-masing selama ¼ jam. Pelajar itu sampai di kota A pada pukul …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "11.30"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Jarak kota B ke kota A 60 km.\n- Kecepatan sepeda 15 km/jam, berangkat pukul 07.00.\n- Istirahat 2 kali, masing-masing ¼ jam.\n\n**Ditanya:** Pukul berapa ia sampai di kota A.\n\n**Jawab:**\nWaktu bersepeda = 60 : 15 = 4 jam. Istirahat 2 × ¼ jam = 30 menit. 07.00 + 4 jam 30 menit = **11.30**.\n\n**Jawaban akhir:** pukul 11.30\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 17; kunci asli: 11.30).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_77",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jarak Jakarta–Bogor adalah 120 km. Senja bersepeda dari Jakarta ke Bogor, berangkat pukul 08.00. Selama perjalanan Senja istirahat 2 kali, masing-masing 0,25 jam, dan tiba di Bogor pukul 12.30. Kecepatan rata-rata Senja bersepeda adalah … km/jam.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "30"
+      ],
+      "unit": "km/jam"
+    },
+    "explanation": "**Diketahui:**\n- Jarak Jakarta–Bogor 120 km.\n- Berangkat 08.00, tiba 12.30.\n- Istirahat 2 kali, masing-masing 0,25 jam.\n\n**Ditanya:** Kecepatan rata-rata bersepeda.\n\n**Jawab:**\n08.00 → 12.30 = 4,5 jam, dikurangi istirahat 0,5 jam = 4 jam bersepeda. Kecepatan = 120 : 4 = **30 km/jam**.\n\n**Jawaban akhir:** 30 km/jam\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 18; kunci asli: 30).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_78",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Tiga dadu dilempar bersamaan. Jika ada mata dadu yang sama, pelemparan diulang. Setelah ketiga mata dadu berlainan, semua mata dadu dijumlahkan dan hasilnya 14. Nilai dadu terkecil yang muncul adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "3"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Tiga dadu, ketiga mata dadu berlainan.\n- Jumlah mata dadu 14.\n\n**Ditanya:** Mata dadu terkecil yang muncul.\n\n**Jawab:**\nCari tiga angka berbeda dari 1–6 berjumlah 14: 6 + 5 + 3 = 14. (6 + 4 + 4 dan 5 + 5 + 4 memakai angka kembar.) Satu-satunya kemungkinan {3, 5, 6} → terkecil **3**.\n\n**Jawaban akhir:** 3\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 30; kunci asli: 3).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_79",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Perhatikan pola berikut:\n\n$$\\begin{array}{c} 1 \\\\ 2\\quad 4 \\\\ 3\\quad 6\\quad 9 \\\\ 4\\quad A\\quad 12\\quad 16 \\\\ 5\\quad B\\quad E\\quad 20\\quad F \\\\ 6\\quad C\\quad D\\quad 24\\quad G\\quad H \\end{array}$$\n\nNilai A + B − C + D − E + F − G + H = …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "40"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Baris ke-n berisi bilangan n, 2n, 3n, …, n × n (lihat pola).\n\n**Ditanya:** Nilai A + B − C + D − E + F − G + H.\n\n**Jawab:**\nBaris ke-n berisi n × 1, n × 2, …, n × n. Jadi A = 8, B = 10, E = 15, F = 25, C = 12, D = 18, G = 30, H = 36.\n8 + 10 − 12 + 18 − 15 + 25 − 30 + 36 = **40**.\n\n**Jawaban akhir:** 40\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 1; kunci asli: 40).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_80",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Digit ke-2026 dari bilangan 202620202620202620202620… adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "6"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 202620202620… (pola berulang).\n\n**Ditanya:** Digit ke-2026.\n\n**Jawab:**\nPola \"202620\" (6 digit) berulang. 2026 : 6 = 337 sisa 4 → digit ke-4 dalam pola: 2-0-2-**6**.\n\n**Jawaban akhir:** 6\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final JSO 2026 Matematika Level 1 (nomor 14; kunci asli: 6).*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

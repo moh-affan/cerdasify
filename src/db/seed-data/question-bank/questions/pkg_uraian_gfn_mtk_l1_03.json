@@ -1,0 +1,343 @@
+[
+  {
+    "id": "q_uraian_gfn_l1_41",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Intan membeli sebuah buku yang harganya Rp3.500,- dan membayar dengan selembar uang sepuluh ribuan, maka kembalian yang didapat Intan adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Rp6.500,00",
+        "6500"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Harga buku Rp3.500.\n- Dibayar dengan selembar uang Rp10.000.\n\n**Ditanya:** Uang kembalian Intan.\n\n**Jawab:**\nKembalian $= 10.000 - 3.500 = 6.500$.\n\n**Jawaban akhir:** Rp6.500,00\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 17; kunci asli: 6500).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_42",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Pada antrian tiket masuk ke Ancol ada $9$ orang di depan Mutia dan ada $8$ orang di belakang Mutia. Maka jumlah seluruh orang yang ikut antrian adalah … orang.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "18"
+      ],
+      "unit": "orang"
+    },
+    "explanation": "**Diketahui:**\n- Di depan Mutia ada 9 orang.\n- Di belakang Mutia ada 8 orang.\n\n**Ditanya:** Jumlah seluruh orang dalam antrean.\n\n**Jawab:**\nJangan lupa menghitung Mutia sendiri!\nJumlah seluruh orang $= 9\\text{ (di depan)} + 1\\text{ (Mutia)} + 8\\text{ (di belakang)} = 18$ orang.\n\n**Jawaban akhir:** 18 orang\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 28; kunci asli: 18).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_43",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Om Ali membeli $80$ kue dan membagi kue-kue tersebut pada tiga anak secara merata. Maka kue tersebut akan tersisa sebanyak …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "2"
+      ],
+      "unit": "kue"
+    },
+    "explanation": "**Diketahui:**\n- Om Ali membeli 80 kue.\n- Kue dibagi rata kepada 3 anak.\n\n**Ditanya:** Banyak kue yang tersisa.\n\n**Jawab:**\nBagi $80$ dengan $3$:\n$$80 = 3 \\times 26 + 2$$\nMasing-masing anak mendapat $26$ kue dan tersisa $2$ kue.\n\n**Jawaban akhir:** 2 kue\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 30; kunci asli: 2).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_44",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Anton memiliki 40 kelereng hitam dan 30 kelereng putih. Jika setengah kelereng hitam hilang, kelereng Anton tersisa...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "50"
+      ],
+      "unit": "kelereng"
+    },
+    "explanation": "**Diketahui:**\n- Kelereng hitam 40, kelereng putih 30.\n- Setengah kelereng hitam hilang.\n\n**Ditanya:** Banyak kelereng Anton yang tersisa.\n\n**Jawab:**\nYang hilang hanya ½ × 40 = 20 kelereng hitam. Sisa 70 − 20 = **50**.\n\n**Jawaban akhir:** 50 kelereng\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 29; kunci asli: 50).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_45",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Aku adalah sebuah bilangan. Jika aku ditambah 4 kemudian dikali 5, hasilnya 30. Aku adalah bilangan...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "2"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Suatu bilangan ditambah 4, lalu dikali 5, hasilnya 30.\n\n**Ditanya:** Bilangan tersebut.\n\n**Jawab:**\nKerja mundur: 30 : 5 = 6, lalu 6 − 4 = **2**.\n\n**Jawaban akhir:** 2\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 28; kunci asli: 2).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_46",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Sebanyak 3 peti masing-masing berisi 8 kotak obat. Semua obat akan dikirim ke 6 apotek dengan jumlah sama banyak. Setiap apotek menerima ... kotak obat.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "4"
+      ],
+      "unit": "kotak"
+    },
+    "explanation": "**Diketahui:**\n- Ada 3 peti, masing-masing berisi 8 kotak obat.\n- Semua obat dibagi sama banyak ke 6 apotek.\n\n**Ditanya:** Banyak kotak obat yang diterima setiap apotek.\n\n**Jawab:**\nTotal 3 × 8 = 24 kotak. 24 : 6 = **4** kotak per apotek.\n\n**Jawaban akhir:** 4 kotak\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 32; kunci asli: 4).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_47",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Dalam sebuah antrean ada 25 anak di depan Adi, sedangkan Budi tepat berada di belakang Adi. Di belakang Budi ada 8 anak. Berapa jumlah antrean?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "35"
+      ],
+      "unit": "anak"
+    },
+    "explanation": "**Diketahui:**\n- Di depan Adi ada 25 anak.\n- Budi tepat di belakang Adi.\n- Di belakang Budi ada 8 anak.\n\n**Ditanya:** Jumlah anak dalam antrean.\n\n**Jawab:**\n25 anak + Adi + Budi + 8 anak = 25 + 1 + 1 + 8 = **35**. Jangan lupa menghitung Adi dan Budi!\n\n**Jawaban akhir:** 35 anak\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 6; kunci asli: 35).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_48",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Berapakah hasil dari $1\\text{ gross} + 3\\text{ lusin} + 20\\text{ buah} = \\dots\\text{ buah}$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "200"
+      ],
+      "unit": "buah"
+    },
+    "explanation": "**Diketahui:**\n- 1 gros = 144 buah.\n- 1 lusin = 12 buah.\n- Yang dijumlahkan: 1 gros + 3 lusin + 20 buah.\n\n**Ditanya:** Hasilnya dalam buah.\n\n**Jawab:**\nIngat konversi satuan jumlah:\n- $1\\text{ gross} = 144\\text{ buah}$\n- $3\\text{ lusin} = 3 \\times 12 = 36\\text{ buah}$\n\nTotal $= 144 + 36 + 20 = 200\\text{ buah}$.\n\n**Jawaban akhir:** 200 buah\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 10; kunci asli: 200).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_49",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Hasil dari 17 + 5 × 6 − 22 adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "25"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bentuk hitung: 17 + 5 × 6 − 22.\n\n**Ditanya:** Hasil hitungnya.\n\n**Jawab:**\nPerkalian dikerjakan lebih dulu: 5 × 6 = 30. Lalu 17 + 30 − 22 = **25**.\n\n**Jawaban akhir:** 25\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 30; kunci asli: 25).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_50",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Selisih nilai angka $4$ dan $5$ pada bilangan $7465$ adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "395"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 7465.\n\n**Ditanya:** Selisih nilai angka 4 dan nilai angka 5.\n\n**Jawab:**\nPada bilangan $7465$:\n- Angka $4$ menempati nilai tempat ratusan $\\to$ nilainya $400$.\n- Angka $5$ menempati nilai tempat satuan $\\to$ nilainya $5$.\n\nSelisih nilainya $= 400 - 5 = 395$.\n\n**Jawaban akhir:** 395\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 18; kunci asli: 395).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_51",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Jono menulis bilangan dari 1 hingga 25 di papan tulis: 1 2 3 4 5 6 7 8 9 10 11 12 ⋯ 25. Ada berapa angka 2 yang telah ditulis?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "9"
+      ],
+      "unit": "angka"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan 1 sampai 25 ditulis di papan tulis.\n\n**Ditanya:** Banyak angka 2 yang ditulis.\n\n**Jawab:**\nSatuan 2: 2, 12, 22 → 3 angka. Puluhan 2: 20, 21, 22, 23, 24, 25 → 6 angka. Total 3 + 6 = **9** (22 memuat dua angka 2).\n\n**Jawaban akhir:** 9 angka\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 4; kunci asli: 9).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_52",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Ada berapa bilangan kelipatan 6 di antara 10 dan 30?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "3"
+      ],
+      "unit": "bilangan"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan kelipatan 6.\n- Dicari yang terletak di antara 10 dan 30.\n\n**Ditanya:** Banyak bilangan kelipatan 6 di antara 10 dan 30.\n\n**Jawab:**\nKelipatan 6: 6, 12, 18, 24, 30. Di antara 10 dan 30: 12, 18, 24 → **3**.\n\n**Jawaban akhir:** 3 bilangan\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 23; kunci asli: 3).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_53",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Banyaknya bilangan genap antara angka 18 sampai 42 (18 dan 42 ikut dihitung) adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "13"
+      ],
+      "unit": "bilangan"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan genap dari 18 sampai 42.\n- 18 dan 42 ikut dihitung.\n\n**Ditanya:** Banyak bilangan genap tersebut.\n\n**Jawab:**\nBilangan genap: 18, 20, 22, …, 42. Banyaknya = (42 − 18) : 2 + 1 = 12 + 1 = **13**.\n\n**Jawaban akhir:** 13 bilangan\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (bagian soal tambahan naskah; kunci asli: 13).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_54",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Berapakah hasil dari 70 − 69 + 68 − 67 + … + 4 − 3 + 2 − 1?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "35"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bentuk hitung: 70 − 69 + 68 − 67 + … + 4 − 3 + 2 − 1.\n\n**Ditanya:** Hasil hitungnya.\n\n**Jawab:**\nPasangkan: (70 − 69) + (68 − 67) + … + (2 − 1). Setiap pasangan bernilai 1, dan ada 70 : 2 = 35 pasangan. Hasil **35**.\n\n**Jawaban akhir:** 35\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 12; kunci asli: 35).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_55",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Banyaknya bilangan ganjil dan prima antara 29 sampai 49 (29 dan 49 ikut dihitung) adalah ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "6"
+      ],
+      "unit": "bilangan"
+    },
+    "explanation": "**Diketahui:**\n- Bilangan ganjil dan prima dari 29 sampai 49.\n- 29 dan 49 ikut dihitung.\n\n**Ditanya:** Banyak bilangan ganjil yang prima tersebut.\n\n**Jawab:**\nBilangan prima dari 29 sampai 49: 29, 31, 37, 41, 43, 47 (semuanya ganjil). 33, 35, 39, 45, 49 bukan prima. Jadi ada **6** bilangan.\n\n**Jawaban akhir:** 6 bilangan\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (bagian soal tambahan naskah; kunci asli: 6).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_56",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "Jika $19 \\times 20 = 19 \\times \\oplus - 19 \\times 1$, maka nilai $\\oplus$ adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "21"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $19 \\times 20 = 19 \\times \\oplus - 19 \\times 1$.\n\n**Ditanya:** Nilai $\\oplus$.\n\n**Jawab:**\nGunakan sifat distributif pada ruas kanan:\n$$19 \\times 20 = 19 \\times (\\oplus - 1)$$\nMaka $20 = \\oplus - 1 \\implies \\oplus = 21$.\n\n**Jawaban akhir:** 21\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 16; kunci asli: 21).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_57",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Jika hasil kali tiga bilangan bulat positif adalah $2025$, maka hasil penjumlahan maksimum dari tiga bilangan tersebut adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "2027"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Hasil kali tiga bilangan bulat positif adalah 2025.\n\n**Ditanya:** Jumlah terbesar yang mungkin dari ketiga bilangan.\n\n**Jawab:**\nAgar jumlah tiga bilangan bulat positif dengan hasil kali tetap ($2025$) sebesar mungkin, buat dua bilangan sekecil mungkin yaitu $1$ dan $1$, serta bilangan ketiga sebesar mungkin yaitu $2025$:\n$$1 \\times 1 \\times 2025 = 2025$$\nHasil penjumlahan maksimum $= 1 + 1 + 2025 = 2027$.\n\n**Jawaban akhir:** 2027\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 12; kunci asli: 2027).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_58",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Diketahui bilangan 2 angka $\\overline{ab}$. Dengan menambahkan angka 1 di belakang akan menjadi $\\overline{ab1}$, dan dengan menambahkan 1 di depan menjadi $\\overline{1ab}$. Ternyata selisih $\\overline{ab1}$ dengan $\\overline{1ab}$ adalah 414. Huruf b mewakili angka ...",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "7"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bilangan dua angka $\\overline{ab}$.\n- $\\overline{ab1} - \\overline{1ab} = 414$.\n\n**Ditanya:** Angka yang diwakili huruf b.\n\n**Jawab:**\nMisal n = $\\overline{ab}$. Maka $\\overline{ab1}$ = 10n + 1 dan $\\overline{1ab}$ = 100 + n. Selisih: 10n + 1 − 100 − n = 9n − 99 = 414 → 9n = 513 → n = 57. Jadi b = **7**. Cek: 571 − 157 = 414 ✓.\n\n**Jawaban akhir:** 7\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (nomor 9; kunci asli: 7).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_59",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jumlah dari 18 + 81 adalah 99, sehingga 18 dan 81 kita sebut pasangan bilangan 2 angka TERBALIK, karena jika posisi satuan dan puluhannya ditukar lalu kedua bilangan dijumlahkan hasilnya 99. Ada berapa pasang bilangan 2 angka TERBALIK?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "4"
+      ],
+      "unit": "pasang"
+    },
+    "explanation": "**Diketahui:**\n- Pasangan bilangan 2 angka TERBALIK: angka puluhan dan satuan ditukar, jumlah keduanya 99 (contoh 18 dan 81).\n\n**Ditanya:** Banyak pasangan bilangan 2 angka TERBALIK.\n\n**Jawab:**\nBilangan $\\overline{ab}$ + $\\overline{ba}$ = 11 × (a + b) = 99, jadi a + b = 9. Kedua bilangan harus 2 angka (a dan b bukan 0):\n18 & 81, 27 & 72, 36 & 63, 45 & 54 → **4 pasang** (8 bilangan).\n\n**Jawaban akhir:** 4 pasang\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2024 Matematika Level 1 (bagian soal tambahan naskah; kunci asli: 4).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_60",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Digit terakhir dari $123456^1 + 123456^2 + 123456^3 + \\dots + 123456^{123456}$ adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "6"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Bentuk jumlah: $123456^1 + 123456^2 + \\dots + 123456^{123456}$.\n\n**Ditanya:** Digit (angka) terakhir dari hasil jumlahnya.\n\n**Jawab:**\nBilangan yang berakhiran angka $6$ apabila dipangkatkan bilangan bulat positif berapa pun akan selalu memiliki digit terakhir $6$ ($6^1 = 6$, $6^2 = 36$, $6^3 = 216$, dst.).\n\nKarena terdapat $123.456$ suku yang masing-masing berakhiran $6$, maka digit terakhir dari jumlahnya sama dengan digit terakhir dari:\n$$123.456 \\times 6 \\equiv 6 \\times 6 = 36 \\equiv 6 \\pmod{10}$$\n\n**Jawaban akhir:** 6\n\n*Sumber: dikonversi dari soal pilihan ganda Grand Final KMSI 2025 Matematika Level 1 (nomor 22; kunci asli: 6).*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

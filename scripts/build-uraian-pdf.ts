@@ -20,21 +20,28 @@ const packageId = process.argv[2] || 'pkg_uraian_gfn_mtk_l1_01';
 /** Teks sampul per paket; paket lain memakai judul paket dari bank soal. */
 interface Preset { title: string; sub: string; label: string; file: string; source?: string }
 const PRESETS: Record<string, Preset> = {
-  pkg_uraian_gfn_mtk_l1_01: {
-    title: 'Latihan Soal Uraian<br>Grand Final Nasional', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Paket 01',
-    label: 'Uraian GF · Level 1', file: 'Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_01_A5.pdf',
-  },
-  pkg_uraian_gfn_mtk_l1_02: {
-    title: 'Latihan Soal Uraian<br>Grand Final Nasional', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Paket 02',
-    label: 'Uraian GF · Level 1 · P02', file: 'Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_02_A5.pdf',
-  },
   pkg_uraian_kmsi25_gf_l1_isian: {
     title: 'Isian Singkat<br>Grand Final KMSI 2025', sub: 'Matematika Level 1 (Kelas 1–2 SD) · Format Diketahui–Ditanya–Jawab',
     label: 'Isian GF KMSI 2025 · Level 1', file: 'Lembar_Isian_Singkat_Grand_Final_KMSI_2025_Matematika_Level_1_A5.pdf',
     source: 'Kelima soal ini adalah bagian <strong>Isian Singkat</strong> naskah asli Grand Final Nasional KMSI 2025 Matematika Level 1, ditulis ulang dalam format uraian.',
   },
 };
-const preset: Preset = PRESETS[packageId] ?? { title: '', sub: '', label: 'Soal Uraian', file: `Lembar_Uraian_${packageId}_A5.pdf` };
+/** Paket Uraian GF Level 1 bernomor (pkg_uraian_gfn_mtk_l1_NN); Paket 03 dst. dikonversi dari soal PG. */
+const CONVERTED_FROM: Record<string, string> = {
+  '03': 'Grand Final KMSI 2024–2025', '04': 'Grand Final JSO 2026', '05': 'Grand Final JSO 2025–2026',
+};
+function gfnPreset(id: string): Preset | undefined {
+  const no = /^pkg_uraian_gfn_mtk_l1_(\d{2})$/.exec(id)?.[1];
+  if (!no) return undefined;
+  const from = CONVERTED_FROM[no];
+  return {
+    title: 'Latihan Soal Uraian<br>Grand Final Nasional', sub: `Matematika Level 1 (Kelas 1–2 SD) · Paket ${no}`,
+    label: no === '01' ? 'Uraian GF · Level 1' : `Uraian GF · Level 1 · P${no}`,
+    file: `Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_${no}_A5.pdf`,
+    source: from ? `Soal-soal paket ini dikonversi dari soal <strong>pilihan ganda</strong> naskah ${from} Matematika Level 1 menjadi soal uraian tanpa pilihan jawaban.` : undefined,
+  };
+}
+const preset: Preset = PRESETS[packageId] ?? gfnPreset(packageId) ?? { title: '', sub: '', label: 'Soal Uraian', file: `Lembar_Uraian_${packageId}_A5.pdf` };
 const outFile = path.resolve(ROOT, process.argv[3] || path.join('data', preset.file));
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
