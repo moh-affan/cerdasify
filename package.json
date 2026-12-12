@@ -15,6 +15,8 @@
     "games:export": "tsx src/db/export_games.ts",
     "games:vocab-candidates": "tsx src/db/vocab_candidates.ts",
     "test:games": "tsx scripts/test-games.ts",
+    "test:essay": "tsx scripts/test-essay.ts",
+    "pdf:uraian": "tsx scripts/build-uraian-pdf.ts",
     "db:backup": "tsx src/db/backup.ts",
     "db:restore": "tsx src/db/restore.ts"
   },

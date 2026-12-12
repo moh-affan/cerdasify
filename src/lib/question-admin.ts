@@ -4,9 +4,10 @@ import crypto from 'crypto';
 import { db } from '@/db';
 import { questionOptions, questions, topics } from '@/db/schema';
 import { ApiError } from '@/lib/api';
+import type { EssayAnswerKey } from '@/lib/essay';
 import { eq } from 'drizzle-orm';
 
-export const QUESTION_TYPES = ['SINGLE_CHOICE', 'MULTI_CHOICE', 'GRADED_SCALE'] as const;
+export const QUESTION_TYPES = ['SINGLE_CHOICE', 'MULTI_CHOICE', 'GRADED_SCALE', 'ESSAY'] as const;
 export const DIFFICULTIES = ['EASY', 'MEDIUM', 'HARD', 'HOTS'] as const;
 
 export interface OptionPayload {
@@ -26,6 +27,19 @@ export interface QuestionPayload {
   contentMarkdown: string;
   explanationMarkdown: string;
   options: OptionPayload[];
+  /** Hanya ESSAY: bentuk jawaban akhir yang diterima */
+  answerKey: EssayAnswerKey | null;
+}
+
+/** Kunci uraian dari klien: `accepted` berupa array atau teks satu bentuk per baris. */
+function parseAnswerKeyPayload(raw: unknown): EssayAnswerKey {
+  const o = (raw ?? {}) as Record<string, unknown>;
+  const list = Array.isArray(o.accepted) ? o.accepted : typeof o.accepted === 'string' ? o.accepted.split('\n') : [];
+  const accepted = [...new Set(list.filter((x): x is string => typeof x === 'string').map((x) => x.trim()).filter(Boolean))];
+  if (accepted.length === 0) throw new ApiError('Soal uraian wajib memiliki minimal satu bentuk jawaban akhir yang diterima');
+  if (accepted.length > 10 || accepted.some((x) => x.length > 100)) throw new ApiError('Maksimal 10 bentuk jawaban, masing-masing ≤ 100 karakter');
+  const unit = typeof o.unit === 'string' ? o.unit.trim().slice(0, 30) : '';
+  return { accepted, unit: unit || null };
 }
 
 const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
@@ -35,16 +49,20 @@ export async function parseQuestionPayload(body: unknown): Promise<QuestionPaylo
 
   const topicId = str(b.topicId);
   const contentMarkdown = str(b.contentMarkdown);
-  const rawOptions = Array.isArray(b.options) ? b.options : [];
-  if (!topicId || !contentMarkdown || rawOptions.length < 2) {
-    throw new ApiError('Topik, teks pertanyaan, dan minimal 2 opsi jawaban wajib diisi');
-  }
-  if (rawOptions.length > 5) throw new ApiError('Maksimal 5 opsi jawaban (A–E)');
-
   const type = (str(b.type) || 'SINGLE_CHOICE') as QuestionPayload['type'];
   if (!QUESTION_TYPES.includes(type)) throw new ApiError('Tipe soal tidak valid');
   const difficulty = (str(b.difficulty) || 'MEDIUM') as QuestionPayload['difficulty'];
   if (!DIFFICULTIES.includes(difficulty)) throw new ApiError('Tingkat kesulitan tidak valid');
+
+  // Soal uraian tidak memiliki opsi; yang dinilai adalah jawaban akhir tertulis
+  const rawOptions = type === 'ESSAY' ? [] : Array.isArray(b.options) ? b.options : [];
+  if (!topicId || !contentMarkdown || (type !== 'ESSAY' && rawOptions.length < 2)) {
+    throw new ApiError(
+      type === 'ESSAY' ? 'Topik dan teks pertanyaan wajib diisi' : 'Topik, teks pertanyaan, dan minimal 2 opsi jawaban wajib diisi'
+    );
+  }
+  if (rawOptions.length > 5) throw new ApiError('Maksimal 5 opsi jawaban (A–E)');
+  const answerKey = type === 'ESSAY' ? parseAnswerKeyPayload(b.answerKey) : null;
 
   const [topic] = await db.select({ id: topics.id }).from(topics).where(eq(topics.id, topicId)).limit(1);
   if (!topic) throw new ApiError('Topik tidak ditemukan');
@@ -86,6 +104,7 @@ export async function parseQuestionPayload(body: unknown): Promise<QuestionPaylo
     contentMarkdown,
     explanationMarkdown: typeof b.explanationMarkdown === 'string' ? b.explanationMarkdown.trim() : '',
     options,
+    answerKey,
   };
 }
 
@@ -101,8 +120,10 @@ export async function createQuestion(p: QuestionPayload): Promise<string> {
       difficulty: p.difficulty,
       contentMarkdown: p.contentMarkdown,
       imageUrl: p.imageUrl,
+      answerKey: p.answerKey ? JSON.stringify(p.answerKey) : null,
       explanationMarkdown: p.explanationMarkdown || null,
     });
+    if (p.options.length === 0) return;
     await tx.insert(questionOptions).values(
       p.options.map((o, idx) => ({
         id: newOptionId(questionId),
@@ -133,6 +154,7 @@ export async function updateQuestion(questionId: string, p: QuestionPayload) {
         difficulty: p.difficulty,
         contentMarkdown: p.contentMarkdown,
         imageUrl: p.imageUrl,
+        answerKey: p.answerKey ? JSON.stringify(p.answerKey) : null,
         explanationMarkdown: p.explanationMarkdown || null,
       })
       .where(eq(questions.id, questionId));

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "q_uraian_gfn_l1_01",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Bu Anis sedang mengantre untuk membeli seblak. Jika dihitung dari depan, Bu Anis berada di urutan ke-$5$. Jika dihitung dari belakang, Bu Anis berada di urutan ke-$6$. Berapa banyak orang yang sedang mengantre?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "10"
+      ],
+      "unit": "orang"
+    },
+    "explanation": "**Diketahui:**\n- Dari depan, Bu Anis urutan ke-5.\n- Dari belakang, Bu Anis urutan ke-6.\n\n**Ditanya:** Banyak orang yang mengantre.\n\n**Jawab:**\nUrutan ke-5 dari depan berarti ada $4$ orang di depan Bu Anis.\n\nUrutan ke-6 dari belakang berarti ada $5$ orang di belakang Bu Anis.\n\nBanyak orang $= 4 + 1 + 5 = 10$ orang.\n\nCara cepat: $5 + 6 - 1 = 10$ (Bu Anis terhitung dua kali, jadi dikurangi $1$).\n\n**Jawaban akhir:** 10 orang\n\n*Sumber: diadaptasi dari Grand Final KMSI 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_02",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Ada $18$ buku di rak sebelah kiri dan $8$ buku di rak sebelah kanan. Berapa buku yang harus dipindahkan dari rak kiri ke rak kanan agar kedua rak memiliki jumlah buku yang sama?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "5"
+      ],
+      "unit": "buku"
+    },
+    "explanation": "**Diketahui:**\n- Rak kiri: 18 buku.\n- Rak kanan: 8 buku.\n\n**Ditanya:** Banyak buku yang dipindahkan dari rak kiri ke rak kanan agar sama banyak.\n\n**Jawab:**\nJumlah semua buku $= 18 + 8 = 26$ buku.\n\nAgar sama banyak, setiap rak berisi $26 : 2 = 13$ buku.\n\nRak kiri harus berkurang $18 - 13 = 5$ buku.\n\nPeriksa: rak kiri $18 - 5 = 13$, rak kanan $8 + 5 = 13$. ✔\n\n**Jawaban akhir:** 5 buku\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_03",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Di sebuah tempat parkir terdapat $4$ mobil, $10$ motor, dan $5$ becak. Berapa jumlah semua roda kendaraan di tempat parkir itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "51"
+      ],
+      "unit": "roda"
+    },
+    "explanation": "**Diketahui:**\n- 4 mobil, setiap mobil 4 roda.\n- 10 motor, setiap motor 2 roda.\n- 5 becak, setiap becak 3 roda.\n\n**Ditanya:** Jumlah semua roda.\n\n**Jawab:**\nRoda mobil $= 4 \\times 4 = 16$.\n\nRoda motor $= 10 \\times 2 = 20$.\n\nRoda becak $= 5 \\times 3 = 15$.\n\nJumlah roda $= 16 + 20 + 15 = 51$.\n\n**Jawaban akhir:** 51 roda\n\n*Sumber: diadaptasi dari Grand Final KMSI 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_04",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Tahun ini Intan berusia $20$ tahun dan Mutia berusia $26$ tahun. Berapa tahun lagi jumlah usia mereka menjadi $54$ tahun?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "4"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Usia Intan sekarang 20 tahun.\n- Usia Mutia sekarang 26 tahun.\n- Jumlah usia yang diinginkan 54 tahun.\n\n**Ditanya:** Berapa tahun lagi jumlah usia mereka menjadi 54 tahun.\n\n**Jawab:**\nJumlah usia sekarang $= 20 + 26 = 46$ tahun.\n\nMasih kurang $54 - 46 = 8$ tahun.\n\nSetiap tahun, usia Intan bertambah $1$ dan usia Mutia bertambah $1$, jadi jumlah usia bertambah $2$.\n\nBanyak tahun $= 8 : 2 = 4$ tahun.\n\nPeriksa: $24 + 30 = 54$. ✔\n\n**Jawaban akhir:** 4 tahun lagi\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_05",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "Usia nenek $56$ tahun, usia mama $31$ tahun, dan usia Dina $7$ tahun. Berapa tahun lagi jumlah usia mereka bertiga menjadi $100$ tahun?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "2"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Usia nenek 56 tahun, mama 31 tahun, Dina 7 tahun.\n- Jumlah usia yang diinginkan 100 tahun.\n\n**Ditanya:** Berapa tahun lagi jumlah usia mereka bertiga menjadi 100 tahun.\n\n**Jawab:**\nJumlah usia sekarang $= 56 + 31 + 7 = 94$ tahun.\n\nMasih kurang $100 - 94 = 6$ tahun.\n\nAda $3$ orang, jadi setiap tahun jumlah usia bertambah $3$.\n\nBanyak tahun $= 6 : 3 = 2$ tahun.\n\nPeriksa: $58 + 33 + 9 = 100$. ✔\n\n**Jawaban akhir:** 2 tahun lagi\n\n*Sumber: diadaptasi dari Grand Final KMSI 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_06",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Jumlah usia $14$ anak adalah $299$ tahun. Berapa jumlah usia mereka $7$ tahun yang akan datang?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "397"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Ada 14 anak.\n- Jumlah usia mereka sekarang 299 tahun.\n\n**Ditanya:** Jumlah usia mereka 7 tahun yang akan datang.\n\n**Jawab:**\nSetelah $7$ tahun, setiap anak bertambah usia $7$ tahun.\n\nTambahan usia untuk $14$ anak $= 14 \\times 7 = 98$ tahun.\n\nJumlah usia $7$ tahun lagi $= 299 + 98 = 397$ tahun.\n\n**Jawaban akhir:** 397 tahun\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_07",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Umur Hanik enam tahun yang lalu adalah $9$ tahun. Umur Rosa lima tahun yang akan datang adalah $13$ tahun. Berapa jumlah umur Hanik dan Rosa dua tahun yang akan datang?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "27"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Umur Hanik 6 tahun yang lalu = 9 tahun.\n- Umur Rosa 5 tahun yang akan datang = 13 tahun.\n\n**Ditanya:** Jumlah umur Hanik dan Rosa 2 tahun yang akan datang.\n\n**Jawab:**\nUmur Hanik sekarang $= 9 + 6 = 15$ tahun.\n\nUmur Rosa sekarang $= 13 - 5 = 8$ tahun.\n\nDua tahun lagi: Hanik $15 + 2 = 17$ tahun, Rosa $8 + 2 = 10$ tahun.\n\nJumlah $= 17 + 10 = 27$ tahun.\n\n**Jawaban akhir:** 27 tahun\n\n*Sumber: diadaptasi dari Grand Final JSO 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_08",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Selisih dua bilangan adalah $12$. Jika kedua bilangan itu dijumlahkan, hasilnya $80$. Berapakah bilangan yang lebih kecil?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "34"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Selisih dua bilangan = 12.\n- Jumlah dua bilangan = 80.\n\n**Ditanya:** Bilangan yang lebih kecil.\n\n**Jawab:**\nBilangan besar = bilangan kecil $+ 12$.\n\nJadi: bilangan kecil $+$ bilangan kecil $+ 12 = 80$.\n\nDua kali bilangan kecil $= 80 - 12 = 68$.\n\nBilangan kecil $= 68 : 2 = 34$, bilangan besar $= 34 + 12 = 46$.\n\nPeriksa: $34 + 46 = 80$ dan $46 - 34 = 12$. ✔\n\n**Jawaban akhir:** 34\n\n*Sumber: diadaptasi dari Grand Final KMSI 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_09",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Huruf-huruf pada kata GO-JSO dituliskan berulang-ulang membentuk barisan berikut.\n\n$$G,\\ O,\\ J,\\ S,\\ O,\\ G,\\ O,\\ J,\\ S,\\ O,\\ G,\\ O,\\ \\dots$$\n\nHuruf apakah yang berada di urutan ke-$2025$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "O",
+        "huruf O"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Barisan berulang: G, O, J, S, O (5 huruf dalam satu kelompok).\n\n**Ditanya:** Huruf ke-2025.\n\n**Jawab:**\nSatu kelompok berisi $5$ huruf: G (ke-1), O (ke-2), J (ke-3), S (ke-4), O (ke-5).\n\n$2025 : 5 = 405$ tanpa sisa.\n\nArtinya huruf ke-$2025$ adalah huruf terakhir dari kelompok ke-$405$, yaitu huruf ke-5 dalam kelompok = **O**.\n\n**Jawaban akhir:** O\n\n*Sumber: diadaptasi dari Grand Final JSO 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_10",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Ozi diberi uang saku oleh ayahnya. Sepertiga uang itu ia masukkan ke kotak amal di masjid. Sisa uang Ozi adalah Rp$15.000{,}00$. Berapa uang saku Ozi mula-mula?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Rp22.500,00",
+        "22500"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Uang yang disedekahkan = 1/3 uang saku.\n- Sisa uang = Rp15.000,00.\n\n**Ditanya:** Uang saku Ozi mula-mula.\n\n**Jawab:**\nBagi uang saku menjadi $3$ bagian sama besar. Satu bagian disedekahkan, jadi sisanya $2$ bagian.\n\n$2$ bagian $=$ Rp$15.000$, maka $1$ bagian $= 15.000 : 2 =$ Rp$7.500$.\n\nUang saku mula-mula $= 3 \\times 7.500 =$ Rp$22.500$.\n\nPeriksa: sepertiganya Rp$7.500$, sisa $22.500 - 7.500 = 15.000$. ✔\n\n**Jawaban akhir:** Rp22.500,00\n\n*Sumber: diadaptasi dari Grand Final JSO 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_11",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Sebuah ruangan panjangnya $4$ meter dan lebarnya $3$ meter. Lantainya akan dipasang keramik persegi bersisi $50$ cm. Berapa banyak keramik yang diperlukan?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "48"
+      ],
+      "unit": "keramik"
+    },
+    "explanation": "**Diketahui:**\n- Panjang ruangan 4 m = 400 cm.\n- Lebar ruangan 3 m = 300 cm.\n- Sisi keramik 50 cm.\n\n**Ditanya:** Banyak keramik yang diperlukan.\n\n**Jawab:**\nUbah ke cm: $4$ m $= 400$ cm dan $3$ m $= 300$ cm.\n\nKeramik sepanjang ruangan $= 400 : 50 = 8$ buah.\n\nKeramik selebar ruangan $= 300 : 50 = 6$ buah.\n\nBanyak keramik $= 8 \\times 6 = 48$ buah.\n\n**Jawaban akhir:** 48 keramik\n\n*Sumber: diadaptasi dari Grand Final JSO 2026 Matematika Level 1 (ukuran keramik diubah agar pas tanpa dipotong).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_12",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Setiap simbol di bawah ini mewakili sebuah bilangan asli.\n\n$$\\begin{aligned} \\otimes + \\ominus + \\boxtimes &= 19 \\\\ \\otimes \\times \\ominus &= 27 \\\\ \\ominus + 4 &= \\boxtimes \\end{aligned}$$\n\nBerapakah hasil dari $\\otimes \\times \\boxtimes$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "63"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $\\otimes + \\ominus + \\boxtimes = 19$\n- $\\otimes \\times \\ominus = 27$\n- $\\ominus + 4 = \\boxtimes$\n\n**Ditanya:** Hasil $\\otimes \\times \\boxtimes$.\n\n**Jawab:**\nGanti $\\boxtimes$ dengan $\\ominus + 4$:\n\n$\\otimes + \\ominus + \\ominus + 4 = 19$, jadi $\\otimes + \\ominus + \\ominus = 15$.\n\nPasangan yang hasil kalinya $27$: $1 \\times 27$, $3 \\times 9$, $9 \\times 3$, $27 \\times 1$.\n\nCoba satu per satu: hanya $\\otimes = 9$ dan $\\ominus = 3$ yang cocok, karena $9 + 3 + 3 = 15$.\n\nMaka $\\boxtimes = 3 + 4 = 7$. Periksa: $9 + 3 + 7 = 19$. ✔\n\n$\\otimes \\times \\boxtimes = 9 \\times 7 = 63$.\n\n**Jawaban akhir:** 63\n\n*Sumber: diadaptasi dari Grand Final KMSI 2024 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_13",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Sebuah tempat parkir berisi sepeda motor dan mobil, seluruhnya $25$ kendaraan. Jumlah semua rodanya $70$ buah. Berapa banyak sepeda motor di tempat parkir itu?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "15"
+      ],
+      "unit": "sepeda motor"
+    },
+    "explanation": "**Diketahui:**\n- Jumlah kendaraan (motor + mobil) = 25.\n- Jumlah roda = 70.\n- Motor beroda 2, mobil beroda 4.\n\n**Ditanya:** Banyak sepeda motor.\n\n**Jawab:**\nMisalkan dulu semua $25$ kendaraan adalah motor: rodanya $25 \\times 2 = 50$.\n\nMasih kurang $70 - 50 = 20$ roda.\n\nSetiap motor yang diganti mobil menambah $4 - 2 = 2$ roda, jadi banyak mobil $= 20 : 2 = 10$.\n\nBanyak motor $= 25 - 10 = 15$.\n\nPeriksa: $15 \\times 2 + 10 \\times 4 = 30 + 40 = 70$. ✔\n\n**Jawaban akhir:** 15 sepeda motor\n\n*Sumber: diadaptasi dari Grand Final JSO 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_14",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Usia Erin sekarang empat kali usia Ghaitsa. Lima tahun lagi, usia Erin menjadi tiga kali usia Ghaitsa. Berapa usia Erin sekarang?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "40"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Sekarang: usia Erin = 4 × usia Ghaitsa.\n- 5 tahun lagi: usia Erin = 3 × usia Ghaitsa.\n\n**Ditanya:** Usia Erin sekarang.\n\n**Jawab:**\nCoba satu per satu (usia sekarang, lalu 5 tahun lagi):\n\n- Ghaitsa $5$, Erin $20$ → 5 tahun lagi $10$ dan $25$; padahal $3 \\times 10 = 30$, **tidak cocok**.\n- Ghaitsa $10$, Erin $40$ → 5 tahun lagi $15$ dan $45$; $3 \\times 15 = 45$, **cocok**.\n\nJadi Ghaitsa $10$ tahun dan Erin $40$ tahun.\n\nCara lain: selisih usia mereka selalu sama. Sekarang selisihnya $3$ bagian usia Ghaitsa; lima tahun lagi selisihnya $2$ kali usia Ghaitsa saat itu. Dari $3G = 2(G + 5)$ diperoleh $G = 10$, sehingga Erin $= 4 \\times 10 = 40$.\n\n**Jawaban akhir:** 40 tahun\n\n*Sumber: diadaptasi dari Grand Final JSO 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_15",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Pak Ali membagikan $600$ koin kepada ketiga anaknya. Anak kedua mendapat $25$ koin lebih banyak dari anak ketiga. Anak pertama mendapat tiga kali koin anak kedua. Berapa koin yang diterima anak ketiga?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "100"
+      ],
+      "unit": "koin"
+    },
+    "explanation": "**Diketahui:**\n- Total koin 600.\n- Anak kedua = anak ketiga + 25.\n- Anak pertama = 3 × anak kedua.\n\n**Ditanya:** Banyak koin anak ketiga.\n\n**Jawab:**\nMisalkan koin anak ketiga $= \\square$.\n\nAnak kedua $= \\square + 25$.\n\nAnak pertama $= 3 \\times (\\square + 25) = 3 \\times \\square + 75$.\n\nJumlah: $\\square + (\\square + 25) + (3 \\times \\square + 75) = 5 \\times \\square + 100 = 600$.\n\n$5 \\times \\square = 500$, jadi $\\square = 100$.\n\nPeriksa: anak ketiga $100$, kedua $125$, pertama $375$; $100 + 125 + 375 = 600$. ✔\n\n**Jawaban akhir:** 100 koin\n\n*Sumber: diadaptasi dari Grand Final JSO 2026 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_16",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "Bilangan bulat $A$, $B$, dan $C$ memenuhi persamaan berikut.\n\n$$C - 1999 = A + 2001 = B - 2025$$\n\nUrutkan ketiga bilangan itu dari yang terkecil!",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "A, C, B",
+        "A < C < B"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $C - 1999 = A + 2001 = B - 2025$ (ketiganya bernilai sama).\n\n**Ditanya:** Urutan $A$, $B$, $C$ dari yang terkecil.\n\n**Jawab:**\nMisalkan ketiga bentuk itu sama dengan $k$.\n\n$C - 1999 = k$, jadi $C = k + 1999$.\n\n$A + 2001 = k$, jadi $A = k - 2001$.\n\n$B - 2025 = k$, jadi $B = k + 2025$.\n\n$A$ paling kecil (dikurangi), lalu $C$ (ditambah $1999$), lalu $B$ (ditambah $2025$, paling besar).\n\nContoh $k = 0$: $A = -2001$, $C = 1999$, $B = 2025$.\n\n**Jawaban akhir:** A, C, B\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1 (isian singkat nomor 2).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_17",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Berapa derajat sudut terkecil yang dibentuk oleh jarum jam dan jarum menit pada pukul $20.25$?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "$102{,}5^\\circ$",
+        "102 1/2"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Pukul 20.25 = pukul 8 lewat 25 menit.\n- Satu putaran jam = 360°, dibagi 12 angka.\n\n**Ditanya:** Sudut terkecil antara jarum jam dan jarum menit.\n\n**Jawab:**\nJarak antarangka pada jam $= 360^\\circ : 12 = 30^\\circ$.\n\nJarum menit di angka $5$ (menit ke-25): $5 \\times 30^\\circ = 150^\\circ$ dari angka 12.\n\nJarum jam bergerak $30^\\circ$ tiap $60$ menit, yaitu $\\tfrac{1}{2}^\\circ$ per menit. Pukul 8 lewat 25: $8 \\times 30^\\circ + 25 \\times \\tfrac{1}{2}^\\circ = 240^\\circ + 12{,}5^\\circ = 252{,}5^\\circ$.\n\nSelisih $= 252{,}5^\\circ - 150^\\circ = 102{,}5^\\circ$ (kurang dari $180^\\circ$, jadi ini sudut terkecil).\n\n**Jawaban akhir:** $102{,}5^\\circ$\n\n*Sumber: Grand Final KMSI 2025 Matematika Level 1 (isian singkat nomor 3).*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_18",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Hitunglah hasil dari $12\\text{ km} + 3{,}4\\text{ hm} - 56{,}7\\text{ dm} + 8910\\text{ mm}$ dalam satuan dam (dekameter)!",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "1.234,324"
+      ],
+      "unit": "dam"
+    },
+    "explanation": "**Diketahui:**\n- 12 km, 3,4 hm, 56,7 dm, dan 8910 mm.\n- Hasil diminta dalam dam.\n\n**Ditanya:** Hasil operasi dalam dam.\n\n**Jawab:**\nUrutan satuan: km – hm – **dam** – m – dm – cm – mm (tiap turun satu tangga dikali $10$).\n\n$12$ km $= 1200$ dam.\n\n$3{,}4$ hm $= 34$ dam.\n\n$56{,}7$ dm $= 5{,}67$ m $= 0{,}567$ dam.\n\n$8910$ mm $= 8{,}91$ m $= 0{,}891$ dam.\n\nHasil $= 1200 + 34 - 0{,}567 + 0{,}891 = 1234{,}324$ dam.\n\n**Jawaban akhir:** 1.234,324 dam\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_19",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Banyak *follower* Intan naik $10\\%$ dari September ke Oktober, lalu turun $20\\%$ dari Oktober ke November, lalu naik $50\\%$ dari November ke Desember. Berapa persen kenaikan *follower* Intan dari September ke Desember?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "32%"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- September → Oktober: naik 10%.\n- Oktober → November: turun 20%.\n- November → Desember: naik 50%.\n\n**Ditanya:** Persentase kenaikan dari September ke Desember.\n\n**Jawab:**\nMisalkan *follower* bulan September $= 100$ orang (memudahkan menghitung persen).\n\nOktober: naik $10\\%$ dari $100 = 10$, menjadi $110$.\n\nNovember: turun $20\\%$ dari $110 = 22$, menjadi $88$.\n\nDesember: naik $50\\%$ dari $88 = 44$, menjadi $132$.\n\nDari $100$ menjadi $132$, berarti naik $32$ dari $100$, yaitu $32\\%$.\n\n**Jawaban akhir:** 32%\n\n*Sumber: diadaptasi dari Grand Final KMSI 2025 Matematika Level 1.*",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "q_uraian_gfn_l1_20",
+    "topicId": "top_uraian_mtk_l1_grandfinal",
+    "type": "ESSAY",
+    "difficulty": "HOTS",
+    "content": "Tes matematika diberikan kepada tiga kelas yang jumlah seluruh siswanya $58$ orang. Nilai rata-rata kelas pertama, kedua, dan ketiga berturut-turut $6$, $9$, dan $\\frac{13}{2}$. Kelas pertama berisi $13$ siswa, dan banyak siswa kelas ketiga $5$ orang lebih banyak daripada kelas kedua. Berapakah nilai rata-rata seluruh siswa?",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "7,25",
+        "29/4"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Jumlah siswa 58 orang; kelas 1 = 13 siswa.\n- Kelas 3 = kelas 2 + 5 siswa.\n- Rata-rata kelas 1, 2, 3: 6, 9, dan 13/2 = 6,5.\n\n**Ditanya:** Nilai rata-rata seluruh siswa.\n\n**Jawab:**\nSiswa kelas 2 dan 3 $= 58 - 13 = 45$ orang.\n\nKelas 2 $+$ (kelas 2 $+ 5$) $= 45$, jadi kelas 2 $= 40 : 2 = 20$ siswa dan kelas 3 $= 25$ siswa.\n\nJumlah nilai: kelas 1 $= 13 \\times 6 = 78$, kelas 2 $= 20 \\times 9 = 180$, kelas 3 $= 25 \\times 6{,}5 = 162{,}5$.\n\nTotal nilai $= 78 + 180 + 162{,}5 = 420{,}5$.\n\nRata-rata $= 420{,}5 : 58 = 7{,}25$.\n\n**Jawaban akhir:** 7,25\n\n*Sumber: Grand Final KMSI 2025 Matematika Level 1 (isian singkat nomor 1).*",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { MathEditorToolbar } from '@/components/admin/MathEditorToolbar';
 import { MathRenderer } from '@/components/katex/MathRenderer';
+import { EssayKeyEditor } from '@/components/admin/EssayKeyEditor';
+import type { EssayAnswerKey } from '@/lib/essay';
 import {
   ArrowLeft,
   Save,
@@ -28,11 +30,12 @@ interface OptionInput {
 interface QuestionData {
   id: string;
   topicId: string;
-  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
   difficulty: 'EASY' | 'MEDIUM' | 'HARD' | 'HOTS';
   contentMarkdown: string;
   imageUrl: string | null;
   explanationMarkdown: string | null;
+  answerKey: EssayAnswerKey | null;
 }
 
 interface EditQuestionClientProps {
@@ -54,6 +57,9 @@ export default function EditQuestionClient({
   const [contentMarkdown, setContentMarkdown] = useState(question.contentMarkdown);
   const [explanationMarkdown, setExplanationMarkdown] = useState(question.explanationMarkdown || '');
   const [imageUrl, setImageUrl] = useState(question.imageUrl || '');
+  const [essayAccepted, setEssayAccepted] = useState((question.answerKey?.accepted ?? []).join('\n'));
+  const [essayUnit, setEssayUnit] = useState(question.answerKey?.unit ?? '');
+  const isEssay = questionType === 'ESSAY';
 
   const [options, setOptions] = useState<OptionInput[]>(
     initialOptions.length > 0
@@ -162,7 +168,8 @@ export default function EditQuestionClient({
           imageUrl: imageUrl.trim() || null,
           contentMarkdown,
           explanationMarkdown,
-          options,
+          options: isEssay ? [] : options,
+          answerKey: isEssay ? { accepted: essayAccepted, unit: essayUnit } : null,
         }),
       });
 
@@ -275,6 +282,7 @@ export default function EditQuestionClient({
               <option value="SINGLE_CHOICE">Pilihan Ganda (Single Correct)</option>
               <option value="MULTI_CHOICE">Pilihan Ganda Kompleks</option>
               <option value="GRADED_SCALE">Soal Berbobot (tiap opsi 1–5 poin, mis. TKP/SJT)</option>
+              <option value="ESSAY">Soal Uraian (Diketahui–Ditanya–Jawab)</option>
             </select>
           </div>
 
@@ -382,8 +390,17 @@ export default function EditQuestionClient({
           )}
         </div>
 
+        {isEssay && (
+          <EssayKeyEditor
+            acceptedText={essayAccepted}
+            unit={essayUnit}
+            onAcceptedChange={setEssayAccepted}
+            onUnitChange={setEssayUnit}
+          />
+        )}
+
         {/* Options Editor */}
-        <div className="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-4">
+        <div className={`bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-4 ${isEssay ? 'hidden' : ''}`}>
           <div className="flex items-center justify-between">
             <div>
               <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Opsi Pilihan Jawaban</h3>
@@ -432,7 +449,7 @@ export default function EditQuestionClient({
                     onChange={(e) => handleOptionChange(idx, 'contentMarkdown', e.target.value)}
                     placeholder={`Isi pilihan jawaban ${opt.label}...`}
                     className="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs text-slate-900 focus:outline-hidden focus:border-indigo-500"
-                    required
+                    required={!isEssay}
                   />
                   {opt.contentMarkdown && (
                     <div className="text-xs text-slate-700 px-2.5 py-1 bg-white rounded-lg border border-slate-100 shadow-2xs">

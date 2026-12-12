@@ -246,10 +246,10 @@ erDiagram
 ### 6.1. Spesifikasi Format Impor Soal
 1. `kategori` — e.g., "Olimpiade Matematika" atau "CPNS SKD"
 2. `topik` — e.g., "Geometri", "Aljabar", atau "TKP"
-3. `tipe_soal` — `SINGLE` (Pilihan Ganda Biasa), `SCALE` (Skala Bobot 1–5 CPNS TKP), atau `MULTI`
+3. `tipe_soal` — `SINGLE` (Pilihan Ganda Biasa), `SCALE` (Skala Bobot 1–5 CPNS TKP), `MULTI`, atau `URAIAN` (soal uraian, kolom opsi dikosongkan)
 4. `pertanyaan` — Teks soal (mendukung LaTeX `$...$` atau `$$...$$` dan tag gambar Markdown)
 5. `opsi_a` s/d `opsi_e` — Teks opsi pilihan jawaban
-6. `kunci_jawaban` — Huruf opsi benar (`A`–`E`) atau bobot `A:3,B:5,C:2,D:4,E:1`
+6. `kunci_jawaban` — Huruf opsi benar (`A`–`E`), bobot `A:3,B:5,C:2,D:4,E:1`, atau untuk `URAIAN` bentuk jawaban akhir yang diterima dipisah `|` (mis. `7,25|29/4`)
 7. `pembahasan` — Penjelasan materi dan langkah penyelesaian matematis
 8. `tingkat_kesulitan` — `MUDAH`, `SEDANG`, `SULIT`, atau `HOTS`
 

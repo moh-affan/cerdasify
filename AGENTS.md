@@ -51,11 +51,12 @@ export const db = drizzle(client, { schema });
 ### 2.3. Keamanan Sesi Ujian (Exam Session Anti-Leak)
 - **Saat Mengambil Soal Ujian (Active Attempt):**
   - Endpoint API / Server Action **HANYA** boleh mengembalikan: `question_id`, `content_markdown`, `image_url`, dan opsi jawaban (`option_id`, `label`, `content_markdown`, `image_url`).
-  - **DILARANG KERAS** menyertakan field `is_correct`, `score_value`, `explanation_markdown`, atau `explanation_image_url` pada payload soal ujian aktif.
+  - **DILARANG KERAS** menyertakan field `is_correct`, `score_value`, `answer_key`, `explanation_markdown`, atau `explanation_image_url` pada payload soal ujian aktif.
 - **Kalkulasi Nilai:**
   - Penilaian dilakukan **100% di server** (`finalizeAttempt` di `src/lib/exam-grading.ts`) saat submit atau saat waktu habis.
   - Soal pilihan tunggal hanya benar bila **tepat satu** opsi dipilih dan itu kuncinya; pilihan ganda kompleks harus sama persis dengan himpunan kunci.
   - Aturan paket (`passing_grade_rules`) hanya mengenal `correctScore`, `wrongScore`, `emptyScore`, `passingScore`, dan `twk/tiu/tkpPassingGrade`. Tulis secara eksplisit di setiap paket (tanpa aturan, salah = −1); paket latihan anak memakai `wrongScore: 0`, kecuali paket babak Grand Final/Final Nasional dan Final Provinsi (termasuk Final NTB) yang memakai benar +4, salah −1, kosong 0; `emptyScore` tidak boleh negatif.
+- **Soal Uraian (`ESSAY`):** tanpa opsi; peserta mengisi Diketahui, Ditanya, Jawab, dan Jawaban akhir (`attempt_answers.answer_text`). Server hanya menilai jawaban akhir terhadap `questions.answer_key` (`{ accepted: string[], unit? }`, dicocokkan lewat `isEssayFinalCorrect` di `src/lib/essay.ts`: angka berdasarkan nilai, teks tanpa spasi/koma). Kosong = keempat kolom kosong; langkah tanpa jawaban akhir dihitung salah. Pembahasan wajib berformat Diketahui–Ditanya–Jawab. Jalankan `npm run test:essay` setelah mengubah logikanya; lembar A5 cetak dibuat dengan `npm run pdf:uraian`.
 - **Soal Berbobot (`GRADED_SCALE`):** setiap opsi berbobot 1–5 (SJT/TKP), tanpa nilai minus; bobot 5 = tindakan tuntas & sesuai aturan, 1 = melanggar etika/hukum. Setiap opsi harus masuk akal dan pembahasan menjelaskan alasan kelima bobot.
 - **Perbaikan Isi Soal:** kunci, pembahasan, dan gambar wajib diverifikasi ulang (hitung sendiri, buka berkas gambarnya, cocokkan dengan naskah sumber) — jangan percaya teks hasil ekstraksi PDF maupun kunci sumber begitu saja. Simpan hasil akhirnya ke bank soal (lihat §2.6).
 - **Validasi Waktu di Server (`src/lib/exam-time.ts`):**
@@ -79,7 +80,7 @@ export const db = drizzle(client, { schema });
 - **Proteksi Tampilan (Screen Privacy Overlay):** Saat state `isPaused` bernilai `true`, konten soal di antarmuka browser **WAJIB** disembunyikan di balik backdrop overlay (*screen blackout*) sehingga peserta tidak dapat membaca soal sambil menghentikan timer.
 
 ### 2.6. Bank Soal Kanonik (`src/db/seed-data/question-bank/`)
-- Seluruh kategori, topik, 169 paket, dan 3.904 soal (November 2026; "Latihan Grand Final Nasional Matematika Level 1" Paket 01–30 menyusun ulang soal yang sudah ada, Paket 31–60 memakai 413 soal baru `q_gfn2_l1_*`) disimpan sebagai JSON di repo dan menjadi **sumber kebenaran** `npm run seed` (idempoten, satu transaksi, validasi sebelum menulis).
+- Seluruh kategori, topik, 191 paket, dan 4.309 soal (Desember 2026, termasuk 20 soal uraian `q_uraian_gfn_l1_*`; "Latihan Grand Final Nasional Matematika Level 1" Paket 01–30 menyusun ulang soal yang sudah ada, Paket 31–60 memakai 413 soal baru `q_gfn2_l1_*`) disimpan sebagai JSON di repo dan menjadi **sumber kebenaran** `npm run seed` (idempoten, satu transaksi, validasi sebelum menulis).
 - Setelah soal/paket diubah lewat panel admin, **wajib** `npm run bank:export` lalu commit, agar seed berikutnya tidak menimpa perubahan.
 - Jangan menambah skrip impor/perbaikan sekali-jalan yang menulis langsung ke database tanpa memperbarui bank soal. Riwayat alasan perbaikan audit ada di `src/db/seed-data/audit/question_fixes_2026_10.jsonl`.
 - Gambar soal disimpan di `public/uploads/` dan ikut di-deploy; pastikan setiap `imageUrl` di bank soal ada berkasnya.
@@ -203,6 +204,7 @@ Setiap agen yang menyelesaikan tugas wajib memverifikasi:
 - [ ] Fitur berjalan dengan responsif pada resolusi layar mobile (360px–420px) dan desktop.
 - [ ] Tidak ada kunci jawaban yang bocor di network tab / response JSON pada rute ujian aktif.
 - [ ] Fitur Pause & Resume mode latihan berfungsi presisi dan menutup tampilan soal saat dijeda.
+- [ ] Bila menyentuh soal uraian: `npm run test:essay` lolos dan `answer_key` tidak ikut di payload ujian aktif.
 - [ ] Bila menyentuh fitur Bermain: `npm run test:games` lolos dan skor tetap dinilai ulang di server.
 - [ ] Soal bergambar dapat di-zoom melalui modal Lightbox.
 - [ ] Error database ditangani dengan `apiError()` (log informatif di server, pesan aman ke klien) dan tidak membuat server crash.

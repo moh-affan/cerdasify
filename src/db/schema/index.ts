@@ -38,11 +38,13 @@ export const questions = pgTable('questions', {
   topicId: text('topic_id')
     .notNull()
     .references(() => topics.id, { onDelete: 'cascade' }),
-  type: text('type', { enum: ['SINGLE_CHOICE', 'MULTI_CHOICE', 'GRADED_SCALE'] })
+  type: text('type', { enum: ['SINGLE_CHOICE', 'MULTI_CHOICE', 'GRADED_SCALE', 'ESSAY'] })
     .notNull()
     .default('SINGLE_CHOICE'),
   contentMarkdown: text('content_markdown').notNull(),
   imageUrl: text('image_url'),
+  // Soal uraian (ESSAY): JSON EssayAnswerKey { accepted: string[], unit? } — HARAM dikirim ke klien saat ujian
+  answerKey: text('answer_key'),
   explanationMarkdown: text('explanation_markdown'),
   explanationImageUrl: text('explanation_image_url'),
   difficulty: text('difficulty', { enum: ['EASY', 'MEDIUM', 'HARD', 'HOTS'] })
@@ -130,6 +132,7 @@ export const attemptAnswers = pgTable('attempt_answers', {
     .notNull()
     .references(() => questions.id, { onDelete: 'cascade' }),
   selectedOptionIds: text('selected_option_ids'), // JSON array of string IDs e.g. ["opt_id"]
+  answerText: text('answer_text'), // soal uraian: JSON EssayAnswer { known, asked, work, final }
   scoreAwarded: integer('score_awarded').notNull().default(0),
   isDoubtful: boolean('is_doubtful').notNull().default(false),
   answeredAt: text('answered_at').notNull().default(sql`CURRENT_TIMESTAMP::text`),

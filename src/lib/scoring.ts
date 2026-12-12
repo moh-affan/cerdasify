@@ -1,3 +1,5 @@
+import { isEssayEmpty, isEssayFinalCorrect, type EssayAnswer, type EssayAnswerKey } from '@/lib/essay';
+
 export interface ScoringRule {
   correctScore?: number;
   wrongScore?: number;
@@ -12,7 +14,9 @@ export interface QuestionGradingData {
   questionId: string;
   topicName?: string;
   categoryName?: string;
-  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
+  /** Hanya untuk ESSAY */
+  essayKey?: EssayAnswerKey | null;
   options: {
     id: string;
     label: string;
@@ -24,6 +28,8 @@ export interface QuestionGradingData {
 export interface UserAnswerData {
   questionId: string;
   selectedOptionIds: string[];
+  /** Hanya untuk ESSAY */
+  essay?: EssayAnswer | null;
   isDoubtful: boolean;
 }
 
@@ -50,6 +56,8 @@ export interface ScoreResult {
       scoreAwarded: number;
       isCorrect: boolean;
       selectedOptionIds: string[];
+      /** ESSAY: true bila peserta menulis sesuatu (dipakai karena selectedOptionIds selalu kosong) */
+      isAnswered?: boolean;
     }[];
   };
 }
@@ -84,6 +92,32 @@ export function calculateScore(
       byTopic[topicKey] = { total: 0, correct: 0, score: 0 };
     }
     byTopic[topicKey].total += 1;
+
+    if (q.type === 'ESSAY') {
+      // Uraian: jawaban akhir dicocokkan dengan kunci; langkah pengerjaan tidak memengaruhi skor otomatis
+      maxPossibleScore += correctWeight;
+      const essay = answerMap.get(q.questionId)?.essay ?? null;
+      if (isEssayEmpty(essay)) {
+        emptyCount += 1;
+        totalScore += emptyWeight;
+        byTopic[topicKey].score += emptyWeight;
+        answersGraded.push({ questionId: q.questionId, scoreAwarded: emptyWeight, isCorrect: false, selectedOptionIds: [], isAnswered: false });
+        continue;
+      }
+      answeredCount += 1;
+      const isCorrect = isEssayFinalCorrect(essay!.final, q.essayKey);
+      const awarded = isCorrect ? correctWeight : wrongWeight;
+      if (isCorrect) {
+        correctCount += 1;
+        byTopic[topicKey].correct += 1;
+      } else {
+        wrongCount += 1;
+      }
+      totalScore += awarded;
+      byTopic[topicKey].score += awarded;
+      answersGraded.push({ questionId: q.questionId, scoreAwarded: awarded, isCorrect, selectedOptionIds: [], isAnswered: true });
+      continue;
+    }
 
     const validIds = new Set(q.options.map((o) => o.id));
     // Abaikan ID opsi yang bukan milik soal ini & duplikat

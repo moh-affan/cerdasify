@@ -2,6 +2,7 @@ import { db } from '@/db';
 import { packageQuestions, questions, questionOptions, attemptAnswers, topics } from '@/db/schema';
 import { eq, asc, inArray } from 'drizzle-orm';
 import { parseSelectedIds } from '@/lib/exam-grading';
+import { parseEssayAnswer, type EssayAnswer } from '@/lib/essay';
 
 export interface PublicQuestionOption {
   id: string;
@@ -13,7 +14,7 @@ export interface PublicQuestionOption {
 export interface PublicQuestion {
   id: string;
   topicName: string;
-  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
   difficulty: string;
   contentMarkdown: string;
   imageUrl?: string | null;
@@ -23,6 +24,8 @@ export interface PublicQuestion {
 export interface AnswerStateMap {
   [questionId: string]: {
     selectedOptionIds: string[];
+    /** Soal uraian: jawaban tertulis peserta sendiri */
+    essay?: EssayAnswer;
     isDoubtful: boolean;
   };
 }
@@ -73,7 +76,7 @@ export function orderOptionsForAttempt<T extends { label: string }>(
 
 /**
  * Loads exam questions and answers in bulk (O(1) queries instead of N+1).
- * Strictly enforces Anti-Leak: no is_correct, score_value, or explanation are exposed.
+ * Strictly enforces Anti-Leak: no is_correct, score_value, answer_key, or explanation are exposed.
  */
 export async function getAttemptQuestionsAndAnswers(
   pkg: { id: string } & ShuffleConfig,
@@ -170,8 +173,10 @@ export async function getAttemptQuestionsAndAnswers(
 
   const answersMap: AnswerStateMap = {};
   for (const ans of existingAnswers) {
+    const essay = parseEssayAnswer(ans.answerText);
     answersMap[ans.questionId] = {
       selectedOptionIds: parseSelectedIds(ans.selectedOptionIds),
+      ...(essay ? { essay } : {}),
       isDoubtful: ans.isDoubtful || false,
     };
   }

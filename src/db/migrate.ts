@@ -107,6 +107,10 @@ export async function runMigrations() {
     ALTER TABLE attempts ADD COLUMN IF NOT EXISTS segment_started_at TEXT;
     CREATE UNIQUE INDEX IF NOT EXISTS uq_attempt_answers_attempt_question ON attempt_answers(attempt_id, question_id);
 
+    -- Soal uraian (ESSAY): kunci jawaban akhir & jawaban tertulis peserta
+    ALTER TABLE questions ADD COLUMN IF NOT EXISTS answer_key TEXT;
+    ALTER TABLE attempt_answers ADD COLUMN IF NOT EXISTS answer_text TEXT;
+
     -- Maksimal satu attempt aktif per (pengguna, paket). Duplikat lama (klik ganda sebelum advisory lock)
     -- dibersihkan dulu: yang kosong dihapus, yang sudah berisi jawaban ditutup.
     WITH ranked AS (

@@ -6,6 +6,7 @@ import { getCurrentUser } from '@/lib/auth';
 import { finalizeAttempt, parseSelectedIds } from '@/lib/exam-grading';
 import { orderOptionsForAttempt, orderQuestionsForAttempt } from '@/lib/exam-data';
 import { isPastDeadline } from '@/lib/exam-time';
+import { isEssayEmpty, isEssayFinalCorrect, parseEssayAnswer, parseEssayKey } from '@/lib/essay';
 import type { ScoreResult } from '@/lib/scoring';
 import { DeleteAttemptButton } from '@/components/exam/DeleteAttemptButton';
 import { TrashReviewActions } from '@/components/exam/TrashReviewActions';
@@ -118,9 +119,14 @@ export default async function ExamResultPage({
       const opts = orderOptionsForAttempt(optsMap.get(q.id) || [], attempt.id, q.id, pkg);
       const correctIds = opts.filter((o) => o.isCorrect).map((o) => o.id);
       const isGradedScale = q.type === 'GRADED_SCALE';
+      const isEssay = q.type === 'ESSAY';
+      const essay = isEssay ? parseEssayAnswer(ans?.answerText) : null;
+      const essayKey = isEssay ? parseEssayKey(q.answerKey) : null;
+      const isAnswered = isEssay ? !isEssayEmpty(essay) : selectedIds.length > 0;
       const topScale = Math.max(0, ...opts.map((o) => o.scoreValue));
-      const matchesCurrentKey =
-        selectedIds.length === correctIds.length && correctIds.length > 0 && correctIds.every((id) => selectedIds.includes(id));
+      const matchesCurrentKey = isEssay
+        ? Boolean(essay) && isEssayFinalCorrect(essay!.final, essayKey)
+        : selectedIds.length === correctIds.length && correctIds.length > 0 && correctIds.every((id) => selectedIds.includes(id));
       const isCorrect = graded?.isCorrect ?? (isGradedScale ? (ans?.scoreAwarded ?? 0) === topScale : matchesCurrentKey);
       // Nilai dibekukan saat submit; bila kunci diperbaiki sesudahnya, sorotan kunci di bawah bisa berbeda dari status
       const keyChangedAfterGrading = !isGradedScale && Boolean(graded) && graded!.isCorrect !== matchesCurrentKey;
@@ -131,6 +137,10 @@ export default async function ExamResultPage({
         topicName: topicMap.get(q.topicId) || 'Umum',
         options: opts,
         isGradedScale,
+        isEssay,
+        essay,
+        essayKey,
+        isAnswered,
         topScale,
         selectedIds,
         isCorrect,
@@ -147,7 +157,7 @@ export default async function ExamResultPage({
   const durationMinutes = Math.max(1, Math.round((finishTime - startTime) / 60000));
 
   const correctCount = detailedQuestions.filter((q) => q.isCorrect).length;
-  const answeredCount = detailedQuestions.filter((q) => q.selectedIds.length > 0).length;
+  const answeredCount = detailedQuestions.filter((q) => q.isAnswered).length;
   const wrongCount = answeredCount - correctCount;
   const emptyCount = detailedQuestions.length - answeredCount;
   // Paket yang seluruhnya soal berbobot (SJT/TKP) tidak mengenal benar/salah

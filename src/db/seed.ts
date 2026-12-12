@@ -82,6 +82,12 @@ async function seedQuestionBank() {
     if (labels !== 'ABCDE'.slice(0, q.options.length)) errors.push(`${q.id}: label opsi tidak berurutan (${labels})`);
     if (q.type === 'SINGLE_CHOICE' && q.options.filter((o) => o.isCorrect).length !== 1) errors.push(`${q.id}: harus tepat satu kunci`);
     if (q.type === 'GRADED_SCALE' && q.options.some((o) => o.scoreValue < 1 || o.scoreValue > 5)) errors.push(`${q.id}: bobot opsi harus 1–5`);
+    if (q.type === 'ESSAY') {
+      if (q.options.length > 0) errors.push(`${q.id}: soal uraian tidak boleh memiliki opsi`);
+      if (!q.answerKey?.accepted?.some((a) => typeof a === 'string' && a.trim())) errors.push(`${q.id}: soal uraian wajib punya answerKey.accepted`);
+    } else if (q.answerKey) {
+      errors.push(`${q.id}: answerKey hanya untuk soal uraian (ESSAY)`);
+    }
   }
   for (const p of packages) for (const id of p.questions) if (!qIds.has(id)) errors.push(`${p.id}: soal ${id} tidak ada di bank soal`);
   if (errors.length) throw new Error('Bank soal tidak valid:\n' + errors.slice(0, 30).join('\n'));
@@ -127,12 +133,13 @@ async function seedQuestionBank() {
             difficulty: q.difficulty,
             content_markdown: q.content,
             image_url: q.imageUrl,
+            answer_key: q.answerKey ? JSON.stringify(q.answerKey) : null,
             explanation_markdown: q.explanation,
             explanation_image_url: q.explanationImageUrl,
           }))
         )}
         ON CONFLICT (id) DO UPDATE SET topic_id = EXCLUDED.topic_id, type = EXCLUDED.type, difficulty = EXCLUDED.difficulty,
-          content_markdown = EXCLUDED.content_markdown, image_url = EXCLUDED.image_url,
+          content_markdown = EXCLUDED.content_markdown, image_url = EXCLUDED.image_url, answer_key = EXCLUDED.answer_key,
           explanation_markdown = EXCLUDED.explanation_markdown, explanation_image_url = EXCLUDED.explanation_image_url`;
     }
 

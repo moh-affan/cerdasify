@@ -5187,6 +5187,45 @@
     ]
   },
   {
+    "id": "pkg_uraian_gfn_mtk_l1_01",
+    "title": "Latihan Uraian Grand Final Nasional Matematika Level 1 — Paket 01 (Kelas 1–2, 20 Soal)",
+    "slug": "latihan-uraian-grand-final-nasional-matematika-level-1-paket-01",
+    "categoryId": "cat_olimpiade_sd",
+    "type": "PRACTICE",
+    "durationMinutes": 90,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": -1,
+      "emptyScore": 0,
+      "passingScore": 48
+    },
+    "isPublished": true,
+    "questions": [
+      "q_uraian_gfn_l1_01",
+      "q_uraian_gfn_l1_02",
+      "q_uraian_gfn_l1_03",
+      "q_uraian_gfn_l1_04",
+      "q_uraian_gfn_l1_05",
+      "q_uraian_gfn_l1_06",
+      "q_uraian_gfn_l1_07",
+      "q_uraian_gfn_l1_08",
+      "q_uraian_gfn_l1_09",
+      "q_uraian_gfn_l1_10",
+      "q_uraian_gfn_l1_11",
+      "q_uraian_gfn_l1_12",
+      "q_uraian_gfn_l1_13",
+      "q_uraian_gfn_l1_14",
+      "q_uraian_gfn_l1_15",
+      "q_uraian_gfn_l1_16",
+      "q_uraian_gfn_l1_17",
+      "q_uraian_gfn_l1_18",
+      "q_uraian_gfn_l1_19",
+      "q_uraian_gfn_l1_20"
+    ]
+  },
+  {
     "id": "pkg_venus3_2025_mtk_a",
     "title": "Kompetisi VENUS ke-3 2025 — Babak Final Matematika Level A (Kelas 1–2)",
     "slug": "kompetisi-venus-3-2025-final-matematika-level-a",

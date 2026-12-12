@@ -1,5 +1,6 @@
 import { db } from '@/db';
 import { attempts, attemptAnswers, packageQuestions, questionOptions, questions, topics } from '@/db/schema';
+import { parseEssayAnswer, parseEssayKey } from '@/lib/essay';
 import { calculateScore, type QuestionGradingData, type ScoringRule, type UserAnswerData } from '@/lib/scoring';
 import { and, eq, inArray } from 'drizzle-orm';
 
@@ -42,7 +43,7 @@ export async function finalizeAttempt(
   if (qIds.length > 0) {
     const [questionsDb, optsDb] = await Promise.all([
       db
-        .select({ id: questions.id, topicName: topics.name, type: questions.type })
+        .select({ id: questions.id, topicName: topics.name, type: questions.type, answerKey: questions.answerKey })
         .from(questions)
         .leftJoin(topics, eq(questions.topicId, topics.id))
         .where(inArray(questions.id, qIds)),
@@ -72,6 +73,7 @@ export async function finalizeAttempt(
         questionId: q.id,
         topicName: q.topicName || 'Umum',
         type: q.type,
+        essayKey: q.type === 'ESSAY' ? parseEssayKey(q.answerKey) : null,
         options: (optsMap.get(q.id) || []).map((o) => ({
           id: o.id,
           label: o.label,
@@ -86,6 +88,7 @@ export async function finalizeAttempt(
   const answersData: UserAnswerData[] = userAnswersDb.map((a) => ({
     questionId: a.questionId,
     selectedOptionIds: parseSelectedIds(a.selectedOptionIds),
+    essay: parseEssayAnswer(a.answerText),
     isDoubtful: Boolean(a.isDoubtful),
   }));
 

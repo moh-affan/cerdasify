@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { MathEditorToolbar } from '@/components/admin/MathEditorToolbar';
 import { MathRenderer } from '@/components/katex/MathRenderer';
+import { EssayKeyEditor } from '@/components/admin/EssayKeyEditor';
 import { ArrowLeft, Save, Loader2, CheckCircle2 } from 'lucide-react';
 import Link from 'next/link';
 
@@ -18,7 +19,10 @@ export default function NewQuestionPage() {
   const router = useRouter();
   const [topicsList, setTopicsList] = useState<{ id: string; name: string }[]>([]);
   const [selectedTopicId, setSelectedTopicId] = useState('');
-  const [questionType, setQuestionType] = useState<'SINGLE_CHOICE' | 'GRADED_SCALE'>('SINGLE_CHOICE');
+  const [questionType, setQuestionType] = useState<'SINGLE_CHOICE' | 'GRADED_SCALE' | 'ESSAY'>('SINGLE_CHOICE');
+  const [essayAccepted, setEssayAccepted] = useState('');
+  const [essayUnit, setEssayUnit] = useState('');
+  const isEssay = questionType === 'ESSAY';
   const [difficulty, setDifficulty] = useState<'EASY' | 'MEDIUM' | 'HARD' | 'HOTS'>('MEDIUM');
   const [contentMarkdown, setContentMarkdown] = useState('');
   const [explanationMarkdown, setExplanationMarkdown] = useState('');
@@ -118,7 +122,8 @@ export default function NewQuestionPage() {
           imageUrl: imageUrl.trim() || null,
           contentMarkdown,
           explanationMarkdown,
-          options,
+          options: isEssay ? [] : options,
+          answerKey: isEssay ? { accepted: essayAccepted, unit: essayUnit } : null,
         }),
       });
 
@@ -178,6 +183,7 @@ export default function NewQuestionPage() {
             >
               <option value="SINGLE_CHOICE">Pilihan Ganda (Single Correct)</option>
               <option value="GRADED_SCALE">Soal Berbobot (tiap opsi 1–5 poin, mis. TKP/SJT)</option>
+              <option value="ESSAY">Soal Uraian (Diketahui–Ditanya–Jawab)</option>
             </select>
           </div>
 
@@ -273,8 +279,17 @@ export default function NewQuestionPage() {
           )}
         </div>
 
+        {isEssay && (
+          <EssayKeyEditor
+            acceptedText={essayAccepted}
+            unit={essayUnit}
+            onAcceptedChange={setEssayAccepted}
+            onUnitChange={setEssayUnit}
+          />
+        )}
+
         {/* Options Editor */}
-        <div className="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-4">
+        <div className={`bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-4 ${isEssay ? 'hidden' : ''}`}>
           <h3 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Opsi Pilihan Jawaban</h3>
           <div className="space-y-3">
             {options.map((opt, idx) => (
@@ -294,7 +309,7 @@ export default function NewQuestionPage() {
                     onChange={(e) => handleOptionChange(idx, 'contentMarkdown', e.target.value)}
                     placeholder={`Isi opsi jawaban ${opt.label}...`}
                     className="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-xs text-slate-900 focus:outline-hidden"
-                    required
+                    required={!isEssay}
                   />
                   {opt.contentMarkdown && (
                     <div className="text-xs text-slate-700 px-2 py-1 bg-white/60 rounded-md border border-slate-100">

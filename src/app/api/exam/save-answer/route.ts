@@ -4,13 +4,20 @@ import { attemptAnswers, packageQuestions, questionOptions, questions } from '@/
 import { requireUser } from '@/lib/auth';
 import { ApiError, apiError, readJson } from '@/lib/api';
 import { closeIfOverdue, loadAttempt } from '@/lib/exam-session';
+import { sanitizeEssayAnswer } from '@/lib/essay';
 import { and, eq } from 'drizzle-orm';
 
 // Auto-save satu jawaban. Ditolak bila ujian dijeda, selesai, atau waktunya habis.
 export async function POST(req: NextRequest) {
   try {
     const user = await requireUser();
-    const body = await readJson<{ attemptId?: unknown; questionId?: unknown; selectedOptionIds?: unknown; isDoubtful?: unknown }>(req);
+    const body = await readJson<{
+      attemptId?: unknown;
+      questionId?: unknown;
+      selectedOptionIds?: unknown;
+      essay?: unknown;
+      isDoubtful?: unknown;
+    }>(req);
     const { attempt, pkg } = await loadAttempt(body.attemptId, user);
 
     if (await closeIfOverdue(attempt, pkg)) {
@@ -33,9 +40,10 @@ export async function POST(req: NextRequest) {
       .limit(1);
     if (!q) throw new ApiError('Soal tidak termasuk dalam paket ujian ini');
 
-    // Opsi harus milik soal ini; soal non-MULTI_CHOICE maksimal satu pilihan
+    // Opsi harus milik soal ini; soal non-MULTI_CHOICE maksimal satu pilihan; soal uraian tanpa opsi
     const rawSelected = Array.isArray(body.selectedOptionIds) ? body.selectedOptionIds : [];
     const selected = [...new Set(rawSelected.filter((x): x is string => typeof x === 'string'))];
+    if (q.type === 'ESSAY' && selected.length > 0) throw new ApiError('Soal uraian dijawab dengan tulisan, bukan pilihan');
     if (selected.length > 0) {
       const validIds = new Set(
         (await db.select({ id: questionOptions.id }).from(questionOptions).where(eq(questionOptions.questionId, questionId))).map(
@@ -48,6 +56,8 @@ export async function POST(req: NextRequest) {
 
     const values = {
       selectedOptionIds: JSON.stringify(selected),
+      // Soal uraian: kolom Diketahui/Ditanya/Jawab/Jawaban akhir (dirapikan & dibatasi panjangnya)
+      answerText: q.type === 'ESSAY' ? JSON.stringify(sanitizeEssayAnswer(body.essay)) : null,
       isDoubtful: Boolean(body.isDoubtful),
       answeredAt: new Date().toISOString(),
     };

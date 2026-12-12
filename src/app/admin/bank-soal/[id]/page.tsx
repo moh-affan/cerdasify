@@ -3,6 +3,7 @@ import { db } from '@/db';
 import { questions, questionOptions, topics, categories } from '@/db/schema';
 import { requireAdmin } from '@/lib/auth';
 import { eq, asc } from 'drizzle-orm';
+import { parseEssayKey } from '@/lib/essay';
 import EditQuestionClient from './EditQuestionClient';
 
 interface EditQuestionPageProps {
@@ -52,6 +53,7 @@ export default async function EditQuestionPage({ params }: EditQuestionPageProps
         contentMarkdown: question.contentMarkdown,
         imageUrl: question.imageUrl,
         explanationMarkdown: question.explanationMarkdown,
+        answerKey: parseEssayKey(question.answerKey),
       }}
       initialOptions={options.map((opt) => ({
         id: opt.id,

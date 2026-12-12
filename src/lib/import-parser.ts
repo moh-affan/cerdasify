@@ -29,7 +29,7 @@ export interface ImportResult {
 
 export type SpreadsheetRow = Record<string, unknown>;
 
-type QuestionType = 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+type QuestionType = 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
 type Difficulty = 'EASY' | 'MEDIUM' | 'HARD' | 'HOTS';
 
 interface ValidQuestionRow {
@@ -41,6 +41,8 @@ interface ValidQuestionRow {
   options: { label: string; content: string }[];
   correctLabels: Set<string>;
   scaleMap: Record<string, number>;
+  /** URAIAN: bentuk jawaban akhir yang diterima */
+  essayAccepted: string[];
   pembahasan: string;
   difficulty: Difficulty;
 }
@@ -84,24 +86,33 @@ export async function importQuestions(rows: SpreadsheetRow[]): Promise<ImportRes
   const validRows: ValidQuestionRow[] = [];
 
   const requiredFields = ['kategori', 'topik', 'tipe_soal', 'pertanyaan', 'opsi_a', 'opsi_b', 'kunci_jawaban'];
+  // Soal uraian tidak memiliki opsi
+  const essayRequiredFields = ['kategori', 'topik', 'tipe_soal', 'pertanyaan', 'kunci_jawaban'];
 
   for (let idx = 0; idx < rows.length; idx++) {
     const rowNum = idx + 2; // baris 1 = header
     const normalized = normalizeRow(rows[idx]);
     const fail = (field: string, message: string) => errors.push({ row: rowNum, field, message });
 
-    const missingField = requiredFields.find((f) => !normalized[f]);
+    const rawType = (normalized['tipe_soal'] || '').toUpperCase();
+    const isEssayRow = rawType === 'URAIAN' || rawType === 'ESSAY';
+    const missingField = (isEssayRow ? essayRequiredFields : requiredFields).find((f) => !normalized[f]);
     if (missingField) {
       fail(missingField, `Kolom wajib '${missingField}' tidak boleh kosong`);
       continue;
     }
 
-    const rawType = normalized['tipe_soal'].toUpperCase();
-    if (!['SINGLE', 'SCALE', 'MULTI'].includes(rawType)) {
-      fail('tipe_soal', `Tipe soal '${rawType}' tidak valid. Harus SINGLE, SCALE, atau MULTI`);
+    if (!['SINGLE', 'SCALE', 'MULTI'].includes(rawType) && !isEssayRow) {
+      fail('tipe_soal', `Tipe soal '${rawType}' tidak valid. Harus SINGLE, SCALE, MULTI, atau URAIAN`);
       continue;
     }
-    const type: QuestionType = rawType === 'SCALE' ? 'GRADED_SCALE' : rawType === 'MULTI' ? 'MULTI_CHOICE' : 'SINGLE_CHOICE';
+    const type: QuestionType = isEssayRow
+      ? 'ESSAY'
+      : rawType === 'SCALE'
+        ? 'GRADED_SCALE'
+        : rawType === 'MULTI'
+          ? 'MULTI_CHOICE'
+          : 'SINGLE_CHOICE';
 
     const options = OPTION_LABELS.map((label) => ({ label, content: normalized[`opsi_${label.toLowerCase()}`] || '' })).filter(
       (o) => o.content
@@ -111,8 +122,20 @@ export async function importQuestions(rows: SpreadsheetRow[]): Promise<ImportRes
 
     const correctLabels = new Set<string>();
     const scaleMap: Record<string, number> = {};
+    const essayAccepted: string[] = [];
 
-    if (type === 'SINGLE_CHOICE') {
+    if (type === 'ESSAY') {
+      // URAIAN: kunci = bentuk jawaban akhir yang diterima, dipisah "|" (mis. 7,25|29/4)
+      if (options.length > 0) {
+        fail('opsi_a', 'Soal URAIAN tidak memakai kolom opsi; kosongkan opsi_a s.d. opsi_e');
+        continue;
+      }
+      essayAccepted.push(...new Set(normalized['kunci_jawaban'].split('|').map((k) => k.trim()).filter(Boolean)));
+      if (essayAccepted.length === 0) {
+        fail('kunci_jawaban', 'Kunci URAIAN berisi jawaban akhir yang diterima, pisahkan dengan "|", contoh: 7,25|29/4');
+        continue;
+      }
+    } else if (type === 'SINGLE_CHOICE') {
       if (!optionLabels.has(kunci)) {
         fail('kunci_jawaban', `Kunci '${kunci}' tidak valid: harus salah satu opsi yang terisi (${[...optionLabels].join(', ')})`);
         continue;
@@ -166,6 +189,7 @@ export async function importQuestions(rows: SpreadsheetRow[]): Promise<ImportRes
       options,
       correctLabels,
       scaleMap,
+      essayAccepted,
       pembahasan: normalized['pembahasan'] || '',
       difficulty,
     });
@@ -218,8 +242,9 @@ export async function importQuestions(rows: SpreadsheetRow[]): Promise<ImportRes
       // 3. Soal
       const qId = `q_imp_${Date.now()}_${randomSuffix()}`;
       await sql`
-        INSERT INTO questions (id, topic_id, type, content_markdown, explanation_markdown, difficulty)
-        VALUES (${qId}, ${topicId}, ${r.type}, ${r.pertanyaan}, ${r.pembahasan || null}, ${r.difficulty})
+        INSERT INTO questions (id, topic_id, type, content_markdown, explanation_markdown, difficulty, answer_key)
+        VALUES (${qId}, ${topicId}, ${r.type}, ${r.pertanyaan}, ${r.pembahasan || null}, ${r.difficulty},
+          ${r.type === 'ESSAY' ? JSON.stringify({ accepted: r.essayAccepted, unit: null }) : null})
       `;
 
       // 4. Opsi

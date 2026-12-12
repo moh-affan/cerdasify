@@ -9,6 +9,7 @@
 import fs from 'fs';
 import path from 'path';
 import { client } from './index';
+import { parseEssayKey, type EssayAnswerKey } from '../lib/essay';
 
 export const BANK_DIR = path.join(__dirname, 'seed-data/question-bank');
 
@@ -24,10 +25,12 @@ export type BankOption = {
 export type BankQuestion = {
   id: string;
   topicId: string;
-  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
   difficulty: 'EASY' | 'MEDIUM' | 'HARD' | 'HOTS';
   content: string;
   imageUrl: string | null;
+  /** Hanya soal uraian (ESSAY); tidak ditulis untuk tipe lain agar berkas lama tidak berubah */
+  answerKey?: EssayAnswerKey;
   explanation: string | null;
   explanationImageUrl: string | null;
   options: BankOption[];
@@ -57,7 +60,7 @@ async function main() {
     client`SELECT id, category_id, name, slug FROM topics ORDER BY category_id, id`,
     client`SELECT * FROM exam_packages ORDER BY id`,
     client`SELECT package_id, question_id, order_index FROM package_questions ORDER BY package_id, order_index, question_id`,
-    client`SELECT id, topic_id, type, difficulty, content_markdown, image_url, explanation_markdown, explanation_image_url FROM questions ORDER BY id`,
+    client`SELECT id, topic_id, type, difficulty, content_markdown, image_url, answer_key, explanation_markdown, explanation_image_url FROM questions ORDER BY id`,
     client`SELECT id, question_id, label, content_markdown, image_url, is_correct, score_value, order_index FROM question_options ORDER BY question_id, order_index, label`,
   ]);
 
@@ -92,6 +95,7 @@ async function main() {
   for (const q of qs) {
     const file = home.get(q.id) ?? '_tanpa_paket';
     const list = byFile.get(file) ?? [];
+    const answerKey = q.type === 'ESSAY' ? parseEssayKey(q.answer_key) : null;
     list.push({
       id: q.id,
       topicId: q.topic_id,
@@ -99,6 +103,7 @@ async function main() {
       difficulty: q.difficulty,
       content: q.content_markdown,
       imageUrl: q.image_url,
+      ...(answerKey ? { answerKey } : {}),
       explanation: q.explanation_markdown,
       explanationImageUrl: q.explanation_image_url,
       options: optsByQ.get(q.id) ?? [],

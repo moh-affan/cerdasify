@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { parseEssayKey } from '@/lib/essay';
 import { db } from '@/db';
 import { questions, questionOptions, topics, categories } from '@/db/schema';
 import { MathRenderer } from '@/components/katex/MathRenderer';
@@ -231,6 +232,7 @@ export default async function AdminBankSoalPage({
                 <option value="SINGLE_CHOICE">Pilihan Ganda Biasa</option>
                 <option value="MULTI_CHOICE">Pilihan Ganda Kompleks</option>
                 <option value="GRADED_SCALE">Soal Berbobot (1–5 poin)</option>
+                <option value="ESSAY">Soal Uraian</option>
               </select>
             </div>
           </div>
@@ -335,7 +337,7 @@ export default async function AdminBankSoalPage({
                       {q.difficulty}
                     </span>
                     <span className="text-[11px] text-slate-400">
-                      {q.type === 'GRADED_SCALE' ? 'Berbobot' : 'Pilihan Ganda'}
+                      {q.type === 'GRADED_SCALE' ? 'Berbobot' : q.type === 'ESSAY' ? 'Uraian' : 'Pilihan Ganda'}
                     </span>
                     {q.imageUrl && (
                       <span className="inline-flex items-center gap-1 text-[10px] font-bold text-purple-700 bg-purple-50 border border-purple-200 px-2 py-0.5 rounded-md">
@@ -373,6 +375,16 @@ export default async function AdminBankSoalPage({
                     </div>
                   )}
                 </div>
+
+                {q.type === 'ESSAY' && (
+                  <div className="p-2.5 rounded-xl border border-emerald-400 bg-emerald-50/60 text-xs text-emerald-950 flex items-start gap-2">
+                    <span className="text-[10px] font-bold text-emerald-700 uppercase shrink-0 pt-0.5">Kunci akhir</span>
+                    <span className="font-semibold">
+                      {parseEssayKey(q.answerKey)?.accepted.join(' · ') ?? '— belum diisi —'}
+                      {parseEssayKey(q.answerKey)?.unit ? ` (${parseEssayKey(q.answerKey)!.unit})` : ''}
+                    </span>
+                  </div>
+                )}
 
                 {/* Options Preview */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">

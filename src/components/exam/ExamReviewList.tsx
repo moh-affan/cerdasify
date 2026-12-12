@@ -4,6 +4,7 @@ import React, { useState, useMemo } from 'react';
 import { CheckCircle2, XCircle, HelpCircle, BookOpen, Layers, BarChart3, Filter } from 'lucide-react';
 import { MathRenderer } from '@/components/katex/MathRenderer';
 import ZoomableImage from '@/components/ui/ZoomableImage';
+import type { EssayAnswer, EssayAnswerKey } from '@/lib/essay';
 
 export interface DetailedQuestionReview {
   index: number;
@@ -29,6 +30,12 @@ export interface DetailedQuestionReview {
     orderIndex: number;
   }[];
   isGradedScale: boolean;
+  /** Soal uraian: jawaban tertulis peserta & kunci jawaban akhir */
+  isEssay: boolean;
+  essay: EssayAnswer | null;
+  essayKey: EssayAnswerKey | null;
+  /** Peserta memilih opsi / menulis jawaban uraian */
+  isAnswered: boolean;
   topScale: number;
   selectedIds: string[];
   isCorrect: boolean;
@@ -53,7 +60,7 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
     let unanswered = 0;
 
     for (const q of questions) {
-      if (q.selectedIds.length === 0) {
+      if (!q.isAnswered) {
         unanswered++;
       } else if (q.isCorrect) {
         correct++;
@@ -73,8 +80,8 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
   const filteredQuestions = useMemo(() => {
     if (filter === 'ALL') return questions;
     if (filter === 'CORRECT') return questions.filter((q) => q.isCorrect);
-    if (filter === 'WRONG') return questions.filter((q) => q.selectedIds.length > 0 && !q.isCorrect);
-    if (filter === 'UNANSWERED') return questions.filter((q) => q.selectedIds.length === 0);
+    if (filter === 'WRONG') return questions.filter((q) => q.isAnswered && !q.isCorrect);
+    if (filter === 'UNANSWERED') return questions.filter((q) => !q.isAnswered);
     return questions;
   }, [questions, filter]);
 
@@ -208,7 +215,7 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
             <span className="text-[11px] font-semibold text-slate-400 mr-1 shrink-0">Lompat ke No:</span>
             {filteredQuestions.map((q) => {
               let badgeColor = 'bg-slate-100 text-slate-700 hover:bg-slate-200 border-slate-200';
-              if (q.selectedIds.length === 0) {
+              if (!q.isAnswered) {
                 badgeColor = 'bg-slate-100 text-slate-500 hover:bg-slate-200 border-slate-200';
               } else if (q.isGradedScale) {
                 badgeColor = q.isCorrect
@@ -300,7 +307,7 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
               </div>
 
               <div>
-                {item.isGradedScale && item.selectedIds.length > 0 ? (
+                {item.isGradedScale && item.isAnswered ? (
                   // Soal berbobot: tidak ada benar/salah, yang ada perolehan poin
                   <span
                     className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border ${
@@ -317,7 +324,7 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     Benar (+{item.scoreAwarded})
                   </span>
-                ) : item.selectedIds.length === 0 ? (
+                ) : !item.isAnswered ? (
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600 border border-slate-200">
                     Kosong ({item.scoreAwarded})
                   </span>
@@ -351,8 +358,10 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
               )}
             </div>
 
+            {item.isEssay && <EssayReview item={item} />}
+
             {/* Options List */}
-            <div className="space-y-2.5">
+            <div className={item.isEssay ? 'hidden' : 'space-y-2.5'}>
               {item.options.map((opt) => {
                 const isSelected = item.selectedIds.includes(opt.id);
                 // TKP: opsi bernilai tertinggi ditandai sebagai jawaban terbaik
@@ -450,3 +459,57 @@ export function ExamReviewList({ questions, allWeighted }: ExamReviewListProps) 
   );
 }
 
+const ESSAY_ROWS: { field: keyof EssayAnswer; title: string }[] = [
+  { field: 'known', title: 'Diketahui' },
+  { field: 'asked', title: 'Ditanya' },
+  { field: 'work', title: 'Jawab' },
+];
+
+/** Jawaban tertulis peserta untuk soal uraian + kunci jawaban akhir. */
+function EssayReview({ item }: { item: DetailedQuestionReview }) {
+  const a = item.essay;
+  const unit = item.essayKey?.unit ? ` ${item.essayKey.unit}` : '';
+  return (
+    <div className="space-y-2.5">
+      <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-3 text-sm">
+        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Jawaban Uraian Peserta</span>
+        {!item.isAnswered && <p className="text-slate-500 italic">Tidak dijawab.</p>}
+        {item.isAnswered &&
+          ESSAY_ROWS.map((r) => (
+            <div key={r.field}>
+              <span className="text-xs font-bold text-slate-700">{r.title}:</span>
+              <p className="whitespace-pre-wrap text-slate-800 leading-relaxed">
+                {a?.[r.field]?.trim() || <span className="text-slate-400 italic">(kosong)</span>}
+              </p>
+            </div>
+          ))}
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <div
+          className={`p-3.5 rounded-xl border text-sm ${
+            !item.isAnswered
+              ? 'border-slate-200 bg-white'
+              : item.isCorrect
+                ? 'border-emerald-500 bg-emerald-50/50 ring-1 ring-emerald-500'
+                : 'border-rose-400 bg-rose-50/60 ring-1 ring-rose-400'
+          }`}
+        >
+          <span className="text-xs font-bold text-slate-600 block mb-0.5">Jawaban Akhir Anda</span>
+          <span className="font-semibold text-slate-900">{a?.final?.trim() || '—'}</span>
+        </div>
+        <div className="p-3.5 rounded-xl border border-emerald-500 bg-emerald-50/50 text-sm">
+          <span className="text-xs font-bold text-emerald-700 block mb-0.5">Kunci Jawaban Akhir</span>
+          <span className="font-semibold text-emerald-950">
+            <MathRenderer content={(item.essayKey?.accepted[0] ?? '—') + unit} />
+          </span>
+          {item.essayKey && item.essayKey.accepted.length > 1 && (
+            <span className="block text-[11px] text-emerald-800/80 mt-1">
+              Juga diterima: {item.essayKey.accepted.slice(1).join(' · ')}
+            </span>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

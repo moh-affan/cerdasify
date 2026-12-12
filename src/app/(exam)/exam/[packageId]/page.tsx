@@ -4,6 +4,8 @@ import React, { useEffect, useState, useCallback, useRef } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { MathRenderer } from '@/components/katex/MathRenderer';
 import { OptionItem } from '@/components/exam/OptionItem';
+import { EssayAnswerForm } from '@/components/exam/EssayAnswerForm';
+import { EMPTY_ESSAY, isEssayEmpty, type EssayAnswer } from '@/lib/essay';
 import { ExamTimer } from '@/components/exam/ExamTimer';
 import { ExamGridNav, QuestionStatusItem } from '@/components/exam/ExamGridNav';
 import { ExamConfirmModal } from '@/components/exam/ExamConfirmModal';
@@ -36,7 +38,7 @@ interface QuestionOption {
 interface Question {
   id: string;
   topicName: string;
-  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE';
+  type: 'SINGLE_CHOICE' | 'MULTI_CHOICE' | 'GRADED_SCALE' | 'ESSAY';
   difficulty: string;
   contentMarkdown: string;
   imageUrl?: string | null;
@@ -45,12 +47,15 @@ interface Question {
 
 interface AnswerState {
   selectedOptionIds: string[];
+  essay?: EssayAnswer;
   isDoubtful: boolean;
 }
 
 const AUTO_ADVANCE_KEY = 'cerdasify:exam-auto-advance';
 // Jeda singkat agar peserta sempat melihat pilihannya tertandai sebelum pindah soal
 const AUTO_ADVANCE_DELAY_MS = 400;
+// Soal uraian: simpan otomatis setelah peserta berhenti mengetik sejenak
+const ESSAY_SAVE_DELAY_MS = 800;
 
 interface ExamLoadResponse extends ApiJson {
   attemptId?: string;
@@ -245,6 +250,7 @@ export default function ExamSessionPage() {
                     attemptId,
                     questionId: qId,
                     selectedOptionIds: state.selectedOptionIds,
+                    ...(state.essay ? { essay: state.essay } : {}),
                     isDoubtful: state.isDoubtful,
                   }),
                 }),
@@ -284,8 +290,13 @@ export default function ExamSessionPage() {
     [runSaveWorker]
   );
 
+  // Soal uraian: kirim setelah jeda mengetik (bukan per tombol)
+  const essaySaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => clearTimeout(essaySaveTimerRef.current ?? undefined), []);
+
   /** Tunggu hingga antrean kosong; false bila masih ada jawaban yang gagal terkirim. */
   const flushSaves = useCallback(async () => {
+    clearTimeout(essaySaveTimerRef.current ?? undefined);
     while (dirtyAnswersRef.current.size > 0) {
       if (!(await runSaveWorker())) return dirtyAnswersRef.current.size === 0;
     }
@@ -313,6 +324,8 @@ export default function ExamSessionPage() {
     if (!attemptId || isPaused) return;
     setIsPaused(true);
     try {
+      // Tulisan uraian yang belum terkirim harus sampai sebelum server menolak penyimpanan saat jeda
+      await flushSaves();
       const res = await fetch('/api/exam/pause', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -391,6 +404,25 @@ export default function ExamSessionPage() {
         AUTO_ADVANCE_DELAY_MS
       );
     }
+  };
+
+  // Ketik jawaban uraian (Diketahui / Ditanya / Jawab / Jawaban akhir)
+  const handleEssayChange = (field: keyof EssayAnswer, value: string) => {
+    if (isPaused) return;
+    const currentQ = questions[currentIndex];
+    if (!currentQ || currentQ.type !== 'ESSAY') return;
+
+    const currentAns = answers[currentQ.id] || { selectedOptionIds: [], isDoubtful: false };
+    const updatedState: AnswerState = {
+      ...currentAns,
+      essay: { ...(currentAns.essay ?? EMPTY_ESSAY), [field]: value },
+    };
+    setAnswers((prev) => ({ ...prev, [currentQ.id]: updatedState }));
+
+    dirtyAnswersRef.current.set(currentQ.id, updatedState);
+    setSaveStatus((s) => (s === 'error' ? s : 'saving'));
+    clearTimeout(essaySaveTimerRef.current ?? undefined);
+    essaySaveTimerRef.current = setTimeout(() => void runSaveWorker(), ESSAY_SAVE_DELAY_MS);
   };
 
   // Toggle Doubtful
@@ -492,7 +524,7 @@ export default function ExamSessionPage() {
     return {
       index: idx,
       questionId: q.id,
-      isAnswered: (a?.selectedOptionIds?.length || 0) > 0,
+      isAnswered: q.type === 'ESSAY' ? !isEssayEmpty(a?.essay) : (a?.selectedOptionIds?.length || 0) > 0,
       isDoubtful: Boolean(a?.isDoubtful),
     };
   });
@@ -622,7 +654,11 @@ export default function ExamSessionPage() {
                 {currentIndex + 1}
               </span>
               <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 uppercase tracking-wider">
-                {currentQ.type === 'GRADED_SCALE' ? 'Soal Berbobot — setiap pilihan bernilai 1–5' : 'Pilihan Ganda'}
+                {currentQ.type === 'GRADED_SCALE'
+                  ? 'Soal Berbobot — setiap pilihan bernilai 1–5'
+                  : currentQ.type === 'ESSAY'
+                    ? 'Soal Uraian'
+                    : 'Pilihan Ganda'}
               </span>
               {currentQ.imageUrl && (
                 <span className="text-[11px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-full flex items-center gap-1">
@@ -677,29 +713,43 @@ export default function ExamSessionPage() {
             )}
           </div>
 
-          {/* Options List */}
-          <div className="space-y-3 pt-2">
-            {currentQ.options.map((option) => (
-              <OptionItem
-                key={option.id}
-                label={option.label}
-                content={option.contentMarkdown}
-                imageUrl={option.imageUrl}
-                isSelected={currentAnswer.selectedOptionIds.includes(option.id)}
-                onSelect={() => handleSelectOption(option.id)}
+          {currentQ.type === 'ESSAY' ? (
+            /* Soal uraian: lembar Diketahui / Ditanya / Jawab / Jawaban akhir */
+            <div className="pt-2">
+              <EssayAnswerForm
+                key={currentQ.id}
+                value={currentAnswer.essay ?? EMPTY_ESSAY}
+                onChange={handleEssayChange}
+                disabled={isPaused}
               />
-            ))}
-          </div>
+            </div>
+          ) : (
+            <>
+              {/* Options List */}
+              <div className="space-y-3 pt-2">
+                {currentQ.options.map((option) => (
+                  <OptionItem
+                    key={option.id}
+                    label={option.label}
+                    content={option.contentMarkdown}
+                    imageUrl={option.imageUrl}
+                    isSelected={currentAnswer.selectedOptionIds.includes(option.id)}
+                    onSelect={() => handleSelectOption(option.id)}
+                  />
+                ))}
+              </div>
 
-          <label className="mt-4 inline-flex items-center gap-2 text-xs text-slate-600 cursor-pointer select-none">
-            <input
-              type="checkbox"
-              checked={autoAdvance}
-              onChange={toggleAutoAdvance}
-              className="w-4 h-4 accent-indigo-600 cursor-pointer"
-            />
-            Lanjut otomatis ke soal berikutnya setelah memilih jawaban
-          </label>
+              <label className="mt-4 inline-flex items-center gap-2 text-xs text-slate-600 cursor-pointer select-none">
+                <input
+                  type="checkbox"
+                  checked={autoAdvance}
+                  onChange={toggleAutoAdvance}
+                  className="w-4 h-4 accent-indigo-600 cursor-pointer"
+                />
+                Lanjut otomatis ke soal berikutnya setelah memilih jawaban
+              </label>
+            </>
+          )}
 
           {/* Desktop Inline Pagination Controls */}
           <div className="hidden lg:flex items-center justify-between pt-8 mt-8 border-t border-slate-100">

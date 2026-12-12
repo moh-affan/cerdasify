@@ -287,10 +287,11 @@ Jika Anda memiliki ratusan butir soal atau daftar ratusan siswa dari berkas spre
 3. **Format Kolom Impor Soal:**
    - `kategori` : Kategori besar soal (contoh: `Olimpiade Matematika`)
    - `topik` : Sub-materi (contoh: `Aljabar`)
-   - `tipe_soal` : `SINGLE`, `MULTI`, atau `SCALE` (soal berbobot: setiap opsi 1–5 poin, mis. TKP/SJT)
+   - `tipe_soal` : `SINGLE`, `MULTI`, `SCALE` (soal berbobot: setiap opsi 1–5 poin, mis. TKP/SJT), atau `URAIAN` (soal uraian: kosongkan kolom opsi)
    - `pertanyaan` : Teks soal, mendukung rumus `$...$` atau `$$...$$`
    - `opsi_a` s/d `opsi_e` : Teks untuk tiap opsi jawaban
-   - `kunci_jawaban` : Huruf kunci (`A`, `B`, `C`, `D`, `E`) atau bobot `A:5,B:4,C:3,D:2,E:1`
+   - `kunci_jawaban` : Huruf kunci (`A`, `B`, `C`, `D`, `E`), bobot `A:5,B:4,C:3,D:2,E:1`, atau untuk `URAIAN` jawaban akhir yang diterima dipisah `|` (contoh `4|4 tahun`)
+   - **Soal uraian di ruang ujian:** peserta menulis *Diketahui*, *Ditanya*, *Jawab* (langkah), dan *Jawaban Akhir*. Hanya Jawaban Akhir yang dinilai otomatis (7,25 = 7.25 = 29/4; "397 tahun" = 397). Di halaman hasil, tulisan peserta tampil berdampingan dengan kunci dan pembahasan. Lembar cetak A5 paket uraian: `data/Lembar_Uraian_Grand_Final_Matematika_Level_1_Paket_01_A5.pdf`.
    - `pembahasan` : Penjelasan cara pengerjaan
    - `tingkat_kesulitan` : `MUDAH`, `SEDANG`, `SULIT`, atau `HOTS`
 4. **Format Kolom Impor Peserta:**

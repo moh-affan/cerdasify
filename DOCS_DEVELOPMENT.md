@@ -154,6 +154,12 @@ Seluruh kalkulasi skor dilakukan oleh `finalizeAttempt()` ([src/lib/exam-grading
 
 Konvensi: paket latihan anak/olimpiade tanpa nilai minus memakai `wrongScore: 0`; simulasi yang meniru lomba bernilai minus (PRISMA, Sesi Simulasi) serta semua paket babak Grand Final/Final Nasional dan Final Provinsi (termasuk Final NTB) memakai `-1`; `emptyScore` tidak pernah lebih kecil dari 0. Soal `GRADED_SCALE` (SJT/TKP) selalu memakai poin opsi 1–5, jadi `correctScore`/`wrongScore` tidak berlaku. Tulis aturan secara eksplisit di setiap paket agar tidak jatuh ke default `-1`.
 
+**Soal uraian (`ESSAY`).** Logika murni ada di [src/lib/essay.ts](src/lib/essay.ts) (dipakai server & browser):
+- Soal tidak punya baris `question_options`; kuncinya di `questions.answer_key` (JSON `{ "accepted": ["7,25", "29/4"], "unit": null }`), yang tidak pernah dipilih oleh [src/lib/exam-data.ts](src/lib/exam-data.ts).
+- Jawaban peserta disimpan di `attempt_answers.answer_text` (JSON `{ known, asked, work, final }`, dipangkas maks. 2000/200 karakter) lewat `POST /api/exam/save-answer` dengan field `essay`; klien mengirim setelah jeda mengetik 800 ms dan mengosongkan antrean sebelum jeda/submit.
+- `calculateScore()` hanya menilai `final`: angka dicocokkan berdasarkan nilai (format Indonesia `1.234,5`, pecahan `13/2`, campuran `6 1/2`, awalan `Rp`/`x =`, satuan di belakang), teks dicocokkan tanpa spasi/koma/`<`. Kosong = keempat kolom kosong; langkah tanpa jawaban akhir = salah. Skor mengikuti `correctScore`/`wrongScore`/`emptyScore` paket.
+- Bank soal: `answerKey` hanya ditulis untuk soal `ESSAY`; seeder menolak soal uraian berisi opsi atau tanpa kunci. Uji: `npm run test:essay`. Lembar A5 (satu soal per halaman dengan kolom Diketahui/Ditanya/Jawab + kunci & pembahasan): `npm run pdf:uraian [-- <packageId> <berkas.pdf>]` ([scripts/build-uraian-pdf.ts](scripts/build-uraian-pdf.ts), butuh Google Chrome).
+
 **Soal berbobot (`GRADED_SCALE`).** Untuk soal tanpa benar/salah mutlak (SJT ASN, TKP CPNS, atau soal sikap lainnya), setiap opsi punya bobot sendiri di `question_options.score_value` (bilangan bulat 1–5):
 - Peserta memilih satu opsi dan memperoleh bobot opsi itu; tidak pernah ada nilai minus. Soal kosong mengikuti `emptyScore` (default 0).
 - Skor maksimum soal = bobot tertinggi; opsi berbobot tertinggi ditandai `is_correct = true` dan dihitung sebagai "pilihan terbaik" pada statistik.
@@ -332,6 +338,9 @@ npm run seed
 
 # Simpan perubahan soal dari panel admin ke berkas bank soal
 npm run bank:export
+
+# Uji soal uraian & buat lembar kerja A5 (PDF) paket uraian
+npm run test:essay && npm run pdf:uraian
 
 # Set game edukasi, ekspor editan admin, dan uji logika game
 npm run seed:games && npm run games:export && npm run test:games
