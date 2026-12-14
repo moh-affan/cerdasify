@@ -10533,10 +10533,13 @@
     "shuffleQuestions": false,
     "shuffleOptions": false,
     "passingGradeRules": {
-      "correctScore": 4,
+      "correctScore": 3,
       "wrongScore": -1,
-      "emptyScore": 0,
-      "passingScore": 84
+      "emptyScore": -1,
+      "essayCorrectScore": 5,
+      "essayWrongScore": -2,
+      "essayEmptyScore": -2,
+      "passingScore": 69
     },
     "isPublished": true,
     "questions": [
@@ -10587,10 +10590,13 @@
     "shuffleQuestions": false,
     "shuffleOptions": false,
     "passingGradeRules": {
-      "correctScore": 4,
+      "correctScore": 3,
       "wrongScore": -1,
-      "emptyScore": 0,
-      "passingScore": 84
+      "emptyScore": -1,
+      "essayCorrectScore": 5,
+      "essayWrongScore": -2,
+      "essayEmptyScore": -2,
+      "passingScore": 69
     },
     "isPublished": true,
     "questions": [

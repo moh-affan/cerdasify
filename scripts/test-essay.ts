@@ -76,6 +76,33 @@ assert.deepEqual(
   [true, true, true, false]
 );
 
+// 3b. Penilaian campuran PG (+3/-1/-1) & Isian Singkat (+5/-2/-2) seperti Grand Final KMSI 2026
+const pgQ = (id: string) => ({
+  questionId: id,
+  type: 'SINGLE_CHOICE' as const,
+  options: [
+    { id: `${id}_a`, label: 'A', isCorrect: true, scoreValue: 3 },
+    { id: `${id}_b`, label: 'B', isCorrect: false, scoreValue: 0 },
+  ],
+});
+const mixed = calculateScore(
+  [pgQ('p1'), pgQ('p2'), pgQ('p3'), essayQ('e1', '380'), essayQ('e2', '9'), essayQ('e3', 'Sabtu')],
+  [
+    { questionId: 'p1', selectedOptionIds: ['p1_a'], isDoubtful: false }, // +3
+    { questionId: 'p2', selectedOptionIds: ['p2_b'], isDoubtful: false }, // -1
+    // p3 kosong → -1
+    { questionId: 'e1', selectedOptionIds: [], essay: { ...EMPTY_ESSAY, final: '380' }, isDoubtful: false }, // +5
+    { questionId: 'e2', selectedOptionIds: [], essay: { ...EMPTY_ESSAY, final: '10' }, isDoubtful: false }, // -2
+    // e3 kosong → -2
+  ],
+  { correctScore: 3, wrongScore: -1, emptyScore: -1, essayCorrectScore: 5, essayWrongScore: -2, essayEmptyScore: -2, passingScore: 69 }
+);
+assert.equal(mixed.totalScore, 3 - 1 - 1 + 5 - 2 - 2);
+assert.equal(mixed.maxPossibleScore, 3 * 3 + 3 * 5);
+assert.equal(mixed.correctCount, 2);
+assert.equal(mixed.wrongCount, 2);
+assert.equal(mixed.emptyCount, 2);
+
 // 4. Soal ESSAY di bank soal
 const bankDir = path.join(__dirname, '../src/db/seed-data/question-bank/questions');
 let essayCount = 0;

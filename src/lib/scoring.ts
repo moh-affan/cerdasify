@@ -4,6 +4,10 @@ export interface ScoringRule {
   correctScore?: number;
   wrongScore?: number;
   emptyScore?: number;
+  /** Bobot khusus soal uraian/isian singkat (ESSAY); default mengikuti bobot PG. */
+  essayCorrectScore?: number;
+  essayWrongScore?: number;
+  essayEmptyScore?: number;
   passingScore?: number;
   twkPassingGrade?: number;
   tiuPassingGrade?: number;
@@ -70,6 +74,9 @@ export function calculateScore(
   const correctWeight = rules.correctScore ?? 4;
   const wrongWeight = rules.wrongScore ?? -1;
   const emptyWeight = rules.emptyScore ?? 0;
+  const essayCorrectWeight = rules.essayCorrectScore ?? correctWeight;
+  const essayWrongWeight = rules.essayWrongScore ?? wrongWeight;
+  const essayEmptyWeight = rules.essayEmptyScore ?? emptyWeight;
 
   const answerMap = new Map<string, UserAnswerData>();
   for (const ans of answers) {
@@ -95,18 +102,18 @@ export function calculateScore(
 
     if (q.type === 'ESSAY') {
       // Uraian: jawaban akhir dicocokkan dengan kunci; langkah pengerjaan tidak memengaruhi skor otomatis
-      maxPossibleScore += correctWeight;
+      maxPossibleScore += essayCorrectWeight;
       const essay = answerMap.get(q.questionId)?.essay ?? null;
       if (isEssayEmpty(essay)) {
         emptyCount += 1;
-        totalScore += emptyWeight;
-        byTopic[topicKey].score += emptyWeight;
-        answersGraded.push({ questionId: q.questionId, scoreAwarded: emptyWeight, isCorrect: false, selectedOptionIds: [], isAnswered: false });
+        totalScore += essayEmptyWeight;
+        byTopic[topicKey].score += essayEmptyWeight;
+        answersGraded.push({ questionId: q.questionId, scoreAwarded: essayEmptyWeight, isCorrect: false, selectedOptionIds: [], isAnswered: false });
         continue;
       }
       answeredCount += 1;
       const isCorrect = isEssayFinalCorrect(essay!.final, q.essayKey);
-      const awarded = isCorrect ? correctWeight : wrongWeight;
+      const awarded = isCorrect ? essayCorrectWeight : essayWrongWeight;
       if (isCorrect) {
         correctCount += 1;
         byTopic[topicKey].correct += 1;

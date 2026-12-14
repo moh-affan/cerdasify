@@ -282,8 +282,15 @@ export default function PackagesListClient({
       }
       const c = r.correctScore ?? 4;
       const w = r.wrongScore ?? -1;
+      const e = r.emptyScore ?? 0;
       const p = r.passingScore ?? 70;
-      return `+${c} / ${w} • Min: ${p}`;
+      if (r.essayCorrectScore !== undefined) {
+        const ec = r.essayCorrectScore;
+        const ew = r.essayWrongScore ?? w;
+        const ee = r.essayEmptyScore ?? e;
+        return `PG +${c}/${w}/${e} • Isian +${ec}/${ew}/${ee} • Min: ${p}`;
+      }
+      return e !== 0 ? `+${c} / ${w} / ${e} • Min: ${p}` : `+${c} / ${w} • Min: ${p}`;
     } catch {
       return null;
     }
