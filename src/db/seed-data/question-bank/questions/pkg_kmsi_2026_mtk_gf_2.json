@@ -1,0 +1,1529 @@
+[
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q01",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Nilai dari $$\\frac{35^2 - 15^2 + 25^2 - 5^2}{\\sqrt{\\sqrt{625}} \\times 24 - \\sqrt{\\sqrt{256}} \\times 10} + \\left(\\sqrt{\\sqrt{14641}} - \\sqrt{\\sqrt{10000}}\\right)$$ adalah …",
+    "imageUrl": null,
+    "explanation": "Hitung masing-masing bagian menggunakan sifat selisih kuadrat $a^2 - b^2 = (a - b)(a + b)$ dan akar bertingkat:\n- Pembilang: $(35^2 - 15^2) + (25^2 - 5^2) = (20)(50) + (20)(30) = 1000 + 600 = 1600$.\n- Penyebut: $\\sqrt{\\sqrt{625}} = \\sqrt{25} = 5$ dan $\\sqrt{\\sqrt{256}} = \\sqrt{16} = 4$, sehingga $5 \\times 24 - 4 \\times 10 = 120 - 40 = 80$.\n- Pecahan pertama $= \\frac{1600}{80} = 20$.\n- Suku kedua: $\\sqrt{\\sqrt{14641}} = \\sqrt{121} = 11$ dan $\\sqrt{\\sqrt{10000}} = \\sqrt{100} = 10$, sehingga $11 - 10 = 1$.\n\nTotal $= 20 + 1 = 21$.\n\nKunci Jawaban: **B (21)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q01_opt_a",
+        "label": "A",
+        "content": "19",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q01_opt_b",
+        "label": "B",
+        "content": "21",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q01_opt_c",
+        "label": "C",
+        "content": "23",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q01_opt_d",
+        "label": "D",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q02",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Jika $x$ adalah digit terakhir hasil penjumlahan\n\n$$S = 2026^1 - 2026^2 + 2026^3 - 2026^4 + \\dots + 2026^{2027} + \\left(2027^1 - 2027^2 + 2027^3 - 2027^4 + \\dots - 2027^{2026}\\right)$$\n\nMaka nilai dari $x - 3$ adalah …",
+    "imageUrl": null,
+    "explanation": "**Bagian pertama ($2026^k$):** setiap pangkat bulat positif dari $2026$ berakhiran $6$. Pasangan $(6 - 6) = 0$ saling meniadakan sebanyak $1013$ pasang, menyisakan $1$ suku terakhir $+2026^{2027}$ yang berakhiran **$6$**.\n\n**Bagian kedua ($2027^k$):** digit terakhir $7^1, 7^2, 7^3, 7^4$ adalah $7, 9, 3, 1$. Dengan tanda berselang-seling, setiap blok $4$ suku berjumlah $7 - 9 + 3 - 1 = 0$!\nKarena $2026 = 4 \\times 506 + 2$, tersisa $2$ suku pertama dengan digit terakhir $7 - 9 = -2 \\equiv \\mathbf{8} \\pmod{10}$.\n\nDigit terakhir $S$: $x = (6 + 8) \\bmod 10 = 4$.\nMaka $x - 3 = 4 - 3 = 1$.\n\nKunci Jawaban: **A (1)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q02_opt_a",
+        "label": "A",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q02_opt_b",
+        "label": "B",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q02_opt_c",
+        "label": "C",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q02_opt_d",
+        "label": "D",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q03",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Kedua jarum jam saling tegak lurus mulai pukul $12.00\\text{ pm}$ sampai $12.00\\text{ am}$ sebanyak … kali.",
+    "imageUrl": null,
+    "explanation": "Dari pukul $12.00\\text{ pm}$ (siang) hingga $12.00\\text{ am}$ (tengah malam) berlangsung tepat $12$ jam.\n\nDalam $12$ jam, jarum panjang berputar $12$ kali sedangkan jarum pendek $1$ kali, sehingga jarum panjang menyusul jarum pendek $12 - 1 = 11$ kali.\nPada setiap $1$ siklus penyusulan ($360^\\circ$ relatif), kedua jarum membentuk sudut $90^\\circ$ tepat **$2$ kali** (saat selisih $90^\\circ$ dan $270^\\circ$).\n\nTotal $= 11 \\times 2 = 22$ kali.\n\nKunci Jawaban: **D (22)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q03_opt_a",
+        "label": "A",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q03_opt_b",
+        "label": "B",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q03_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q03_opt_d",
+        "label": "D",
+        "content": "22",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q04",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Di antara gambar berikut yang **bukan** menyatakan pecahan $\\frac{1}{4}$ adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q04.png",
+    "explanation": "Periksa luas bagian yang diarsir pada setiap gambar:\n- **(a)** Lingkaran dibagi $4$ kuadran sama besar; juring dalam $+$ cincin luar jika digabung membentuk tepat $1$ kuadran utuh $= \\frac{1}{4}$.\n- **(b)** Persegi dibagi $4$ persegi kecil; dua segitiga siku-siku masing-masing bernilai $\\frac{1}{2}$ persegi kecil, sehingga total $= 1$ persegi kecil $= \\frac{1}{4}$.\n- **(c)** Lingkaran dipotong garis mendatar sejajar menjadi $4$ strip. Bagian dekat diameter (tengah) jauh lebih lebar dan luas daripada bagian ujung atas/bawah, sehingga bagian yang diarsir **lebih besar** dari $\\frac{1}{4}$.\n- **(d)** Persegi panjang terdiri dari $8$ petak satuan. Segitiga kiri luasnya $\\frac{1}{2} \\times 1 \\times 2 = 1$ petak dan segitiga kanan $\\frac{1}{2} \\times 2 \\times 1 = 1$ petak. Total $= \\frac{2}{8} = \\frac{1}{4}$.\n\nKunci Jawaban: **C (c)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q04_opt_a",
+        "label": "A",
+        "content": "a",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q04_opt_b",
+        "label": "B",
+        "content": "b",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q04_opt_c",
+        "label": "C",
+        "content": "c",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q04_opt_d",
+        "label": "D",
+        "content": "d",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q05",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Jika $x$ adalah banyak bilangan empat digit yang jika digit pertamanya dihapus akan diperoleh bilangan tiga digit yang nilainya $\\frac{1}{2}$ dari semula. Maka nilai dari $\\frac{2x + 2}{2}$ adalah …",
+    "imageUrl": null,
+    "explanation": "Misalkan bilangan $4$ digit tersebut adalah $1000a + b$, dengan $a \\in \\{1, 2, \\dots, 9\\}$ (digit pertama) dan $100 \\le b \\le 999$ (bilangan $3$ digit sisanya).\n\nSyarat soal:\n$$b = \\frac{1}{2}(1000a + b) \\implies 2b = 1000a + b \\implies b = 1000a$$\nKarena $a \\ge 1$, maka $b = 1000a \\ge 1000$, padahal $b$ maksimal $999$ (tiga digit). Artinya **tidak ada** bilangan yang memenuhi, sehingga $x = 0$.\n\nMaka $\\frac{2x + 2}{2} = \\frac{2(0) + 2}{2} = 1$.\n\nKunci Jawaban: **B (1)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q05_opt_a",
+        "label": "A",
+        "content": "0",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q05_opt_b",
+        "label": "B",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q05_opt_c",
+        "label": "C",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q05_opt_d",
+        "label": "D",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q06",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Selisih dua bilangan bulat adalah $416$, bilangan terbesar $9$ kali lebih besar daripada bilangan terkecil. Maka jumlah bilangan terbesar dan terkecil adalah …",
+    "imageUrl": null,
+    "explanation": "Misalkan bilangan terkecil $= k$, maka bilangan terbesar $= 9k$.\n- Selisih: $9k - k = 8k = 416 \\implies k = 416 \\div 8 = 52$.\n- Jumlah keduanya: $9k + k = 10k = 10 \\times 52 = 520$.\n\nKunci Jawaban: **C (520)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q06_opt_a",
+        "label": "A",
+        "content": "468",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q06_opt_b",
+        "label": "B",
+        "content": "500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q06_opt_c",
+        "label": "C",
+        "content": "520",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q06_opt_d",
+        "label": "D",
+        "content": "572",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q07",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Jika $a \\lor b = ab + a + b + 3$ dan $a \\land b = ab - a - b + 1$, maka nilai dari $(2 \\lor 5 - 7 \\land 3) \\lor 4$ adalah …",
+    "imageUrl": null,
+    "explanation": "Hitung operasi di dalam kurung terlebih dahulu:\n- $2 \\lor 5 = 2(5) + 2 + 5 + 3 = 10 + 10 = 20$.\n- $7 \\land 3 = 7(3) - 7 - 3 + 1 = 21 - 10 + 1 = 12$.\n- Selisih di dalam kurung $= 20 - 12 = 8$.\n\nLanjutkan operasi luar:\n$$8 \\lor 4 = 8(4) + 8 + 4 + 3 = 32 + 15 = 47$$\n\nKunci Jawaban: **A (47)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q07_opt_a",
+        "label": "A",
+        "content": "47",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q07_opt_b",
+        "label": "B",
+        "content": "48",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q07_opt_c",
+        "label": "C",
+        "content": "49",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q07_opt_d",
+        "label": "D",
+        "content": "50",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q08",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Segitiga siku-siku $ABC$ siku-siku di $B$, dengan $AB = 6\\text{ cm}$ dan $BC = 8\\text{ cm}$. Sebuah lingkaran berada di dalam segitiga dan menyentuh ketiga sisinya. Luas daerah segitiga yang berada di luar lingkaran adalah …",
+    "imageUrl": null,
+    "explanation": "Dengan teorema Pythagoras, sisi miring $AC = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = 10\\text{ cm}$.\n\n- Luas $\\triangle ABC = \\frac{1}{2} \\times 6 \\times 8 = 24\\text{ cm}^2$.\n- Jari-jari lingkaran dalam segitiga siku-siku:\n$$r = \\frac{AB + BC - AC}{2} = \\frac{6 + 8 - 10}{2} = 2\\text{ cm}$$\n- Luas lingkaran $= \\pi r^2 = \\pi (2^2) = 4\\pi\\text{ cm}^2$.\n\nLuas daerah segitiga di luar lingkaran $= 24 - 4\\pi$.\n\nKunci Jawaban: **A ($24 - 4\\pi$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q08_opt_a",
+        "label": "A",
+        "content": "$24 - 4\\pi$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q08_opt_b",
+        "label": "B",
+        "content": "$24 - 2\\pi$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q08_opt_c",
+        "label": "C",
+        "content": "$22 - 4\\pi$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q08_opt_d",
+        "label": "D",
+        "content": "$22 - 2\\pi$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q09",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Rataan dari $50$ bilangan adalah $38$. Jika bilangan $37$ dan $63$ tidak diikutsertakan, maka rataan menjadi …",
+    "imageUrl": null,
+    "explanation": "- Jumlah $50$ bilangan $= 50 \\times 38 = 1.900$.\n- Setelah $37$ dan $63$ ($37 + 63 = 100$) dikeluarkan, sisa jumlah $= 1.900 - 100 = 1.800$.\n- Banyak bilangan tersisa $= 50 - 2 = 48$.\n- Rataan baru $= \\frac{1.800}{48} = \\frac{75}{2} = 37{,}5$.\n\nKunci Jawaban: **C (37,5)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q09_opt_a",
+        "label": "A",
+        "content": "36",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q09_opt_b",
+        "label": "B",
+        "content": "37",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q09_opt_c",
+        "label": "C",
+        "content": "37,5",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q09_opt_d",
+        "label": "D",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q10",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Jika kita menulis bilangan mulai dari $1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 0, 1, 1, 1, 2, 1, 3, 1, 4, \\dots$ maka di urutan ke-$2025$ kita akan menulis angka …",
+    "imageUrl": null,
+    "explanation": "Hitung banyak digit yang dipakai per kelompok bilangan:\n- Bilangan $1$ digit ($1$–$9$): $9 \\times 1 = 9$ digit.\n- Bilangan $2$ digit ($10$–$99$): $90 \\times 2 = 180$ digit.\n- Total sampai angka $99$: $9 + 180 = 189$ digit.\n\nSisa posisi untuk bilangan $3$ digit ($100, 101, \\dots$):\n$$2025 - 189 = 1836\\text{ digit}$$\nBagi dengan $3$: $1836 \\div 3 = 612$ (habis dibagi, sisa $0$).\nArtinya urutan ke-$2025$ adalah **digit terakhir** dari bilangan $3$ digit ke-$612$, yaitu $100 + 612 - 1 = 711$. Digit terakhir dari $711$ adalah **1**.\n\nKunci Jawaban: **A (1)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q10_opt_a",
+        "label": "A",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q10_opt_b",
+        "label": "B",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q10_opt_c",
+        "label": "C",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q10_opt_d",
+        "label": "D",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q11",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Bilangan tiga digit $\\overline{3A4}$ jika dijumlahkan dengan bilangan dua digit $\\overline{B5}$ menghasilkan bilangan tiga digit $\\overline{42C}$. Jika $A, B,$ dan $C$ adalah angka yang berbeda, nilai dari $A + B + C$ adalah …",
+    "imageUrl": null,
+    "explanation": "Susun penjumlahan bersusun $\\overline{3A4} + \\overline{B5} = \\overline{42C}$:\n- **Satuan:** $4 + 5 = 9 \\implies C = 9$ (tidak menyimpan).\n- **Puluhan & Ratusan:** karena ratusan naik dari $3$ menjadi $4$, maka $A + B$ menghasilkan simpanan $1$ ke ratusan dan angka puluhan $2$, artinya $A + B = 12$.\n\nMaka $A + B + C = 12 + 9 = 21$ (contoh pasangan berbeda: $A=4, B=8, C=9 \\to 344 + 85 = 429$).\n\nKunci Jawaban: **D (21)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q11_opt_a",
+        "label": "A",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q11_opt_b",
+        "label": "B",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q11_opt_c",
+        "label": "C",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q11_opt_d",
+        "label": "D",
+        "content": "21",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q12",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebuah tangga memiliki $20$ anak tangga. Dutra melompat dari anak tangga pertama ke anak tangga ketiga, lalu ke anak tangga keenam, dan seterusnya dengan pola lompatan $2$ anak tangga, lalu $3$ anak tangga, lalu $2$ anak tangga, dan seterusnya. Dutra akan mendarat untuk lompatan ke-$4$ pada anak tangga ke-…",
+    "imageUrl": null,
+    "explanation": "Ikuti lompatan Dutra dari anak tangga ke-$1$:\n- Lompatan ke-$1$ ($+2$): $1 + 2 = 3$.\n- Lompatan ke-$2$ ($+3$): $3 + 3 = 6$.\n- Lompatan ke-$3$ ($+2$): $6 + 2 = 8$.\n- Lompatan ke-$4$ ($+3$): $8 + 3 = 11$.\n\nKunci Jawaban: **C (Anak tangga ke-11)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q12_opt_a",
+        "label": "A",
+        "content": "Anak tangga ke-9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q12_opt_b",
+        "label": "B",
+        "content": "Anak tangga ke-10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q12_opt_c",
+        "label": "C",
+        "content": "Anak tangga ke-11",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q12_opt_d",
+        "label": "D",
+        "content": "Anak tangga ke-12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q13",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Ibu memiliki sejumlah permen. Jika permen tersebut dibagikan kepada $4$ anak, akan tersisa $3$ permen. Jika dibagikan kepada $5$ anak, akan tersisa $4$ permen. Jika dibagikan kepada $6$ anak, akan tersisa $5$ permen. Jumlah permen paling sedikit yang mungkin dimiliki Ibu adalah …",
+    "imageUrl": null,
+    "explanation": "Perhatikan bahwa di setiap pembagian, permen selalu **kurang $1$** agar habis dibagi ($4-3=1$, $5-4=1$, $6-5=1$).\n\nArtinya, jika jumlah permen ditambah $1$, hasilnya habis dibagi $4, 5,$ dan $6$.\n$$\\text{KPK}(4, 5, 6) = 60$$\nMaka jumlah permen paling sedikit $= 60 - 1 = 59$ permen.\n\nKunci Jawaban: **A (59)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q13_opt_a",
+        "label": "A",
+        "content": "59",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q13_opt_b",
+        "label": "B",
+        "content": "60",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q13_opt_c",
+        "label": "C",
+        "content": "119",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q13_opt_d",
+        "label": "D",
+        "content": "120",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q14",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebuah kotak berisi bola merah, biru, dan hijau. Jumlah bola merah dan biru adalah $15$. Jumlah bola biru dan hijau adalah $18$. Jumlah bola merah dan hijau adalah $17$. Jumlah bola di dalam kotak adalah …",
+    "imageUrl": null,
+    "explanation": "Jumlahkan ketiga persamaan:\n$$(M + B) + (B + H) + (M + H) = 15 + 18 + 17$$\n$$2(M + B + H) = 50 \\implies M + B + H = 25$$\n\nKunci Jawaban: **B (25)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q14_opt_a",
+        "label": "A",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q14_opt_b",
+        "label": "B",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q14_opt_c",
+        "label": "C",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q14_opt_d",
+        "label": "D",
+        "content": "35",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q15",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "The difference of the largest three digit even number and the smallest three digit odd number is …",
+    "imageUrl": null,
+    "explanation": "- Bilangan genap $3$ digit terbesar (*largest three digit even number*) $= 998$.\n- Bilangan ganjil $3$ digit terkecil (*smallest three digit odd number*) $= 101$.\n- Selisihnya $= 998 - 101 = 897$.\n\nKunci Jawaban: **B (897)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q15_opt_a",
+        "label": "A",
+        "content": "999",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q15_opt_b",
+        "label": "B",
+        "content": "897",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q15_opt_c",
+        "label": "C",
+        "content": "900",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q15_opt_d",
+        "label": "D",
+        "content": "989",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q16",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "The last number of the multiplication of $1 \\times 3 \\times 5 \\times 7 \\times 9 \\times 11 \\times 13 \\times \\dots \\times 97 \\times 99$ is …",
+    "imageUrl": null,
+    "explanation": "Semua faktor dalam perkalian tersebut adalah **bilangan ganjil**, dan di dalamnya terdapat faktor **$5$**.\n\nBilangan ganjil berapa pun jika dikalikan $5$ selalu menghasilkan bilangan ganjil kelipatan $5$, sehingga digit terakhirnya pasti **$5$**.\n\nKunci Jawaban: **C (5)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q16_opt_a",
+        "label": "A",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q16_opt_b",
+        "label": "B",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q16_opt_c",
+        "label": "C",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q16_opt_d",
+        "label": "D",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q17",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Perhatikan pola berikut!\n\n$$1, 2, 3, 4, 5, 2, 4, 6, 8, 10, 3, 6, 9, 12, 15, 4, 8, 12, 16, 20, \\dots$$\n\nMaka jumlah $100$ bilangan pertama dalam pola ini adalah …",
+    "imageUrl": null,
+    "explanation": "Kelompokkan barisan per $5$ bilangan:\n- Kelompok $1$: $(1, 2, 3, 4, 5) \\to$ jumlah $= 15 \\times 1$\n- Kelompok $2$: $(2, 4, 6, 8, 10) \\to$ jumlah $= 15 \\times 2$\n- Kelompok $3$: $(3, 6, 9, 12, 15) \\to$ jumlah $= 15 \\times 3$\n- $\\dots$\n\nKarena $100$ bilangan $= 20$ kelompok, maka jumlah totalnya:\n$$15 \\times (1 + 2 + 3 + \\dots + 20) = 15 \\times \\frac{20 \\times 21}{2} = 15 \\times 210 = 3.150$$\n\nKunci Jawaban: **C (3150)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q17_opt_a",
+        "label": "A",
+        "content": "2500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q17_opt_b",
+        "label": "B",
+        "content": "2750",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q17_opt_c",
+        "label": "C",
+        "content": "3150",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q17_opt_d",
+        "label": "D",
+        "content": "3500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q18",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Awalnya ember Biru berisi $1\\text{ liter}$ air dan ember Kuning kosong, lalu dilakukan proses berurutan sebagai berikut:\ni. Menuangkan $\\frac{1}{2}$ bagian dari ember biru ke ember kuning\nii. Menuangkan $\\frac{1}{3}$ bagian dari ember kuning ke ember biru\niii. Menuangkan $\\frac{1}{4}$ bagian dari ember biru ke ember kuning\niv. Menuangkan $\\frac{1}{5}$ bagian dari ember kuning ke ember biru\n\nJika proses berlanjut hingga $2025$ proses, maka banyak air di ember biru adalah … liter.",
+    "imageUrl": null,
+    "explanation": "Lacak isi air (dalam liter) di ember Biru ($B$) dan Kuning ($K$) di beberapa langkah awal:\n- Awal: $B = 1,\\; K = 0$.\n- Proses 1 (tuang $\\frac{1}{2}$ dari $B$): $B = \\frac{1}{2},\\; K = \\frac{1}{2}$.\n- Proses 2 (tuang $\\frac{1}{3}$ dari $K$): $\\frac{1}{3} \\times \\frac{1}{2} = \\frac{1}{6} \\implies B = \\frac{2}{3},\\; K = \\frac{1}{3}$.\n- Proses 3 (tuang $\\frac{1}{4}$ dari $B$): $\\frac{1}{4} \\times \\frac{2}{3} = \\frac{1}{6} \\implies B = \\frac{1}{2},\\; K = \\frac{1}{2}$.\n- Proses 4 (tuang $\\frac{1}{5}$ dari $K$): $\\frac{1}{5} \\times \\frac{1}{2} = \\frac{1}{10} \\implies B = \\frac{3}{5},\\; K = \\frac{2}{5}$.\n- Proses 5 (tuang $\\frac{1}{6}$ dari $B$): $\\frac{1}{6} \\times \\frac{3}{5} = \\frac{1}{10} \\implies B = \\frac{1}{2},\\; K = \\frac{1}{2}$.\n\nPolanya selalu berulang: **setiap selesai proses bernomor ganjil**, isi ember Biru tepat $\\frac{1}{2}$ liter! Karena $2025$ bilangan ganjil, isi ember Biru adalah $\\frac{1}{2}$ liter.\n\nKunci Jawaban: **A ($\\frac{1}{2}$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q18_opt_a",
+        "label": "A",
+        "content": "$\\frac{1}{2}$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q18_opt_b",
+        "label": "B",
+        "content": "$\\frac{1}{3}$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q18_opt_c",
+        "label": "C",
+        "content": "$1$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q18_opt_d",
+        "label": "D",
+        "content": "Kosong",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q19",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Terdapat tabel berukuran $4 \\times 5$ yang datanya hanya berisi angka $0, 1,$ atau $2$. Setiap baris dan kolom jika dijumlahkan adalah kelipatan $3$. Maka maksimal banyaknya angka $1$ yang diperlukan adalah …",
+    "imageUrl": null,
+    "explanation": "Perhatikan tiap kolom (berisi $4$ sel): agar jumlah kolom kelipatan $3$, maksimal ada **$3$ angka $1$** di satu kolom (dengan sel ke-4 wajib $0$, bukan $2$).\n\nKarena ada $5$ kolom, total angka $1$ paling banyak $5 \\times 3 = 15$. Namun bisakah $15$? Jika ada $15$ angka $1$, maka kelima kolom wajib masing-masing berisi tiga angka $1$ dan satu angka $0$, sehingga **tidak ada angka $2$ sama sekali** di tabel. Tanpa angka $2$, setiap baris (dari $4$ baris) hanya bisa memuat $0$ atau $3$ angka $1$, sehingga total angka $1$ maksimal $4 \\times 3 = 12 < 15$ (kontradiksi!).\n\nJadi $15$ mustahil. Nilai **$14$** dapat dicapai dengan susunan berikut (jumlah setiap baris $6, 6, 3, 3$ dan setiap kolom $3, 3, 3, 3, 6$):\n$$\\begin{pmatrix} 1 & 1 & 1 & 1 & 2 \\\\ 1 & 1 & 1 & 1 & 2 \\\\ 1 & 1 & 0 & 0 & 1 \\\\ 0 & 0 & 1 & 1 & 1 \\end{pmatrix}$$\n\nKunci Jawaban: **B (14)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q19_opt_a",
+        "label": "A",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q19_opt_b",
+        "label": "B",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q19_opt_c",
+        "label": "C",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q19_opt_d",
+        "label": "D",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q20",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Persegi panjang $ABCD$ terbagi menjadi $9$ daerah seperti pada gambar di samping. Masing-masing angka menyatakan keliling masing-masing daerah. Jika keliling $ABCD$ adalah $50$ satuan, maka nilai yang dapat menggantikan tanda tanya adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q20.png",
+    "explanation": "Misalkan lebar ketiga kolom adalah $w_1, w_2, w_3$ dan tinggi ketiga baris adalah $h_1, h_2, h_3$.\n- Keliling $ABCD$: $2(w_1 + w_2 + w_3 + h_1 + h_2 + h_3) = 50$.\n- Jumlah keliling baris tengah: $2(h_2 + w_1) + 2(h_2 + w_2) + 2(h_2 + w_3) = 15 + 17 + 7 = 39$, yaitu $6h_2 + 2(w_1 + w_2 + w_3) = 39$.\n- Jumlah keliling kolom tengah: $2(h_1 + w_2) + 2(h_2 + w_2) + 2(h_3 + w_2) = 19 + 17 + ?$, yaitu $2(h_1 + h_2 + h_3) + 6w_2 = 36 + ?$.\n\nJumlahkan kedua persamaan baris tengah dan kolom tengah:\n$$2(w_1 + w_2 + w_3 + h_1 + h_2 + h_3) + 3 \\cdot 2(h_2 + w_2) = 39 + 36 + ?$$\n$$50 + 3(17) = 75 + ? \\implies 101 = 75 + ? \\implies ? = 26$$\n\nKunci Jawaban: **A (26)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q20_opt_a",
+        "label": "A",
+        "content": "26",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q20_opt_b",
+        "label": "B",
+        "content": "29",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q20_opt_c",
+        "label": "C",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q20_opt_d",
+        "label": "D",
+        "content": "32",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q21",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Berdasarkan gambar di bawah ini, dua buah alpukat sama dengan … pisang.",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q21.png",
+    "explanation": "Baca perbandingan dari gambar secara berantai (perhatikan $1$ tandan pisang berisi $3$ buah pisang, sehingga $8$ tandan $= 24$ pisang):\n- $3\\text{ alpukat} = 5\\text{ jeruk} \\implies 2\\text{ alpukat} = \\frac{10}{3}\\text{ jeruk}$.\n- $4\\text{ jeruk} = 11\\text{ apel} \\implies \\frac{10}{3}\\text{ jeruk} = \\frac{10}{3} \\times \\frac{11}{4} = \\frac{55}{6}\\text{ apel}$.\n- $5\\text{ apel} = 24\\text{ pisang} \\implies \\frac{55}{6}\\text{ apel} = \\frac{55}{6} \\times \\frac{24}{5} = 11 \\times 4 = 44\\text{ pisang}$.\n\nKunci Jawaban: **C (44)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q21_opt_a",
+        "label": "A",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q21_opt_b",
+        "label": "B",
+        "content": "22",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q21_opt_c",
+        "label": "C",
+        "content": "44",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q21_opt_d",
+        "label": "D",
+        "content": "66",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q22",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Pada segitiga di samping digambar garis sejajar sisi dasar segitiga yang membagi menjadi $10$ bagian yang tingginya sama. Jika diketahui luas segitiga besar adalah $1000$ satuan luas, maka luas daerah yang diarsir adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q22.png",
+    "explanation": "Karena garis-garis sejajar membagi tinggi segitiga menjadi $10$ bagian sama besar, luas segitiga kecil di puncak hingga garis ke-$k$ sebanding dengan $k^2$.\n\nAkibatnya, perbandingan luas tiap strip dari atas ke bawah adalah bilangan ganjil berurutan:\n$$1, 3, 5, 7, 9, 11, 13, 15, 17, 19 \\quad (\\text{total } = 10^2 = 100\\text{ bagian})$$\nPada gambar, yang diarsir kuning adalah strip ke-$1, 3, 5, 7,$ dan $9$:\n$$1 + 5 + 9 + 13 + 17 = 45\\text{ bagian}$$\n\nLuas daerah yang diarsir $= \\frac{45}{100} \\times 1000 = 450$ satuan luas.\n\nKunci Jawaban: **C (450)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q22_opt_a",
+        "label": "A",
+        "content": "400",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q22_opt_b",
+        "label": "B",
+        "content": "430",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q22_opt_c",
+        "label": "C",
+        "content": "450",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q22_opt_d",
+        "label": "D",
+        "content": "500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q23",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Nilai dari $\\left(2 - \\frac{1}{2}\\right) \\times \\left(2 - \\frac{2}{3}\\right) \\times \\left(2 - \\frac{3}{4}\\right) \\times \\dots \\times \\left(2 - \\frac{2026}{2027}\\right)$ adalah …",
+    "imageUrl": null,
+    "explanation": "Ubah setiap faktor menjadi pecahan tunggal ($2 - \\frac{k}{k+1} = \\frac{k+2}{k+1}$):\n$$\\frac{3}{2} \\times \\frac{4}{3} \\times \\frac{5}{4} \\times \\dots \\times \\frac{2028}{2027}$$\nPembilang dan penyebut yang berurutan saling mencoret (*telescoping product*), menyisakan:\n$$\\frac{2028}{2} = 1014$$\n\nKunci Jawaban: **C (1014)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q23_opt_a",
+        "label": "A",
+        "content": "1012",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q23_opt_b",
+        "label": "B",
+        "content": "1013",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q23_opt_c",
+        "label": "C",
+        "content": "1014",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q23_opt_d",
+        "label": "D",
+        "content": "1015",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q24",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Dalam sebuah keranjang terdapat $5$ buah mangga, $4$ buah apel, dan $3$ buah jeruk. Jika diambil satu buah secara acak, pernyataan yang paling benar adalah …",
+    "imageUrl": null,
+    "explanation": "Total buah $= 5 + 4 + 3 = 12$ buah.\n- $P(\\text{mangga}) = \\frac{5}{12}$, $P(\\text{apel}) = \\frac{4}{12}$, $P(\\text{jeruk}) = \\frac{3}{12}$.\n- Karena $\\frac{5}{12} > \\frac{4}{12} > \\frac{3}{12}$, maka pernyataan (a), (b), dan (c) semuanya benar.\n\nKunci Jawaban: **D (Semua pernyataan a, b, dan c benar.)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q24_opt_a",
+        "label": "A",
+        "content": "Peluang terambil mangga lebih besar dari apel.",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q24_opt_b",
+        "label": "B",
+        "content": "Peluang terambil apel lebih besar dari jeruk.",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q24_opt_c",
+        "label": "C",
+        "content": "Peluang terambil jeruk adalah yang paling kecil.",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q24_opt_d",
+        "label": "D",
+        "content": "Semua pernyataan a, b, dan c benar.",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q25",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah jam dinding berbunyi setiap $15$ menit. Jam tersebut baru saja berbunyi pada pukul $08.00$. Antara pukul $08.00$ dan $10.00$ jam dinding akan berbunyi sebanyak …",
+    "imageUrl": null,
+    "explanation": "Waktu berbunyi **antara** pukul $08.00$ dan $10.00$ (tidak termasuk pukul $08.00$ yang baru saja lewat dan tepat pukul $10.00$) adalah:\n$$08.15,\\; 08.30,\\; 08.45,\\; 09.00,\\; 09.15,\\; 09.30,\\; 09.45$$\nTotal ada **$7$ kali**.\n\nKunci Jawaban: **B (7 kali)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q25_opt_a",
+        "label": "A",
+        "content": "6 kali",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q25_opt_b",
+        "label": "B",
+        "content": "7 kali",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q25_opt_c",
+        "label": "C",
+        "content": "8 kali",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q25_opt_d",
+        "label": "D",
+        "content": "9 kali",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q26",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "The three plane figures below have the same perimeter. Therefore, $a : b : c$ is …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q26.png",
+    "explanation": "Tuliskan keliling ketiga bangun datar:\n- Segitiga sama kaki: $2b + 2b + a = 4b + a$.\n- Persegi panjang: $a + 2a + a + 2a = 6a$.\n- Segi lima beraturan: $5c$.\n\nKarena ketiganya sama besar:\n- $4b + a = 6a \\implies 4b = 5a \\implies b = \\frac{5}{4}a$.\n- $5c = 6a \\implies c = \\frac{6}{5}a$.\n\nMaka $a : b : c = 1 : \\frac{5}{4} : \\frac{6}{5}$. Kalikan semua dengan $\\text{KPK}(4, 5) = 20$:\n$$a : b : c = 20 : 25 : 24$$\n\nKunci Jawaban: **B ($20 : 25 : 24$)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q26_opt_a",
+        "label": "A",
+        "content": "$1 : 1 : 1$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q26_opt_b",
+        "label": "B",
+        "content": "$20 : 25 : 24$",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q26_opt_c",
+        "label": "C",
+        "content": "$16 : 20 : 25$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q26_opt_d",
+        "label": "D",
+        "content": "$4 : 5 : 6$",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q27",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Pada gambar di samping dua persegi identik digabungkan sehingga membentuk persegi panjang dengan $AB$ diagonal. Jika panjang $AB$ adalah $10\\text{ cm}$, maka luas $1$ persegi adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q27.png",
+    "explanation": "Misalkan panjang sisi $1$ persegi adalah $s$. Maka persegi panjang memiliki ukuran $2s \\times s$.\n\nDengan teorema Pythagoras pada diagonal $AB = 10\\text{ cm}$:\n$$s^2 + (2s)^2 = 10^2 \\implies s^2 + 4s^2 = 100 \\implies 5s^2 = 100 \\implies s^2 = 20$$\nKarena luas $1$ persegi adalah $s^2$, maka luasnya **$20\\text{ cm}^2$**.\n\nKunci Jawaban: **B (20)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q27_opt_a",
+        "label": "A",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q27_opt_b",
+        "label": "B",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q27_opt_c",
+        "label": "C",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q27_opt_d",
+        "label": "D",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q28",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Dua persegi identik sisinya $8\\text{ cm}$, salah satu sudut persegi berada di tengah persegi lainnya seperti pada gambar. Jika panjang $BC = DE$, maka luas daerah yang diarsir adalah … $\\text{cm}^2$.",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q28.png",
+    "explanation": "Titik $A$ adalah pusat persegi pertama. Jika persegi kedua diputar mengelilingi pusat $A$, segitiga yang keluar di satu sisi selalu kongruen dengan segitiga yang masuk di sisi tegak lurus sebelahnya.\n\nAkibatnya, luas irisan (daerah yang diarsir) **selalu tetap** sebesar $\\frac{1}{4}$ dari luas persegi:\n$$L_{\\text{arsir}} = \\frac{1}{4} \\times 8 \\times 8 = \\frac{64}{4} = 16\\text{ cm}^2$$\n\nKunci Jawaban: **B (16)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q28_opt_a",
+        "label": "A",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q28_opt_b",
+        "label": "B",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q28_opt_c",
+        "label": "C",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q28_opt_d",
+        "label": "D",
+        "content": "20",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q29",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Bilangan $47, 65,$ dan $83$ dibagi dengan suatu bilangan bulat positif $a$, berturut-turut menghasilkan sisa $2, 2,$ dan $2$. Jika $a$ merupakan bilangan terbesar yang memenuhi kondisi tersebut, maka nilai $a$ adalah …",
+    "imageUrl": null,
+    "explanation": "Karena ketiganya bersisa $2$ saat dibagi $a$, maka $a$ harus habis membagi:\n- $47 - 2 = 45$\n- $65 - 2 = 63$\n- $83 - 2 = 81$\n\nBilangan terbesar $a$ adalah $\\text{FPB}(45, 63, 81) = 9$ (dan $9 > 2$ sehingga sisa $2$ valid).\n\nKunci Jawaban: **B (9)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q29_opt_a",
+        "label": "A",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q29_opt_b",
+        "label": "B",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q29_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q29_opt_d",
+        "label": "D",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q30",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "If $A + A + A = 21$ and $B + B + A = 19$, so the result of $A \\times B$ is …",
+    "imageUrl": null,
+    "explanation": "- $3A = 21 \\implies A = 7$.\n- $2B + 7 = 19 \\implies 2B = 12 \\implies B = 6$.\n- $A \\times B = 7 \\times 6 = 42$.\n\nKunci Jawaban: **D (42)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q30_opt_a",
+        "label": "A",
+        "content": "21",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q30_opt_b",
+        "label": "B",
+        "content": "28",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q30_opt_c",
+        "label": "C",
+        "content": "35",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_2_q30_opt_d",
+        "label": "D",
+        "content": "42",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q31",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Berikut daftar harga paket mainan di Toko Intan Mutia; total harga dinyatakan per kolom dan per baris. Maka harga pada tanda tanya adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m2_q31.png",
+    "answerKey": {
+      "accepted": [
+        "160.000",
+        "160000"
+      ],
+      "unit": "rupiah"
+    },
+    "explanation": "**Diketahui:**\n- Kolom 1: $3\\text{ boneka} = 240.000$.\n- Baris 1: $1\\text{ boneka} + 2\\text{ mobil} = 180.000$.\n- Baris 2: $2\\text{ boneka} + 1\\text{ robot} = 190.000$.\n- Kolom 2: $2\\text{ mobil} + 1\\text{ robot} = 130.000$.\n\n**Ditanya:**\n- Harga total pada tanda tanya ($1\\text{ boneka} + 1\\text{ mobil} + 1\\text{ robot}$).\n\n**Jawab:**\n- Harga $1\\text{ boneka} = 240.000 \\div 3 = 80.000$.\n- Dari Baris 1: $80.000 + 2\\text{ mobil} = 180.000 \\implies 2\\text{ mobil} = 100.000 \\implies 1\\text{ mobil} = 50.000$.\n- Dari Baris 2: $2(80.000) + 1\\text{ robot} = 190.000 \\implies 1\\text{ robot} = 190.000 - 160.000 = 30.000$.\n- Cek Kolom 2: $2(50.000) + 30.000 = 130.000$ (cocok).\n- Kedua tanda tanya (Baris 3 dan Kolom 3) sama-sama berisi $1\\text{ boneka} + 1\\text{ mobil} + 1\\text{ robot} = 80.000 + 50.000 + 30.000 = 160.000$.\n\n**Jawaban akhir:** 160.000",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q32",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** The smallest $n$ value that satisfies $1 + 2 + 3 + \\dots + n > 300$ is …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "25"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Pertidaksamaan $1 + 2 + 3 + \\dots + n > 300$.\n\n**Ditanya:**\n- Nilai bilangan asli $n$ terkecil yang memenuhi.\n\n**Jawab:**\nGunakan rumus deret Gauss: $\\frac{n(n+1)}{2} > 300 \\implies n(n+1) > 600$.\n- Untuk $n = 24$: $\\frac{24 \\times 25}{2} = 300$ (belum lebih besar dari $300$).\n- Untuk $n = 25$: $\\frac{25 \\times 26}{2} = 325 > 300$ (memenuhi).\n\n**Jawaban akhir:** $25$",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q33",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "ESSAY",
+    "difficulty": "EASY",
+    "content": "**[Isian Singkat]** Sebuah akuarium berbentuk kubus dengan panjang sisi $30\\text{ cm}$. Akuarium tersebut diisi air hingga setengah bagian. Volume air di dalam akuarium tersebut adalah … $\\text{cm}^3$.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "13.500",
+        "13500"
+      ],
+      "unit": "cm³"
+    },
+    "explanation": "**Diketahui:**\n- Akuarium kubus dengan rusuk $s = 30\\text{ cm}$.\n- Diisi air hingga $\\frac{1}{2}$ bagian.\n\n**Ditanya:**\n- Volume air di dalam akuarium.\n\n**Jawab:**\n- Volume penuh kubus $= s^3 = 30 \\times 30 \\times 30 = 27.000\\text{ cm}^3$.\n- Volume air $= \\frac{1}{2} \\times 27.000 = 13.500\\text{ cm}^3$ (atau $13{,}5\\text{ liter}$).\n\n**Jawaban akhir:** $13.500\\text{ cm}^3$",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q34",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Akbar membaca bab $5$ buku matematika miliknya. Bab $5$ tersebut terdiri atas $6$ halaman. Kemudian Akbar menjumlahkan nomor semua halaman tersebut dan diperoleh hasil penjumlahannya adalah $471$. Maka, nomor halaman ketiga bab tersebut adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "78"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- $6$ nomor halaman berurutan dengan jumlah $471$.\n\n**Ditanya:**\n- Nomor halaman ke-$3$ pada bab tersebut.\n\n**Jawab:**\nMisalkan ke-$6$ halaman berurutan itu adalah $p, p+1, p+2, p+3, p+4, p+5$.\n$$6p + (0 + 1 + 2 + 3 + 4 + 5) = 471 \\implies 6p + 15 = 471$$\n$$6p = 456 \\implies p = 76$$\nKeenam halaman tersebut adalah $76, 77, \\mathbf{78}, 79, 80, 81$.\nJadi nomor halaman ketiga adalah **$78$**.\n\n**Jawaban akhir:** $78$",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_2_q35",
+    "topicId": "top_kmsi_2026_mtk_gf_2",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Perhatikan pola nama bangun berikut: Persegi, Segitiga, Lingkaran, Layang-layang, Belah Ketupat, Persegi, Segitiga, Lingkaran, … Bangun ke-$111$ pada pola tersebut adalah …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Persegi"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Pola berulang $5$ bangun: (1) Persegi, (2) Segitiga, (3) Lingkaran, (4) Layang-layang, (5) Belah Ketupat.\n\n**Ditanya:**\n- Nama bangun ke-$111$.\n\n**Jawab:**\nBagi $111$ dengan panjang siklus $5$:\n$$111 = 5 \\times 22 + 1 \\quad (\\text{sisa } 1)$$\nSisa $1$ menunjuk ke bangun urutan ke-$1$, yaitu **Persegi**.\n\n**Jawaban akhir:** Persegi",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

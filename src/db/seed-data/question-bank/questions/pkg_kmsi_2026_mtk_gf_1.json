@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q01",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Di antara gambar berikut, garis biru dengan ukuran terpanjang adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m1_q01.png",
+    "explanation": "Hitung banyaknya ruas satuan (panjang $1$ petak) pada masing-masing gambar:\n- Gambar **(a)**: $7$ ruas mendatar + $6$ ruas tegak = $13$ satuan.\n- Gambar **(b)**: $5$ ruas mendatar + $10$ ruas tegak = $15$ satuan.\n- Gambar **(c)**: $6$ ruas mendatar + $10$ ruas tegak = $16$ satuan.\n- Gambar **(d)**: $4$ ruas mendatar + $10$ ruas tegak = $14$ satuan.\n\nJadi garis biru terpanjang adalah gambar **(c)** ($16$ satuan).\n\nKunci Jawaban: **C (c)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q01_opt_a",
+        "label": "A",
+        "content": "a",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q01_opt_b",
+        "label": "B",
+        "content": "b",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q01_opt_c",
+        "label": "C",
+        "content": "c",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q01_opt_d",
+        "label": "D",
+        "content": "d",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q02",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "$$\\frac{37{,}5\\% \\times 2027^2 - 0{,}375 \\times 2025^2}{0{,}75 \\times 2026} - \\frac{12{,}5\\% \\times 2025 + 87{,}5\\% \\times 2027 - 2026}{0{,}75} = \\dots$$",
+    "imageUrl": null,
+    "explanation": "Perhatikan bahwa $37{,}5\\% = 0{,}375 = \\frac{3}{8}$, $0{,}75 = \\frac{3}{4}$, $12{,}5\\% = \\frac{1}{8}$, dan $87{,}5\\% = \\frac{7}{8}$.\n\n**Pecahan pertama:** gunakan sifat selisih kuadrat $a^2 - b^2 = (a - b)(a + b)$:\n$$\\frac{0{,}375 \\times (2027^2 - 2025^2)}{0{,}75 \\times 2026} = \\frac{1}{2} \\times \\frac{(2027 - 2025)(2027 + 2025)}{2026} = \\frac{1}{2} \\times \\frac{2 \\times 4052}{2026} = \\frac{4052}{2026} = 2$$\n\n**Pecahan kedua:** tulis $2025 = 2026 - 1$ dan $2027 = 2026 + 1$:\n$$\\frac{\\frac{1}{8}(2026 - 1) + \\frac{7}{8}(2026 + 1) - 2026}{\\frac{3}{4}} = \\frac{\\left(\\frac{1}{8} + \\frac{7}{8}\\right)\\cdot 2026 + \\frac{6}{8} - 2026}{\\frac{3}{4}} = \\frac{\\frac{3}{4}}{\\frac{3}{4}} = 1$$\n\nHasil akhir: $2 - 1 = 1$.\n\nKunci Jawaban: **B (1)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q02_opt_a",
+        "label": "A",
+        "content": "0",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q02_opt_b",
+        "label": "B",
+        "content": "1",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q02_opt_c",
+        "label": "C",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q02_opt_d",
+        "label": "D",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q03",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan gambar berikut!\n\nBerdasarkan gambar bangun tersebut, banyak segitiga berbeda yang dapat dibentuk adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m1_q03.png",
+    "explanation": "Segitiga besar dibagi oleh $3$ garis dari puncak ke alas menjadi $4$ bagian segitiga kecil berdampingan.\n\nHitung segitiga berdasarkan jumlah bagian yang digabung:\n- $1$ bagian: $4$ segitiga\n- $2$ bagian berdampingan: $3$ segitiga\n- $3$ bagian berdampingan: $2$ segitiga\n- $4$ bagian (segitiga penuh): $1$ segitiga\n\nTotal: $4 + 3 + 2 + 1 = 10$ segitiga.\n\nKunci Jawaban: **B (10)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q03_opt_a",
+        "label": "A",
+        "content": "9",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q03_opt_b",
+        "label": "B",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q03_opt_c",
+        "label": "C",
+        "content": "11",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q03_opt_d",
+        "label": "D",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q04",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Digit terakhir hasil penjumlahan berikut adalah …\n\n$$S = 2026^1 + 2026^2 + \\dots + 2026^{2027} + 2027^1 + 2027^2 + \\dots + 2027^{2026}$$",
+    "imageUrl": null,
+    "explanation": "**Bagian pertama ($2026^k$):** bilangan berakhiran $6$ dipangkatkan bulat positif berapa pun selalu berakhiran $6$. Ada $2027$ suku, maka digit terakhirnya sama dengan digit terakhir $2027 \\times 6 \\equiv 7 \\times 6 = 42 \\to \\mathbf{2}$.\n\n**Bagian kedua ($2027^k$):** pola digit terakhir pangkat $7$ berulang setiap $4$ suku: $7, 9, 3, 1$. Jumlah setiap $4$ suku adalah $7 + 9 + 3 + 1 = 20$ (berakhiran $0$).\nKarena $2026 = 4 \\times 506 + 2$, tersisa $2$ suku pertama dengan digit terakhir $7 + 9 = 16 \\to \\mathbf{6}$.\n\nDigit terakhir total $S$: $2 + 6 = 8$.\n\nKunci Jawaban: **D (8)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q04_opt_a",
+        "label": "A",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q04_opt_b",
+        "label": "B",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q04_opt_c",
+        "label": "C",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q04_opt_d",
+        "label": "D",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q05",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Diketahui dua persegi panjang disusun membentuk huruf L. Keliling bangun yang terbentuk adalah $52\\text{ cm}$. Kemudian tiga persegi panjang yang sama disusun secara bertingkat. Setiap dua persegi panjang yang berdekatan saling menempel pada sisi lebarnya. Keliling bangun yang terbentuk adalah $72\\text{ cm}$. Selanjutnya, tujuh persegi panjang yang sama disusun menjadi satu rangkaian. Setiap persegi panjang di bagian tengah menempel pada dua persegi panjang lainnya, sedangkan dua persegi panjang di bagian ujung masing-masing hanya menempel pada satu persegi panjang. Jika bagian yang menempel satu sama lain adalah bagian lebar persegi panjang, maka keliling yang terbentuk dari tujuh susunan persegi panjang tersebut adalah …",
+    "imageUrl": null,
+    "explanation": "Misalkan ukuran satu persegi panjang adalah panjang $p$ dan lebar $l$. Setiap kali dua persegi panjang menempel pada sisi lebar $l$, keliling berkurang $2l$ (karena $2$ sisi sepanjang $l$ tertutup di dalam).\n\n- $2$ persegi panjang ($1$ sambungan): $K_2 = 2(2p + 2l) - 2l = 4p + 2l = 52$.\n- $3$ persegi panjang ($2$ sambungan): $K_3 = 3(2p + 2l) - 4l = 6p + 2l = 72$.\n\nKurangkan kedua persamaan:\n$$(6p + 2l) - (4p + 2l) = 72 - 52 \\implies 2p = 20 \\implies p = 10\\text{ cm}$$\nSubstitusi ke persamaan pertama: $4(10) + 2l = 52 \\implies 2l = 12 \\implies l = 6\\text{ cm}$.\n\nUntuk $7$ persegi panjang berangkai terdapat $6$ sambungan sisi lebar:\n$$K_7 = 7(2p + 2l) - 6(2l) = 14p + 2l = 14(10) + 12 = 152\\text{ cm}$$\n\nKunci Jawaban: **C (152)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q05_opt_a",
+        "label": "A",
+        "content": "132",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q05_opt_b",
+        "label": "B",
+        "content": "142",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q05_opt_c",
+        "label": "C",
+        "content": "152",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q05_opt_d",
+        "label": "D",
+        "content": "162",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q06",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan pola berikut: $1, 3, 6, 10, 15, \\dots$\n\nBilangan selanjutnya adalah …",
+    "imageUrl": null,
+    "explanation": "Perhatikan selisih antar suku yang berurutan:\n- $1 \\xrightarrow{+2} 3 \\xrightarrow{+3} 6 \\xrightarrow{+4} 10 \\xrightarrow{+5} 15$\n\nPola pertambahannya naik $1$ setiap langkah, sehingga berikutnya ditambah $6$: $15 + 6 = 21$.\n\nKunci Jawaban: **D (21)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q06_opt_a",
+        "label": "A",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q06_opt_b",
+        "label": "B",
+        "content": "19",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q06_opt_c",
+        "label": "C",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q06_opt_d",
+        "label": "D",
+        "content": "21",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q07",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "$$56{,}84 \\times 20^2 = a \\div 10^{-3}$$\n\nNilai $a$ adalah …",
+    "imageUrl": null,
+    "explanation": "Ingat bahwa membagi dengan $10^{-3} = \\frac{1}{1000}$ sama dengan mengalikan dengan $1000$:\n$$56{,}84 \\times 400 = a \\times 1000$$\n$$22.736 = 1000a \\implies a = \\frac{22.736}{1000} = 22{,}736$$\n\nKunci Jawaban: **B (22,736)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q07_opt_a",
+        "label": "A",
+        "content": "2,2736",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q07_opt_b",
+        "label": "B",
+        "content": "22,736",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q07_opt_c",
+        "label": "C",
+        "content": "5,684",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q07_opt_d",
+        "label": "D",
+        "content": "56,84",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q08",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan gambar berikut!\n\nMaka angka yang dapat menggantikan tanda tanya adalah …",
+    "imageUrl": "/uploads/kmsi26_gf_m1_q08.png",
+    "explanation": "Selesaikan dari persamaan kedua terlebih dahulu:\n- Wajah tersenyum $+$ Wajah tersenyum $= 4 \\implies$ Wajah tersenyum $= 2$.\n- Bintang $+ 2 = 3 \\implies$ Bintang $= 1$.\n- $2 +$ Bebek $= 5 \\implies$ Bebek $= 3$.\n\nMaka Bintang $+$ Bebek $= 1 + 3 = 4$.\n\nKunci Jawaban: **A (4)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q08_opt_a",
+        "label": "A",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q08_opt_b",
+        "label": "B",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q08_opt_c",
+        "label": "C",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q08_opt_d",
+        "label": "D",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q09",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HOTS",
+    "content": "Pada pukul $15.16$, jarum pendek dan jarum panjang membentuk sudut terkecil tertentu. Pada malam harinya di antara pukul $20.00$ hingga $21.00$, kedua jarum kembali membentuk sudut terkecil yang sama besar setelah jarum panjang melewati jarum pendek. Waktu yang dimaksud adalah …",
+    "imageUrl": null,
+    "explanation": "Hitung sudut kedua jarum pada pukul $15.16$ (pukul $3$ lewat $16$ menit):\n- Jarum pendek: $3 \\times 30^\\circ + 16 \\times 0{,}5^\\circ = 90^\\circ + 8^\\circ = 98^\\circ$.\n- Jarum panjang: $16 \\times 6^\\circ = 96^\\circ$.\n- Sudut terkecil $= |98^\\circ - 96^\\circ| = 2^\\circ$.\n\nPada pukul $20.m$ (pukul $8$ lewat $m$ menit) setelah jarum panjang melewati jarum pendek:\n- Jarum pendek: $8 \\times 30^\\circ + 0{,}5m = 240^\\circ + 0{,}5m$.\n- Jarum panjang: $6m$.\n- Selisih sudut: $6m - (240 + 0{,}5m) = 2 \\implies 5{,}5m = 242 \\implies m = \\frac{242}{5{,}5} = 44$.\n\nJadi waktu yang dimaksud adalah pukul **20.44**.\n\nKunci Jawaban: **D (20.44)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q09_opt_a",
+        "label": "A",
+        "content": "20.36",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q09_opt_b",
+        "label": "B",
+        "content": "20.40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q09_opt_c",
+        "label": "C",
+        "content": "20.42",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q09_opt_d",
+        "label": "D",
+        "content": "20.44",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q10",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Enggar menggambar $3$ segitiga dan $2$ persegi. Jumlah semua sisi dari gambar Enggar adalah …",
+    "imageUrl": null,
+    "explanation": "Satu segitiga memiliki $3$ sisi dan satu persegi memiliki $4$ sisi.\n$$3 \\times 3 + 2 \\times 4 = 9 + 8 = 17\\text{ sisi}$$\n\nKunci Jawaban: **C (17)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q10_opt_a",
+        "label": "A",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q10_opt_b",
+        "label": "B",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q10_opt_c",
+        "label": "C",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q10_opt_d",
+        "label": "D",
+        "content": "18",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q11",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Munir memiliki $15$ kelereng. Ia memberikan $7$ kelereng kepada Jumadi, lalu membeli lagi $9$ kelereng. Jumlah kelereng Munir sekarang adalah …",
+    "imageUrl": null,
+    "explanation": "Jumlah kelereng Munir sekarang: $15 - 7 + 9 = 8 + 9 = 17$ kelereng.\n\nKunci Jawaban: **C (17)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q11_opt_a",
+        "label": "A",
+        "content": "7",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q11_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q11_opt_c",
+        "label": "C",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q11_opt_d",
+        "label": "D",
+        "content": "31",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q12",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Di dalam sebuah keranjang terdapat $24$ apel dan $16$ jeruk. Ibu mengambil $5$ apel dan $7$ jeruk untuk dibuat jus. Selisih banyak apel dan jeruk yang tersisa di keranjang adalah …",
+    "imageUrl": null,
+    "explanation": "- Sisa apel $= 24 - 5 = 19$ buah.\n- Sisa jeruk $= 16 - 7 = 9$ buah.\n- Selisihnya $= 19 - 9 = 10$ buah.\n\nKunci Jawaban: **B (10)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q12_opt_a",
+        "label": "A",
+        "content": "8",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q12_opt_b",
+        "label": "B",
+        "content": "10",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q12_opt_c",
+        "label": "C",
+        "content": "12",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q12_opt_d",
+        "label": "D",
+        "content": "28",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q13",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Pita Dani panjangnya $2\\text{ meter}$ lebih $30\\text{ cm}$. Pita Dina panjangnya $180\\text{ cm}$. Selisih panjang pita mereka adalah …",
+    "imageUrl": null,
+    "explanation": "Ubah semua panjang ke sentimeter ($1\\text{ m} = 100\\text{ cm}$):\n- Pita Dani $= 200\\text{ cm} + 30\\text{ cm} = 230\\text{ cm}$.\n- Pita Dina $= 180\\text{ cm}$.\n- Selisih $= 230 - 180 = 50\\text{ cm}$.\n\nKunci Jawaban: **C (50)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q13_opt_a",
+        "label": "A",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q13_opt_b",
+        "label": "B",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q13_opt_c",
+        "label": "C",
+        "content": "50",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q13_opt_d",
+        "label": "D",
+        "content": "220",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q14",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah bus berangkat dari kota A pukul $07.55$ dan tiba di kota B pukul $11.28$. Lama perjalanan bus tersebut adalah …",
+    "imageUrl": null,
+    "explanation": "Hitung secara bertahap:\n- Dari $07.55$ ke $08.00$ = $5$ menit.\n- Dari $08.00$ ke $11.00$ = $3$ jam.\n- Dari $11.00$ ke $11.28$ = $28$ menit.\n\nTotal lama perjalanan $= 3\\text{ jam} + (5 + 28)\\text{ menit} = 3\\text{ jam } 33\\text{ menit}$.\n\nKunci Jawaban: **A (3 jam 33 menit)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q14_opt_a",
+        "label": "A",
+        "content": "3 jam 33 menit",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q14_opt_b",
+        "label": "B",
+        "content": "3 jam 3 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q14_opt_c",
+        "label": "C",
+        "content": "4 jam 33 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q14_opt_d",
+        "label": "D",
+        "content": "4 jam 3 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q15",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Bibi memiliki $22$ lembar uang sepuluh ribuan, $33$ lembar uang lima ribuan, dan $44$ koin seribuan. Total uang bibi adalah …",
+    "imageUrl": null,
+    "explanation": "- $22 \\times \\text{Rp } 10.000 = \\text{Rp } 220.000$\n- $33 \\times \\text{Rp } 5.000 = \\text{Rp } 165.000$\n- $44 \\times \\text{Rp } 1.000 = \\text{Rp } 44.000$\n\nTotal $= \\text{Rp } 220.000 + \\text{Rp } 165.000 + \\text{Rp } 44.000 = \\text{Rp } 429.000$.\n\nKunci Jawaban: **D (Rp 429.000)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q15_opt_a",
+        "label": "A",
+        "content": "Rp 329.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q15_opt_b",
+        "label": "B",
+        "content": "Rp 319.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q15_opt_c",
+        "label": "C",
+        "content": "Rp 419.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q15_opt_d",
+        "label": "D",
+        "content": "Rp 429.000",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q16",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Ibu membeli $4$ kotak kue. Setiap kotak berisi $12$ kue. Jumlah seluruh kue yang dibeli ibu adalah …",
+    "imageUrl": null,
+    "explanation": "Jumlah seluruh kue $= 4 \\times 12 = 48$ kue.\n\nKunci Jawaban: **C (48 kue)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q16_opt_a",
+        "label": "A",
+        "content": "36 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q16_opt_b",
+        "label": "B",
+        "content": "44 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q16_opt_c",
+        "label": "C",
+        "content": "48 kue",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q16_opt_d",
+        "label": "D",
+        "content": "52 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q17",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Ayah mempunyai $56$ butir kelereng. Kelereng tersebut dibagikan kepada $4$ anaknya sama banyak. Maka setiap anak akan mendapatkan kelereng sebanyak … butir.",
+    "imageUrl": null,
+    "explanation": "Setiap anak mendapat $56 \\div 4 = 14$ butir kelereng.\n\nKunci Jawaban: **B (14 butir)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q17_opt_a",
+        "label": "A",
+        "content": "12 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q17_opt_b",
+        "label": "B",
+        "content": "14 butir",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q17_opt_c",
+        "label": "C",
+        "content": "16 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q17_opt_d",
+        "label": "D",
+        "content": "18 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q18",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Jika semua angka di jam menunjukkan jumlah total $78$ dan angka $12$ dihapus. Maka sisa jumlahnya adalah …",
+    "imageUrl": null,
+    "explanation": "Jumlah angka $1$ sampai $12$ di jam adalah $78$. Jika angka $12$ dihapus, sisa jumlahnya adalah $78 - 12 = 66$.\n\nKunci Jawaban: **A (66)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q18_opt_a",
+        "label": "A",
+        "content": "66",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q18_opt_b",
+        "label": "B",
+        "content": "68",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q18_opt_c",
+        "label": "C",
+        "content": "84",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q18_opt_d",
+        "label": "D",
+        "content": "78",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q19",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Amel mempunyai $26$ kelereng hitam dan $12$ kelereng putih. Jika $8$ kelereng hitam dan $7$ kelereng putih hilang, maka jumlah kelereng Amel yang tersisa seluruhnya adalah …",
+    "imageUrl": null,
+    "explanation": "- Sisa kelereng hitam $= 26 - 8 = 18$.\n- Sisa kelereng putih $= 12 - 7 = 5$.\n- Total tersisa $= 18 + 5 = 23$ kelereng.\n\nKunci Jawaban: **D (23)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q19_opt_a",
+        "label": "A",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q19_opt_b",
+        "label": "B",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q19_opt_c",
+        "label": "C",
+        "content": "28",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q19_opt_d",
+        "label": "D",
+        "content": "23",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q20",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Aku adalah sebuah bilangan. Jika aku dikalikan $3$ dan ditambah $2$ maka hasilnya $11$. Bilangan yang dimaksud adalah …",
+    "imageUrl": null,
+    "explanation": "Kerjakan mundur dari hasil akhir:\n$$3 \\times \\square + 2 = 11 \\implies 3 \\times \\square = 11 - 2 = 9 \\implies \\square = 9 \\div 3 = 3$$\n\nKunci Jawaban: **C (3)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q20_opt_a",
+        "label": "A",
+        "content": "2",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q20_opt_b",
+        "label": "B",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q20_opt_c",
+        "label": "C",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q20_opt_d",
+        "label": "D",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q21",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Halaman kantor Yayasan Intan Mutia dapat menampung $90$ sepeda motor dan beberapa mobil. Jika diketahui terdapat $420$ roda, maka selisih banyaknya motor dan mobil adalah …",
+    "imageUrl": null,
+    "explanation": "- Roda dari $90$ sepeda motor $= 90 \\times 2 = 180$ roda.\n- Sisa roda untuk mobil $= 420 - 180 = 240$ roda.\n- Banyak mobil $= 240 \\div 4 = 60$ mobil.\n- Selisih motor dan mobil $= 90 - 60 = 30$.\n\nKunci Jawaban: **B (30)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q21_opt_a",
+        "label": "A",
+        "content": "25",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q21_opt_b",
+        "label": "B",
+        "content": "30",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q21_opt_c",
+        "label": "C",
+        "content": "35",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q21_opt_d",
+        "label": "D",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q22",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "I'm a plane figure with $4$ equal sides and $4$ right angles. So, I'm a …",
+    "imageUrl": null,
+    "explanation": "Bangun datar (*plane figure*) yang memiliki $4$ sisi sama panjang (*4 equal sides*) dan $4$ sudut siku-siku (*4 right angles*) adalah persegi (**Square**).\n\nKunci Jawaban: **B (Square)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q22_opt_a",
+        "label": "A",
+        "content": "Rectangle",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q22_opt_b",
+        "label": "B",
+        "content": "Square",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q22_opt_c",
+        "label": "C",
+        "content": "Triangle",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q22_opt_d",
+        "label": "D",
+        "content": "Trapezoid",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q23",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Intan membuat kalung dengan pola: manik merah – kuning – hijau – merah – kuning – hijau – … . Jika Intan memiliki $20$ manik, warna manik ke-$20$ adalah …",
+    "imageUrl": null,
+    "explanation": "Pola warna berulang setiap $3$ manik: (1) Merah, (2) Kuning, (3) Hijau.\n\nBagi $20$ dengan $3$: $20 = 3 \\times 6 + 2$ (sisa $2$).\nSisa $2$ menunjuk ke urutan ke-$2$, yaitu **Kuning**.\n\nKunci Jawaban: **B (Kuning)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q23_opt_a",
+        "label": "A",
+        "content": "Merah",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q23_opt_b",
+        "label": "B",
+        "content": "Kuning",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q23_opt_c",
+        "label": "C",
+        "content": "Hijau",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q23_opt_d",
+        "label": "D",
+        "content": "Biru",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q24",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Dini buys $\\frac{1}{2}\\text{ kg}$ sugar and $\\frac{1}{4}\\text{ kg}$ flour. The total weight of Dini's groceries is … grams.",
+    "imageUrl": null,
+    "explanation": "Ingat $1\\text{ kg} = 1.000\\text{ gram}$:\n- Gula $= \\frac{1}{2} \\times 1.000 = 500\\text{ gram}$.\n- Tepung $= \\frac{1}{4} \\times 1.000 = 250\\text{ gram}$.\n- Total $= 500 + 250 = 750\\text{ gram}$.\n\nKunci Jawaban: **C (750)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q24_opt_a",
+        "label": "A",
+        "content": "250",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q24_opt_b",
+        "label": "B",
+        "content": "500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q24_opt_c",
+        "label": "C",
+        "content": "750",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q24_opt_d",
+        "label": "D",
+        "content": "1.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q25",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola bilangan berikut: $2, 5, 8, 11, 14, \\dots$\n\nBilangan ke-$50$ dari pola tersebut adalah …",
+    "imageUrl": null,
+    "explanation": "Barisan aritmetika dengan suku pertama $a = 2$ dan beda $b = 5 - 2 = 3$.\n$$U_{50} = a + (50 - 1) \\times b = 2 + 49 \\times 3 = 2 + 147 = 149$$\n\nKunci Jawaban: **A (149)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q25_opt_a",
+        "label": "A",
+        "content": "149",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q25_opt_b",
+        "label": "B",
+        "content": "159",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q25_opt_c",
+        "label": "C",
+        "content": "169",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q25_opt_d",
+        "label": "D",
+        "content": "179",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q26",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "If yesterday is Sunday, the $36$ days that will follow today is …",
+    "imageUrl": null,
+    "explanation": "Jika kemarin hari Minggu (*Sunday*), maka hari ini hari Senin (*Monday*).\n\nKarena $1$ minggu ada $7$ hari, bagi $36$ dengan $7$: $36 = 7 \\times 5 + 1$ (sisa $1$).\nMaka $36$ hari setelah hari Senin adalah $1$ hari setelah Senin, yaitu **Tuesday** (Selasa).\n\nKunci Jawaban: **B (Tuesday)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q26_opt_a",
+        "label": "A",
+        "content": "Monday",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q26_opt_b",
+        "label": "B",
+        "content": "Tuesday",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q26_opt_c",
+        "label": "C",
+        "content": "Wednesday",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q26_opt_d",
+        "label": "D",
+        "content": "Saturday",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q27",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Amel mempunyai $15$ kelereng, Salsa mempunyai $12$ kelereng, dan Munir hanya punya $6$ kelereng. Agar masing-masing anak punya jumlah kelereng yang sama, maka banyak kelereng yang harus Amel berikan pada Munir adalah …",
+    "imageUrl": null,
+    "explanation": "Jumlah seluruh kelereng $= 15 + 12 + 6 = 33$ kelereng.\nAgar sama banyak, setiap anak harus memiliki $33 \\div 3 = 11$ kelereng.\n\nAmel memiliki $15$ kelereng, sehingga ia harus memberikan $15 - 11 = 4$ kelereng kepada Munir (dan Salsa memberikan $12 - 11 = 1$ kelereng kepada Munir agar Munir menjadi $6 + 4 + 1 = 11$).\n\nKunci Jawaban: **A (4 kelereng)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q27_opt_a",
+        "label": "A",
+        "content": "4 kelereng",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q27_opt_b",
+        "label": "B",
+        "content": "5 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q27_opt_c",
+        "label": "C",
+        "content": "3 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q27_opt_d",
+        "label": "D",
+        "content": "2 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q28",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Pada gambar di bawah, kucing dan tikus bergerak ke kanan. Kucing melompat $2$ langkah dan tikus melompat $1$ langkah. Jika mereka melompat bersamaan, maka tikus akan tertangkap pada kotak ke-…",
+    "imageUrl": "/uploads/kmsi26_gf_m1_q28.png",
+    "explanation": "Beri nomor kotak dari kiri dimulai dari $0$ (kotak **T**):\n- Posisi awal kucing $= 0$, setiap lompatan $+2$.\n- Posisi awal tikus $= 7$ (jaraknya $7$ kotak di depan kucing), setiap lompatan $+1$.\n- Kotak bernomor **1, 2, 3, 4, 5, 6** berada pada posisi $11, 12, 13, 14, 15, 16$.\n\nSetiap lompatan, kucing mendekati tikus sejauh $2 - 1 = 1$ kotak. Karena jarak awal $7$ kotak, kucing menangkap tikus pada lompatan ke-$7$:\n- Posisi kucing $= 0 + 7 \\times 2 = 14$.\n- Posisi tikus $= 7 + 7 \\times 1 = 14$.\n\nPosisi $14$ adalah kotak bernomor **4**.\n\nKunci Jawaban: **B (4)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q28_opt_a",
+        "label": "A",
+        "content": "3",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q28_opt_b",
+        "label": "B",
+        "content": "4",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q28_opt_c",
+        "label": "C",
+        "content": "5",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q28_opt_d",
+        "label": "D",
+        "content": "6",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q29",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Dina memiliki uang $\\text{Rp } 5.000{,}00$. Ia ingin membeli pensil seharga $\\text{Rp } 2.500{,}00$ dan buku tulis seharga $\\text{Rp } 3.000{,}00$. Agar bisa membeli kedua barang tersebut, Dina masih kekurangan uang sebesar …",
+    "imageUrl": null,
+    "explanation": "Total harga barang $= \\text{Rp } 2.500 + \\text{Rp } 3.000 = \\text{Rp } 5.500$.\nKekurangan uang Dina $= \\text{Rp } 5.500 - \\text{Rp } 5.000 = \\text{Rp } 500$.\n\nKunci Jawaban: **A (Rp 500)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q29_opt_a",
+        "label": "A",
+        "content": "Rp 500",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q29_opt_b",
+        "label": "B",
+        "content": "Rp 1.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q29_opt_c",
+        "label": "C",
+        "content": "Rp 1.500",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q29_opt_d",
+        "label": "D",
+        "content": "Rp 2.000",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q30",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Banyaknya angka $3$ yang muncul ketika seluruh bilangan dari $700$ sampai $750$ dituliskan adalah …",
+    "imageUrl": null,
+    "explanation": "Hitung kemunculan angka $3$ per nilai tempat dari $700$ sampai $750$:\n- Di tempat **puluhan** ($730, 731, \\dots, 739$): muncul $10$ kali.\n- Di tempat **satuan** ($703, 713, 723, 733, 743$): muncul $5$ kali.\n\nTotal kemunculan angka $3$ adalah $10 + 5 = 15$ kali (perhatikan $733$ menyumbang dua angka $3$, yaitu satu di puluhan dan satu di satuan).\n\nKunci Jawaban: **B (15)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q30_opt_a",
+        "label": "A",
+        "content": "14",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q30_opt_b",
+        "label": "B",
+        "content": "15",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q30_opt_c",
+        "label": "C",
+        "content": "16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsi_2026_mtk_gf_1_q30_opt_d",
+        "label": "D",
+        "content": "17",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q31",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** The sum of $11 + 12 + 13 + \\dots + 27 + 28 + 29$ is …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "380"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Deret bilangan berurutan dari $11$ sampai $29$.\n\n**Ditanya:**\n- Jumlah seluruh bilangan pada deret tersebut.\n\n**Jawab:**\nBanyak suku: $n = 29 - 11 + 1 = 19$ bilangan.\nGunakan rumus jumlah deret aritmetika (pasangan Gauss):\n$$S = \\frac{19 \\times (11 + 29)}{2} = \\frac{19 \\times 40}{2} = 19 \\times 20 = 380$$\n\n**Jawaban akhir:** $380$",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q32",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Tahun ini umur ayah $37$ tahun, umur ibu $30$ tahun, dan umur Senja $7$ tahun. Usia keluarga tersebut akan menjadi $101$ tahun setelah … tahun.",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "9"
+      ],
+      "unit": "tahun"
+    },
+    "explanation": "**Diketahui:**\n- Umur ayah $= 37$ tahun, ibu $= 30$ tahun, Senja $= 7$ tahun (ada $3$ orang).\n- Target jumlah usia $= 101$ tahun.\n\n**Ditanya:**\n- Berapa tahun lagi jumlah usia mereka menjadi $101$ tahun?\n\n**Jawab:**\nJumlah usia sekarang $= 37 + 30 + 7 = 74$ tahun.\nKekurangan usia yang dibutuhkan $= 101 - 74 = 27$ tahun.\nSetiap $1$ tahun, usia masing-masing dari $3$ orang bertambah $1$ tahun, sehingga jumlah usia bertambah $3$ tahun per tahun.\nLama waktu yang dibutuhkan $= 27 \\div 3 = 9$ tahun.\n\n**Jawaban akhir:** $9$ tahun",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q33",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Tiga ratus tiga puluh tiga hari setelah hari Selasa adalah hari …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Sabtu",
+        "hari Sabtu"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Hari awal: Selasa.\n- Jarak waktu: $333$ hari kemudian.\n\n**Ditanya:**\n- Nama hari $333$ hari setelah hari Selasa.\n\n**Jawab:**\nSatu minggu terdiri atas $7$ hari. Bagi $333$ dengan $7$:\n$$333 = 7 \\times 47 + 4 \\quad (\\text{sisa } 4)$$\nHitung maju $4$ hari dari Selasa: Rabu ($1$), Kamis ($2$), Jumat ($3$), **Sabtu** ($4$).\n\n**Jawaban akhir:** Sabtu",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q34",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "ESSAY",
+    "difficulty": "HARD",
+    "content": "**[Isian Singkat]** Pada sebuah pertandingan sepak bola, di babak pertama terjadi $3$ gol, di babak kedua terjadi $6$ gol. Jika pertandingan berakhir dengan skor $5 - 4$, maka tim yang menang pasti mencetak gol di babak …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "Babak kedua",
+        "kedua",
+        "babak 2",
+        "babak ke-2",
+        "2",
+        "ke-2"
+      ],
+      "unit": null
+    },
+    "explanation": "**Diketahui:**\n- Babak pertama terjadi $3$ gol; babak kedua terjadi $6$ gol (total $9$ gol).\n- Skor akhir $5 - 4$ (tim pemenang mencetak $5$ gol, tim kalah mencetak $4$ gol).\n\n**Ditanya:**\n- Di babak mana tim yang menang pasti mencetak gol?\n\n**Jawab:**\nSeandainya tim pemenang mencetak seluruh $3$ gol di babak pertama, jumlah golnya baru $3$ — masih kurang $2$ gol lagi untuk mencapai $5$ gol. Artinya, tim pemenang **pasti** mencetak minimal $5 - 3 = 2$ gol di **babak kedua**.\n(Sebaliknya, tim pemenang belum tentu mencetak gol di babak pertama karena bisa saja kalah $0 - 3$ di babak pertama lalu mencetak $5$ gol di babak kedua.)\n\n**Jawaban akhir:** Babak kedua (2)",
+    "explanationImageUrl": null,
+    "options": []
+  },
+  {
+    "id": "pkg_kmsi_2026_mtk_gf_1_q35",
+    "topicId": "top_kmsi_2026_mtk_gf_1",
+    "type": "ESSAY",
+    "difficulty": "MEDIUM",
+    "content": "**[Isian Singkat]** Ibu membeli $2\\text{ kg}$ telur dan $1{,}5\\text{ kg}$ daging ayam. Harga $1\\text{ kg}$ telur $\\text{Rp } 15.000{,}00$ dan $1\\text{ kg}$ daging ayam $\\text{Rp } 35.000{,}00$. Ibu membayar dengan $2$ lembar uang lima puluh ribuan. Uang kembali yang diterima ibu adalah $\\text{Rp}$ …",
+    "imageUrl": null,
+    "answerKey": {
+      "accepted": [
+        "17.500",
+        "17500"
+      ],
+      "unit": "rupiah"
+    },
+    "explanation": "**Diketahui:**\n- $2\\text{ kg}$ telur @ $\\text{Rp } 15.000$; $1{,}5\\text{ kg}$ daging ayam @ $\\text{Rp } 35.000$.\n- Uang pembayaran $= 2 \\times \\text{Rp } 50.000 = \\text{Rp } 100.000$.\n\n**Ditanya:**\n- Uang kembalian yang diterima ibu.\n\n**Jawab:**\n- Harga telur $= 2 \\times 15.000 = \\text{Rp } 30.000$.\n- Harga daging ayam $= 1{,}5 \\times 35.000 = 35.000 + 17.500 = \\text{Rp } 52.500$.\n- Total belanja $= 30.000 + 52.500 = \\text{Rp } 82.500$.\n- Kembalian $= 100.000 - 82.500 = \\text{Rp } 17.500$.\n\n**Jawaban akhir:** Rp 17.500",
+    "explanationImageUrl": null,
+    "options": []
+  }
+]

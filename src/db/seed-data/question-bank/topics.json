@@ -742,5 +742,17 @@
     "categoryId": "cat_persiapan_gf_kmsi_2026",
     "name": "Soal Baru Persiapan Grand Final KMSI 2026 — Matematika Level 1",
     "slug": "soal-baru-persiapan-gf-kmsi-2026-mtk-l1"
+  },
+  {
+    "id": "top_kmsi_2026_mtk_gf_1",
+    "categoryId": "cat_olimpiade_kmsi",
+    "name": "Matematika Level 1 Grand Final Nasional KMSI 2026",
+    "slug": "matematika-level-1-grand-final-nasional-kmsi-2026"
+  },
+  {
+    "id": "top_kmsi_2026_mtk_gf_2",
+    "categoryId": "cat_olimpiade_kmsi",
+    "name": "Matematika Level 2 Grand Final Nasional KMSI 2026",
+    "slug": "matematika-level-2-grand-final-nasional-kmsi-2026"
   }
 ]
