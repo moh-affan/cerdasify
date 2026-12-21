@@ -117,5 +117,12 @@
     "slug": "persiapan-grand-final-kmsi-2026",
     "description": "20 paket simulasi khusus setara Grand Final Nasional KMSI 2025 Matematika Level 1 (Kelas 1–2): 10 paket soal baru orisinal dan 10 paket kurasi bank soal setara.",
     "orderIndex": 1
+  },
+  {
+    "id": "cat_olimpiade_kmsn",
+    "name": "Kompetisi Matematika dan Sains Nasional (KMSN)",
+    "slug": "kompetisi-matematika-sains-nasional",
+    "description": "Latihan soal KMSN-2 (AIS Institute) jenjang SD/MI: babak penyisihan Matematika dengan pembahasan.",
+    "orderIndex": 0
   }
 ]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q01",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Aku adalah sebuah bilangan yang terdiri dari dua angka. Angka puluhanku 2 lebih besar daripada angka satuanku. Jika kedua angka tersebut dijumlahkan, hasilnya adalah 10. Jika bilangan tersebut dikurangi 18, berapakah hasilnya?",
+    "imageUrl": null,
+    "explanation": "1. Cari dua angka yang jumlahnya $10$ dan selisihnya $2$: angka puluhan $6$ dan angka satuan $4$ (karena $6 + 4 = 10$ dan $6 - 4 = 2$).\n2. Bilangannya adalah $64$.\n3. $64 - 18 = 46$.\n\nKunci Jawaban: **B (46)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q01_opt_a",
+        "label": "A",
+        "content": "44",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q01_opt_b",
+        "label": "B",
+        "content": "46",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q01_opt_c",
+        "label": "C",
+        "content": "48",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q01_opt_d",
+        "label": "D",
+        "content": "50",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q02",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Empat kartu bilangan memiliki nilai sebagai berikut:\n\n- Kartu A bernilai 47.\n- Kartu B bernilai 8 lebih besar daripada kartu A.\n- Kartu C bernilai 6 lebih kecil daripada kartu B.\n- Kartu D bernilai 9 lebih besar daripada kartu C.\n\nJika keempat kartu diurutkan dari nilai terkecil hingga terbesar, berapakah jumlah nilai kartu yang menempati urutan kedua dan ketiga?",
+    "imageUrl": null,
+    "explanation": "Tentukan nilai setiap kartu:\n- Kartu A $= 47$\n- Kartu B $= 47 + 8 = 55$\n- Kartu C $= 55 - 6 = 49$\n- Kartu D $= 49 + 9 = 58$\n\nUrutan dari terkecil: $47, 49, 55, 58$. Urutan kedua dan ketiga adalah $49$ dan $55$, jadi $49 + 55 = 104$.\n\nKunci Jawaban: **D (104)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q02_opt_a",
+        "label": "A",
+        "content": "98",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q02_opt_b",
+        "label": "B",
+        "content": "100",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q02_opt_c",
+        "label": "C",
+        "content": "102",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q02_opt_d",
+        "label": "D",
+        "content": "104",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q03",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola bilangan berikut!\n\n$$2,\\ 5,\\ 9,\\ 14,\\ 20,\\ 27,\\ \\dots$$\n\nJika pola tersebut diteruskan dengan aturan yang sama, berapakah jumlah dua bilangan berikutnya?",
+    "imageUrl": null,
+    "explanation": "1. Selisih berurutan: $+3, +4, +5, +6, +7$ (selisihnya bertambah $1$ setiap langkah).\n2. Selisih berikutnya $+8$ lalu $+9$: $27 + 8 = 35$ dan $35 + 9 = 44$.\n3. Jumlah kedua bilangan: $35 + 44 = 79$.\n\nKunci Jawaban: **A (79)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q03_opt_a",
+        "label": "A",
+        "content": "79",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q03_opt_b",
+        "label": "B",
+        "content": "80",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q03_opt_c",
+        "label": "C",
+        "content": "81",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q03_opt_d",
+        "label": "D",
+        "content": "82",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q04",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Raka, Bima, dan Sinta mengikuti lomba lari dari garis awal dan mulai berlari pada waktu yang bersamaan. Raka sampai di garis finis dalam waktu 28 detik. Bima sampai 5 detik lebih lambat daripada Raka, sedangkan Sinta sampai 8 detik lebih cepat daripada Bima. Siapakah pemenang lomba lari tersebut dan berapa waktu tempuhnya?",
+    "imageUrl": null,
+    "explanation": "1. Raka $= 28$ detik.\n2. Bima lebih lambat $5$ detik (waktunya lebih lama): $28 + 5 = 33$ detik.\n3. Sinta lebih cepat $8$ detik dari Bima (waktunya lebih singkat): $33 - 8 = 25$ detik.\n\nPemenang adalah yang waktunya paling singkat, yaitu **Sinta dengan 25 detik**.\n\nKunci Jawaban: **D (Sinta, 25 detik)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q04_opt_a",
+        "label": "A",
+        "content": "Raka, 28 detik",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q04_opt_b",
+        "label": "B",
+        "content": "Bima, 33 detik",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q04_opt_c",
+        "label": "C",
+        "content": "Sinta, 23 detik",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q04_opt_d",
+        "label": "D",
+        "content": "Sinta, 25 detik",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q05",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebanyak 36 permen dibagikan sama banyak kepada 4 anak. Setelah menerima permen, setiap anak memberikan 2 permen kepada adiknya. Kemudian, semua permen yang diberikan kepada adik-adik dikumpulkan dalam satu wadah. Berapakah jumlah permen di dalam wadah tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Setiap anak menerima $36 : 4 = 9$ permen (informasi ini tidak memengaruhi jawaban).\n2. Setiap anak memberikan $2$ permen kepada adiknya.\n3. Permen yang terkumpul di wadah $= 4 \\times 2 = 8$ permen.\n\nKunci Jawaban: **A (8 permen)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q05_opt_a",
+        "label": "A",
+        "content": "8 permen",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q05_opt_b",
+        "label": "B",
+        "content": "10 permen",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q05_opt_c",
+        "label": "C",
+        "content": "12 permen",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q05_opt_d",
+        "label": "D",
+        "content": "14 permen",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q06",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Seorang guru mempunyai 29 pensil. Pensil-pensil tersebut akan dimasukkan ke dalam kotak hingga penuh, masing-masing 4 pensil per kotak. Jika 3 kotak penuh diberikan kepada siswa, berapa jumlah seluruh pensil yang masih dimiliki guru sekarang?",
+    "imageUrl": null,
+    "explanation": "1. $29 : 4 = 7$ sisa $1$, jadi ada $7$ kotak penuh dan $1$ pensil di luar kotak.\n2. Pensil yang diberikan $= 3 \\times 4 = 12$ pensil.\n3. Pensil guru sekarang $= 29 - 12 = 17$ pensil.\n\nKunci Jawaban: **C (17 pensil)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q06_opt_a",
+        "label": "A",
+        "content": "13 pensil",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q06_opt_b",
+        "label": "B",
+        "content": "15 pensil",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q06_opt_c",
+        "label": "C",
+        "content": "17 pensil",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q06_opt_d",
+        "label": "D",
+        "content": "19 pensil",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q07",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Dua segitiga sama sisi yang berukuran sama ditempelkan tepat pada salah satu sisinya secara berimpit penuh dari ujung ke ujung. Tidak ada bagian segitiga yang saling menutupi selain sisi yang ditempelkan. Pernyataan yang benar mengenai bangun gabungan tersebut adalah ....",
+    "imageUrl": null,
+    "explanation": "1. Dua segitiga sama sisi yang ditempelkan pada satu sisinya membentuk bangun seperti belah ketupat.\n2. Sisi yang ditempelkan berada di dalam, sehingga tidak dihitung sebagai sisi luar: $3 + 3 - 2 = 4$ sisi.\n3. Titik sudutnya: dua ujung sisi tempelan dipakai bersama, ditambah dua puncak segitiga, jadi $4$ titik sudut.\n\nKunci Jawaban: **B (Memiliki 4 sisi dan 4 titik sudut)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q07_opt_a",
+        "label": "A",
+        "content": "Memiliki 3 sisi dan 4 titik sudut",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q07_opt_b",
+        "label": "B",
+        "content": "Memiliki 4 sisi dan 4 titik sudut",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q07_opt_c",
+        "label": "C",
+        "content": "Memiliki 5 sisi dan 5 titik sudut",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q07_opt_d",
+        "label": "D",
+        "content": "Memiliki 6 sisi dan 6 titik sudut",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q08",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Tiga persegi yang sama besar disusun membentuk huruf L. Setiap persegi memiliki panjang sisi 2 cm. Setiap persegi hanya saling menempel berimpit penuh pada sisi-sisinya dan tidak saling bertumpuk. Berapakah panjang seluruh garis tepi bangun tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Tiga persegi terpisah memiliki $3 \\times 4 = 12$ sisi.\n2. Pada huruf L ada $2$ pasang sisi yang saling menempel; setiap pasang menghilangkan $2$ sisi dari garis tepi: $12 - 2 \\times 2 = 8$ sisi.\n3. Panjang garis tepi $= 8 \\times 2 = 16$ cm.\n\nKunci Jawaban: **C (16 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q08_opt_a",
+        "label": "A",
+        "content": "12 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q08_opt_b",
+        "label": "B",
+        "content": "14 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q08_opt_c",
+        "label": "C",
+        "content": "16 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q08_opt_d",
+        "label": "D",
+        "content": "18 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q09",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Empat batang kayu memiliki panjang sebagai berikut:\n\n- Kayu A panjangnya 32 cm.\n- Kayu B lebih panjang 7 cm daripada kayu A.\n- Kayu C lebih pendek 5 cm daripada kayu B.\n- Kayu D lebih panjang 4 cm daripada kayu A.\n\nBerapakah selisih panjang kayu terpanjang dan kayu terpendek?",
+    "imageUrl": null,
+    "explanation": "- Kayu A $= 32$ cm\n- Kayu B $= 32 + 7 = 39$ cm\n- Kayu C $= 39 - 5 = 34$ cm\n- Kayu D $= 32 + 4 = 36$ cm\n\nTerpanjang kayu B ($39$ cm), terpendek kayu A ($32$ cm). Selisihnya $39 - 32 = 7$ cm.\n\nKunci Jawaban: **D (7 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q09_opt_a",
+        "label": "A",
+        "content": "4 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q09_opt_b",
+        "label": "B",
+        "content": "5 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q09_opt_c",
+        "label": "C",
+        "content": "6 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q09_opt_d",
+        "label": "D",
+        "content": "7 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1_q10",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah timbangan dua lengan digunakan untuk menimbang buah dalam keadaan seimbang. Berat 1 buah semangka sama dengan berat 3 buah mangga, dan berat 1 buah mangga sama dengan berat 2 buah jeruk. Jika di sisi kiri timbangan diletakkan 2 buah semangka, berapa buah jeruk yang harus diletakkan di sisi kanan agar timbangan kembali seimbang?",
+    "imageUrl": null,
+    "explanation": "1. $1$ semangka $= 3$ mangga $= 3 \\times 2 = 6$ jeruk.\n2. $2$ semangka $= 2 \\times 6 = 12$ jeruk.\n\nKunci Jawaban: **A (12 buah jeruk)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q10_opt_a",
+        "label": "A",
+        "content": "12 buah jeruk",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q10_opt_b",
+        "label": "B",
+        "content": "14 buah jeruk",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q10_opt_c",
+        "label": "C",
+        "content": "16 buah jeruk",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p1_q10_opt_d",
+        "label": "D",
+        "content": "18 buah jeruk",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]

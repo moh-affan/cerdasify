@@ -754,5 +754,17 @@
     "categoryId": "cat_olimpiade_kmsi",
     "name": "Matematika Level 2 Grand Final Nasional KMSI 2026",
     "slug": "matematika-level-2-grand-final-nasional-kmsi-2026"
+  },
+  {
+    "id": "top_kmsn2_mtk_peny_1",
+    "categoryId": "cat_olimpiade_kmsn",
+    "name": "Matematika Level 1 Latihan Penyisihan KMSN-2",
+    "slug": "kmsn-2-latihan-penyisihan-matematika-level-1"
+  },
+  {
+    "id": "top_kmsn2_mtk_peny_2",
+    "categoryId": "cat_olimpiade_kmsn",
+    "name": "Matematika Level 2 Latihan Penyisihan KMSN-2",
+    "slug": "kmsn-2-latihan-penyisihan-matematika-level-2"
   }
 ]

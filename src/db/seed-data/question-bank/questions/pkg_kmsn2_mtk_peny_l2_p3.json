@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q01",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebuah bilangan empat angka mempunyai angka ribuan 6 dan angka puluhan 3. Jumlah keempat angka penyusun bilangan tersebut adalah 17. Jika angka ratusan dan angka satuannya sama besar, berapakah bilangan tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Ribuan $+$ puluhan $= 6 + 3 = 9$, sehingga ratusan $+$ satuan $= 17 - 9 = 8$.\n2. Ratusan dan satuan sama besar: masing-masing $8 : 2 = 4$.\n3. Bilangannya $6.434$.\n\nKunci Jawaban: **B (6.434)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q01_opt_a",
+        "label": "A",
+        "content": "6.335",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q01_opt_b",
+        "label": "B",
+        "content": "6.434",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q01_opt_c",
+        "label": "C",
+        "content": "6.533",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q01_opt_d",
+        "label": "D",
+        "content": "6.632",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q02",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Panitia lomba menyiapkan 15 dus air mineral, dan setiap dus berisi 24 botol. Sebelum lomba dimulai, 36 botol diberikan kepada petugas dan sisanya dibagikan sama banyak ke dalam 9 posko peserta. Berapa botol air mineral yang diterima setiap posko?",
+    "imageUrl": null,
+    "explanation": "1. Total botol $= 15 \\times 24 = 360$ botol.\n2. Setelah diberikan kepada petugas $= 360 - 36 = 324$ botol.\n3. Setiap posko $= 324 : 9 = 36$ botol.\n\nKunci Jawaban: **C (36 botol)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q02_opt_a",
+        "label": "A",
+        "content": "32 botol",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q02_opt_b",
+        "label": "B",
+        "content": "34 botol",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q02_opt_c",
+        "label": "C",
+        "content": "36 botol",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q02_opt_d",
+        "label": "D",
+        "content": "38 botol",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q03",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah toko bunga memiliki 42 tangkai mawar merah dan 56 tangkai mawar putih. Pemilik toko ingin merangkai bunga tersebut ke dalam beberapa vas dengan jumlah mawar merah sama banyak di tiap vas dan mawar putih juga sama banyak di tiap vas. Jika vas yang digunakan dibuat sebanyak mungkin, berapa lebihnya mawar putih dibanding mawar merah di dalam setiap vas?",
+    "imageUrl": null,
+    "explanation": "1. FPB dari $42$ dan $56$ adalah $14$, jadi paling banyak $14$ vas.\n2. Tiap vas berisi $42 : 14 = 3$ mawar merah dan $56 : 14 = 4$ mawar putih.\n3. Selisih $= 4 - 3 = 1$ tangkai.\n\nKunci Jawaban: **A (1 tangkai)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q03_opt_a",
+        "label": "A",
+        "content": "1 tangkai",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q03_opt_b",
+        "label": "B",
+        "content": "2 tangkai",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q03_opt_c",
+        "label": "C",
+        "content": "3 tangkai",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q03_opt_d",
+        "label": "D",
+        "content": "4 tangkai",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q04",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Raka mempunyai koleksi 72 kelereng. Sebanyak $\\frac{3}{8}$ bagian adalah kelereng berwarna biru, 15 butir berwarna hijau, dan sisanya berwarna merah. Berapa selisih banyak kelereng berwarna biru dan kelereng berwarna merah?",
+    "imageUrl": null,
+    "explanation": "1. Kelereng biru $= \\frac{3}{8} \\times 72 = 27$ butir.\n2. Kelereng merah $= 72 - 27 - 15 = 30$ butir.\n3. Selisih $= 30 - 27 = 3$ butir.\n\nKunci Jawaban: **C (3 butir)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q04_opt_a",
+        "label": "A",
+        "content": "1 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q04_opt_b",
+        "label": "B",
+        "content": "2 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q04_opt_c",
+        "label": "C",
+        "content": "3 butir",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q04_opt_d",
+        "label": "D",
+        "content": "4 butir",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q05",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola bilangan berikut:\n\n$$2,\\ 5,\\ 11,\\ 23,\\ 47,\\ \\dots$$\n\nJika pola dilanjutkan dengan aturan yang sama, berapakah selisih antara bilangan ke-7 dan bilangan ke-6 pada pola tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Selisih berurutan: $+3, +6, +12, +24$ (selalu dikali $2$).\n2. Bilangan ke-6 $= 47 + 48 = 95$; bilangan ke-7 $= 95 + 96 = 191$.\n3. Selisih bilangan ke-7 dan ke-6 $= 96$.\n\nKunci Jawaban: **D (96)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q05_opt_a",
+        "label": "A",
+        "content": "48",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q05_opt_b",
+        "label": "B",
+        "content": "72",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q05_opt_c",
+        "label": "C",
+        "content": "95",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q05_opt_d",
+        "label": "D",
+        "content": "96",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q06",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebuah keran air dapat mengisi penuh sebuah bak mandi berukuran 180 liter dalam waktu 15 menit. Jika bak mandi tersebut sudah terisi 60 liter air, berapa menit waktu yang masih dibutuhkan keran tersebut untuk mengisi bak hingga penuh?",
+    "imageUrl": null,
+    "explanation": "1. Debit keran $= 180 : 15 = 12$ liter per menit.\n2. Bagian yang belum terisi $= 180 - 60 = 120$ liter.\n3. Waktu $= 120 : 12 = 10$ menit.\n\nKunci Jawaban: **A (10 menit)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q06_opt_a",
+        "label": "A",
+        "content": "10 menit",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q06_opt_b",
+        "label": "B",
+        "content": "11 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q06_opt_c",
+        "label": "C",
+        "content": "12 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q06_opt_d",
+        "label": "D",
+        "content": "13 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q07",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Perhatikan gambar daerah yang diarsir di atas kertas berpetak berikut! Pada gambar tersebut panjang sisi 1 petak = 3 cm. Bagian putih di tengah adalah lubang yang tidak diarsir. Berapakah luas daerah yang diarsir dan keliling seluruh tepi daerah yang diarsir, termasuk tepi lubang di tengah?",
+    "imageUrl": "/uploads/kmsn2_l2_p3_q07.png",
+    "explanation": "1. Petak diarsir $= 6 \\times 4 - 2 \\times 2 = 24 - 4 = 20$ petak. Luas $1$ petak $= 3 \\times 3 = 9$ cm², jadi luas $= 20 \\times 9 = 180$ cm².\n2. Tepi luar $= 6 + 4 + 6 + 4 = 20$ sisi petak, tepi lubang $= 2 + 2 + 2 + 2 = 8$ sisi petak; total $28$ sisi petak.\n3. Keliling $= 28 \\times 3 = 84$ cm.\n\nKunci Jawaban: **B (180 cm² dan 84 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q07_opt_a",
+        "label": "A",
+        "content": "180 cm² dan 60 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q07_opt_b",
+        "label": "B",
+        "content": "180 cm² dan 84 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q07_opt_c",
+        "label": "C",
+        "content": "216 cm² dan 60 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q07_opt_d",
+        "label": "D",
+        "content": "216 cm² dan 84 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q08",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah jembatan hanya mampu menahan beban maksimal 1 ton. Di atas jembatan sudah ada sebuah mobil pikap yang beratnya 750 kg dan 2 orang petugas dengan berat masing-masing 65 kg. Jika beberapa kardus barang yang masing-masing beratnya 15 kg akan dimuat ke atas pikap, paling banyak berapa kardus yang masih boleh dimuat agar jembatan tetap aman?",
+    "imageUrl": null,
+    "explanation": "1. Batas beban $= 1$ ton $= 1.000$ kg. Beban yang sudah ada $= 750 + 2 \\times 65 = 880$ kg.\n2. Sisa kapasitas $= 1.000 - 880 = 120$ kg.\n3. Paling banyak $120 : 15 = 8$ kardus.\n\nKunci Jawaban: **D (8 kardus)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q08_opt_a",
+        "label": "A",
+        "content": "5 kardus",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q08_opt_b",
+        "label": "B",
+        "content": "6 kardus",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q08_opt_c",
+        "label": "C",
+        "content": "7 kardus",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q08_opt_d",
+        "label": "D",
+        "content": "8 kardus",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q09",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Sebuah papan kayu sepanjang 3 meter akan dipotong-potong menjadi beberapa potongan sama panjang berukuran 25 cm. Jika untuk satu kali pemotongan tukang kayu membutuhkan waktu 2 menit, berapa menit waktu yang diperlukan untuk memotong seluruh papan kayu tersebut?",
+    "imageUrl": null,
+    "explanation": "1. $3$ m $= 300$ cm, menghasilkan $300 : 25 = 12$ potongan.\n2. Untuk $12$ potongan dibutuhkan $12 - 1 = 11$ kali potong.\n3. Waktu $= 11 \\times 2 = 22$ menit.\n\nKunci Jawaban: **B (22 menit)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q09_opt_a",
+        "label": "A",
+        "content": "20 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q09_opt_b",
+        "label": "B",
+        "content": "22 menit",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q09_opt_c",
+        "label": "C",
+        "content": "24 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q09_opt_d",
+        "label": "D",
+        "content": "26 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3_q10",
+    "topicId": "top_kmsn2_mtk_peny_2",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan diagram batang ganda jumlah peserta ekstrakurikuler SD Harapan berikut! Setiap siswa hanya mengikuti satu ekstrakurikuler. Berapakah selisih antara total seluruh siswa laki-laki dan total seluruh siswa perempuan yang mengikuti ekstrakurikuler?",
+    "imageUrl": "/uploads/kmsn2_l2_p3_q10.png",
+    "explanation": "1. Laki-laki $= 25 + 35 + 10 + 20 = 90$ siswa.\n2. Perempuan $= 30 + 5 + 35 + 15 = 85$ siswa.\n3. Selisih $= 90 - 85 = 5$ siswa.\n\nKunci Jawaban: **A (5 siswa)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q10_opt_a",
+        "label": "A",
+        "content": "5 siswa",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q10_opt_b",
+        "label": "B",
+        "content": "10 siswa",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q10_opt_c",
+        "label": "C",
+        "content": "15 siswa",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l2_p3_q10_opt_d",
+        "label": "D",
+        "content": "20 siswa",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]

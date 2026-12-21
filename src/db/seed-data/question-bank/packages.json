@@ -10636,5 +10636,179 @@
       "pkg_kmsi_2026_mtk_gf_2_q34",
       "pkg_kmsi_2026_mtk_gf_2_q35"
     ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p1",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 1 (Kelas 1–2) Paket 1",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-1-paket-1",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l1_p1_q01",
+      "pkg_kmsn2_mtk_peny_l1_p1_q02",
+      "pkg_kmsn2_mtk_peny_l1_p1_q03",
+      "pkg_kmsn2_mtk_peny_l1_p1_q04",
+      "pkg_kmsn2_mtk_peny_l1_p1_q05",
+      "pkg_kmsn2_mtk_peny_l1_p1_q06",
+      "pkg_kmsn2_mtk_peny_l1_p1_q07",
+      "pkg_kmsn2_mtk_peny_l1_p1_q08",
+      "pkg_kmsn2_mtk_peny_l1_p1_q09",
+      "pkg_kmsn2_mtk_peny_l1_p1_q10"
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 1 (Kelas 1–2) Paket 2",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-1-paket-2",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l1_p2_q01",
+      "pkg_kmsn2_mtk_peny_l1_p2_q02",
+      "pkg_kmsn2_mtk_peny_l1_p2_q03",
+      "pkg_kmsn2_mtk_peny_l1_p2_q04",
+      "pkg_kmsn2_mtk_peny_l1_p2_q05",
+      "pkg_kmsn2_mtk_peny_l1_p2_q06",
+      "pkg_kmsn2_mtk_peny_l1_p2_q07",
+      "pkg_kmsn2_mtk_peny_l1_p2_q08",
+      "pkg_kmsn2_mtk_peny_l1_p2_q09",
+      "pkg_kmsn2_mtk_peny_l1_p2_q10"
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 1 (Kelas 1–2) Paket 3",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-1-paket-3",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l1_p3_q01",
+      "pkg_kmsn2_mtk_peny_l1_p3_q02",
+      "pkg_kmsn2_mtk_peny_l1_p3_q03",
+      "pkg_kmsn2_mtk_peny_l1_p3_q04",
+      "pkg_kmsn2_mtk_peny_l1_p3_q05",
+      "pkg_kmsn2_mtk_peny_l1_p3_q06",
+      "pkg_kmsn2_mtk_peny_l1_p3_q07",
+      "pkg_kmsn2_mtk_peny_l1_p3_q08",
+      "pkg_kmsn2_mtk_peny_l1_p3_q09",
+      "pkg_kmsn2_mtk_peny_l1_p3_q10"
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p1",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 2 (Kelas 3–4) Paket 1",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-2-paket-1",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l2_p1_q01",
+      "pkg_kmsn2_mtk_peny_l2_p1_q02",
+      "pkg_kmsn2_mtk_peny_l2_p1_q03",
+      "pkg_kmsn2_mtk_peny_l2_p1_q04",
+      "pkg_kmsn2_mtk_peny_l2_p1_q05",
+      "pkg_kmsn2_mtk_peny_l2_p1_q06",
+      "pkg_kmsn2_mtk_peny_l2_p1_q07",
+      "pkg_kmsn2_mtk_peny_l2_p1_q08",
+      "pkg_kmsn2_mtk_peny_l2_p1_q09",
+      "pkg_kmsn2_mtk_peny_l2_p1_q10"
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p2",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 2 (Kelas 3–4) Paket 2",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-2-paket-2",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l2_p2_q01",
+      "pkg_kmsn2_mtk_peny_l2_p2_q02",
+      "pkg_kmsn2_mtk_peny_l2_p2_q03",
+      "pkg_kmsn2_mtk_peny_l2_p2_q04",
+      "pkg_kmsn2_mtk_peny_l2_p2_q05",
+      "pkg_kmsn2_mtk_peny_l2_p2_q06",
+      "pkg_kmsn2_mtk_peny_l2_p2_q07",
+      "pkg_kmsn2_mtk_peny_l2_p2_q08",
+      "pkg_kmsn2_mtk_peny_l2_p2_q09",
+      "pkg_kmsn2_mtk_peny_l2_p2_q10"
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l2_p3",
+    "title": "Olimpiade KMSN-2 — Latihan Soal Babak Penyisihan Matematika Level 2 (Kelas 3–4) Paket 3",
+    "slug": "olimpiade-kmsn-2-latihan-penyisihan-matematika-level-2-paket-3",
+    "categoryId": "cat_olimpiade_kmsn",
+    "type": "PRACTICE",
+    "durationMinutes": 20,
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "passingGradeRules": {
+      "correctScore": 4,
+      "wrongScore": 0,
+      "emptyScore": 0,
+      "passingScore": 28
+    },
+    "isPublished": true,
+    "questions": [
+      "pkg_kmsn2_mtk_peny_l2_p3_q01",
+      "pkg_kmsn2_mtk_peny_l2_p3_q02",
+      "pkg_kmsn2_mtk_peny_l2_p3_q03",
+      "pkg_kmsn2_mtk_peny_l2_p3_q04",
+      "pkg_kmsn2_mtk_peny_l2_p3_q05",
+      "pkg_kmsn2_mtk_peny_l2_p3_q06",
+      "pkg_kmsn2_mtk_peny_l2_p3_q07",
+      "pkg_kmsn2_mtk_peny_l2_p3_q08",
+      "pkg_kmsn2_mtk_peny_l2_p3_q09",
+      "pkg_kmsn2_mtk_peny_l2_p3_q10"
+    ]
   }
 ]

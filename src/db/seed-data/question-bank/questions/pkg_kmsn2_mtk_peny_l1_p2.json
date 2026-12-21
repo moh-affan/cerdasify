@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q01",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Dina mempunyai tiga kartu angka bertuliskan angka 3, 7, dan 5. Ia ingin menyusun bilangan dua angka paling besar dan bilangan dua angka paling kecil dari kartu-kartu tersebut. Setiap kartu hanya dipakai satu kali dalam satu bilangan. Berapakah selisih antara bilangan terbesar dan terkecil yang dapat dibuat Dina?",
+    "imageUrl": null,
+    "explanation": "1. Bilangan dua angka terbesar: puluhan $7$, satuan $5$, yaitu $75$.\n2. Bilangan dua angka terkecil: puluhan $3$, satuan $5$, yaitu $35$.\n3. Selisihnya $75 - 35 = 40$.\n\nKunci Jawaban: **B (40)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q01_opt_a",
+        "label": "A",
+        "content": "38",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q01_opt_b",
+        "label": "B",
+        "content": "40",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q01_opt_c",
+        "label": "C",
+        "content": "42",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q01_opt_d",
+        "label": "D",
+        "content": "44",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q02",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Pada sebuah permainan, setiap peserta memulai dengan 25 kelereng. Di babak pertama, Aldi menang dan mendapat tambahan 18 kelereng. Di babak kedua, Aldi kalah dan harus memberikan 14 kelereng kepada temannya. Jika setelah itu Ibu memberi Aldi 9 kelereng lagi, berapa banyak kelereng Aldi sekarang?",
+    "imageUrl": null,
+    "explanation": "$25 + 18 = 43$, lalu $43 - 14 = 29$, lalu $29 + 9 = 38$ kelereng.\n\nKunci Jawaban: **C (38 kelereng)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q02_opt_a",
+        "label": "A",
+        "content": "36 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q02_opt_b",
+        "label": "B",
+        "content": "37 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q02_opt_c",
+        "label": "C",
+        "content": "38 kelereng",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q02_opt_d",
+        "label": "D",
+        "content": "39 kelereng",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q03",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Perhatikan pola bilangan berikut!\n\n$$4,\\ 9,\\ 6,\\ 11,\\ 8,\\ 13,\\ \\dots$$\n\nJika pola bilangan tersebut dilanjutkan dengan aturan yang sama, berapakah dua bilangan berikutnya?",
+    "imageUrl": null,
+    "explanation": "1. Aturannya bergantian $+5$ lalu $-3$: $4 \\to 9 \\to 6 \\to 11 \\to 8 \\to 13$.\n2. Berikutnya $13 - 3 = 10$, lalu $10 + 5 = 15$.\n\nKunci Jawaban: **A (10 dan 15)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q03_opt_a",
+        "label": "A",
+        "content": "10 dan 15",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q03_opt_b",
+        "label": "B",
+        "content": "10 dan 16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q03_opt_c",
+        "label": "C",
+        "content": "11 dan 15",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q03_opt_d",
+        "label": "D",
+        "content": "11 dan 16",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q04",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Budi mulai membaca buku cerita pada pukul 15.20 dan selesai pada pukul 16.05. Sementara itu, adiknya mulai menggambar pada pukul 15.40 dan selesai pada pukul 16.15. Siapakah yang melakukan kegiatan lebih lama dan berapa menit selisih waktunya?",
+    "imageUrl": null,
+    "explanation": "1. Budi: $15.20 \\to 16.00$ ($40$ menit) $+$ $16.00 \\to 16.05$ ($5$ menit) $= 45$ menit.\n2. Adik: $15.40 \\to 16.00$ ($20$ menit) $+$ $16.00 \\to 16.15$ ($15$ menit) $= 35$ menit.\n3. Budi lebih lama, selisihnya $45 - 35 = 10$ menit.\n\nKunci Jawaban: **D (Budi, 10 menit)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q04_opt_a",
+        "label": "A",
+        "content": "Adik, 10 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q04_opt_b",
+        "label": "B",
+        "content": "Adik, 15 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q04_opt_c",
+        "label": "C",
+        "content": "Budi, 15 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q04_opt_d",
+        "label": "D",
+        "content": "Budi, 10 menit",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q05",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Ibu membuat 18 kue cokelat dan 14 kue keju. Semua kue tersebut akan dimasukkan sama banyak ke dalam 4 piring tanpa ada kue yang tersisa. Berapa banyak seluruh kue di dalam setiap piring?",
+    "imageUrl": null,
+    "explanation": "1. Jumlah kue $= 18 + 14 = 32$ kue.\n2. Setiap piring berisi $32 : 4 = 8$ kue.\n\nKunci Jawaban: **C (8 kue)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q05_opt_a",
+        "label": "A",
+        "content": "6 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q05_opt_b",
+        "label": "B",
+        "content": "7 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q05_opt_c",
+        "label": "C",
+        "content": "8 kue",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q05_opt_d",
+        "label": "D",
+        "content": "9 kue",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q06",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebanyak 27 siswa kelas 2 akan naik perahu bebek di taman bermain. Setiap perahu bebek paling banyak hanya boleh dinaiki oleh 4 anak. Berapa paling sedikit jumlah perahu bebek yang harus disewa agar semua siswa dapat naik bersama-sama?",
+    "imageUrl": null,
+    "explanation": "1. $6$ perahu penuh menampung $6 \\times 4 = 24$ siswa, masih tersisa $27 - 24 = 3$ siswa.\n2. Sisa $3$ siswa tetap membutuhkan $1$ perahu lagi.\n3. Paling sedikit $6 + 1 = 7$ perahu.\n\nKunci Jawaban: **B (7 perahu)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q06_opt_a",
+        "label": "A",
+        "content": "6 perahu",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q06_opt_b",
+        "label": "B",
+        "content": "7 perahu",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q06_opt_c",
+        "label": "C",
+        "content": "8 perahu",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q06_opt_d",
+        "label": "D",
+        "content": "9 perahu",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q07",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Sebuah kertas berbentuk persegi panjang dipotong tepat satu kali dengan garis lurus dari satu sudut ke sudut yang berseberangan. Dua bangun datar baru yang terbentuk dari potongan tersebut adalah ....",
+    "imageUrl": null,
+    "explanation": "Potongan dari satu sudut ke sudut yang berseberangan adalah garis diagonal. Persegi panjang terbelah menjadi dua bangun yang masing-masing memiliki $3$ sisi dan $3$ titik sudut, yaitu **dua segitiga**.\n\nKunci Jawaban: **D (Dua segitiga)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q07_opt_a",
+        "label": "A",
+        "content": "Dua persegi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q07_opt_b",
+        "label": "B",
+        "content": "Dua persegi panjang",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q07_opt_c",
+        "label": "C",
+        "content": "Dua lingkaran",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q07_opt_d",
+        "label": "D",
+        "content": "Dua segitiga",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q08",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Empat buah ubin berbentuk persegi yang berukuran sama disusun berjajar memanjang dalam satu baris sehingga sisi-sisinya saling menempel berimpit penuh dari ujung ke ujung. Jika panjang sisi setiap ubin adalah 3 cm, berapakah panjang seluruh garis tepi susunan ubin tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Susunan $1 \\times 4$ memiliki $4$ sisi di atas, $4$ sisi di bawah, $1$ sisi di kiri, dan $1$ sisi di kanan: $4 + 4 + 1 + 1 = 10$ sisi.\n2. Panjang garis tepi $= 10 \\times 3 = 30$ cm.\n\nKunci Jawaban: **A (30 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q08_opt_a",
+        "label": "A",
+        "content": "30 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q08_opt_b",
+        "label": "B",
+        "content": "32 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q08_opt_c",
+        "label": "C",
+        "content": "36 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q08_opt_d",
+        "label": "D",
+        "content": "48 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q09",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Rafi mengukur panjang sebuah penghapus menggunakan penggaris yang ujungnya patah. Ia meletakkan salah satu ujung penghapus tepat di angka 4 cm, dan ujung lainnya tepat di angka 11 cm. Jika Rafi meletakkan 2 penghapus yang sama secara berjajar rapat, berapa panjang gabungan kedua penghapus tersebut?",
+    "imageUrl": null,
+    "explanation": "1. Pengukuran dimulai dari angka $4$, bukan $0$, sehingga panjang $1$ penghapus $= 11 - 4 = 7$ cm.\n2. Dua penghapus berjajar $= 7 + 7 = 14$ cm.\n\nKunci Jawaban: **B (14 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q09_opt_a",
+        "label": "A",
+        "content": "11 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q09_opt_b",
+        "label": "B",
+        "content": "14 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q09_opt_c",
+        "label": "C",
+        "content": "15 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q09_opt_d",
+        "label": "D",
+        "content": "22 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p2_q10",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Pada sebuah timbangan digital, berat 1 buah apel dan 1 buah pisang adalah 250 gram. Jika berat 1 buah apel dan 2 buah pisang adalah 350 gram, berapakah berat 1 buah apel?",
+    "imageUrl": null,
+    "explanation": "1. Bandingkan: tambahan $1$ pisang membuat berat naik $350 - 250 = 100$ gram, jadi $1$ pisang $= 100$ gram.\n2. Berat $1$ apel $= 250 - 100 = 150$ gram.\n\nKunci Jawaban: **C (150 gram)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q10_opt_a",
+        "label": "A",
+        "content": "100 gram",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q10_opt_b",
+        "label": "B",
+        "content": "125 gram",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q10_opt_c",
+        "label": "C",
+        "content": "150 gram",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p2_q10_opt_d",
+        "label": "D",
+        "content": "200 gram",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]

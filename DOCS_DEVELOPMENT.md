@@ -293,7 +293,7 @@ src/db/seed-data/question-bank/
 
 | Kelompok | Paket |
 |---|---|
-| Olimpiade Matematika | PRISMA 2024/2025 L1–3, CEO 2025 L1–2, ORION 2025 A/B & 2026 A/B, KMSI 2024 L1–2 (Penyisihan, Final Provinsi, Grand Final L1), JSO 2026 L1–2 (Penyisihan, Final Provinsi, Grand Final), IMOCSEA 2022, OSN (97 soal), Soal Cerita Tricky, Buku Soal Sesi 1–5/13/21, Aljabar Marathon 100 |
+| Olimpiade Matematika | PRISMA 2024/2025 L1–3, CEO 2025 L1–2, ORION 2025 A/B & 2026 A/B, KMSI 2024 L1–2 (Penyisihan, Final Provinsi, Grand Final L1), JSO 2026 L1–2 (Penyisihan, Final Provinsi, Grand Final), KMSN-2 Latihan Penyisihan L1–2 (3 paket × 10 soal per level), IMOCSEA 2022, OSN (97 soal), Soal Cerita Tricky, Buku Soal Sesi 1–5/13/21, Aljabar Marathon 100 |
 | Olimpiade Sains | PRISMA 2024 IPA L1–3, CEO 2025 Sains L1–3 |
 | Olimpiade Bahasa Inggris | Level 1–2 Penyisihan/Provinsi, PRISMA 2025, CEO 2025, JSO 2025, KMSI 2024 |
 | ASN/CPNS | SJT Manajerial, Sosio-Kultural BerAKHLAK, Potensi Kognitif, Literasi Digital, Mini CPNS SKD |

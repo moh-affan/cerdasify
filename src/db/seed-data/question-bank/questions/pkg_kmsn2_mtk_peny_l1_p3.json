@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q01",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan gambar jumlah bola di dalam tiga wadah berikut! Jika semua bola dari ketiga wadah dikumpulkan, lalu dibagikan lagi sama banyak ke dalam 5 kantong tanpa sisa, berapa selisih jumlah bola dalam 1 kantong dengan jumlah bola di Wadah R?",
+    "imageUrl": "/uploads/kmsn2_l1_p3_q01.png",
+    "explanation": "1. Hitung bola pada gambar: Wadah P $= 12$, Wadah Q $= 8$, Wadah R $= 15$.\n2. Total $= 12 + 8 + 15 = 35$ bola.\n3. Setiap kantong berisi $35 : 5 = 7$ bola.\n4. Selisih dengan Wadah R $= 15 - 7 = 8$ bola.\n\nKunci Jawaban: **C (8 bola)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q01_opt_a",
+        "label": "A",
+        "content": "9 bola",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q01_opt_b",
+        "label": "B",
+        "content": "7 bola",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q01_opt_c",
+        "label": "C",
+        "content": "8 bola",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q01_opt_d",
+        "label": "D",
+        "content": "6 bola",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q02",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "HARD",
+    "content": "Aku adalah sebuah bilangan dua angka yang lebih besar daripada 40 dan lebih kecil daripada 50. Jika angka puluhanku dan angka satuanku ditukar tempatnya, terbentuk bilangan baru yang nilainya 27 lebih besar daripada bilangan asalku. Berapakah hasil penjumlahan bilangan asalku dengan 15?",
+    "imageUrl": null,
+    "explanation": "1. Bilangan antara $40$ dan $50$ memiliki angka puluhan $4$.\n2. Coba $47$: ditukar menjadi $74$, dan $74 - 47 = 27$ (cocok).\n3. Bilangan asal $47$, sehingga $47 + 15 = 62$.\n\nKunci Jawaban: **D (62)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q02_opt_a",
+        "label": "A",
+        "content": "56",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q02_opt_b",
+        "label": "B",
+        "content": "58",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q02_opt_c",
+        "label": "C",
+        "content": "60",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q02_opt_d",
+        "label": "D",
+        "content": "62",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q03",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan pola susunan persegi kecil pada gambar berikut!\n\nJika pola dilanjutkan dengan aturan yang sama, berapakah jumlah banyak persegi kecil pada Kotak ke-4 dan Kotak ke-5?",
+    "imageUrl": "/uploads/kmsn2_l1_p3_q03.png",
+    "explanation": "1. Kotak 1 $= 1$, Kotak 2 $= 3$ ($+2$), Kotak 3 $= 6$ ($+3$).\n2. Kotak 4 $= 6 + 4 = 10$, Kotak 5 $= 10 + 5 = 15$ (sesuai gambar).\n3. Jumlah $= 10 + 15 = 25$ persegi.\n\nKunci Jawaban: **B (25 persegi)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q03_opt_a",
+        "label": "A",
+        "content": "24 persegi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q03_opt_b",
+        "label": "B",
+        "content": "25 persegi",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q03_opt_c",
+        "label": "C",
+        "content": "26 persegi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q03_opt_d",
+        "label": "D",
+        "content": "27 persegi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q04",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Perhatikan gambar empat pita yang diletakkan di atas papan berpetak berikut! Pada gambar, 1 petak = 1 cm. Pita Merah dan Pita Hijau disambung memanjang, lalu dibandingkan dengan gabungan Pita Biru dan Pita Kuning. Berapa cm selisih panjang kedua gabungan pita tersebut?",
+    "imageUrl": "/uploads/kmsn2_l1_p3_q04.png",
+    "explanation": "1. Panjang pita (angka akhir dikurangi angka awal): Merah $= 7 - 1 = 6$ cm, Biru $= 10 - 2 = 8$ cm, Hijau $= 5 - 0 = 5$ cm, Kuning $= 10 - 3 = 7$ cm.\n2. Merah + Hijau $= 6 + 5 = 11$ cm; Biru + Kuning $= 8 + 7 = 15$ cm.\n3. Selisih $= 15 - 11 = 4$ cm.\n\nKunci Jawaban: **A (4 cm)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q04_opt_a",
+        "label": "A",
+        "content": "4 cm",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q04_opt_b",
+        "label": "B",
+        "content": "5 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q04_opt_c",
+        "label": "C",
+        "content": "6 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q04_opt_d",
+        "label": "D",
+        "content": "7 cm",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q05",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Pak Rudi memanen 44 buah mangga. Sebanyak 8 buah mangga ternyata belum matang sehingga dipisahkan. Sisa mangga yang matang dibagikan sama banyak kepada 6 orang tetangganya. Jika setiap tetangga sudah mempunyai 3 buah mangga di rumah, berapa banyak mangga yang dimiliki setiap tetangga sekarang?",
+    "imageUrl": null,
+    "explanation": "1. Mangga matang $= 44 - 8 = 36$ buah.\n2. Setiap tetangga menerima $36 : 6 = 6$ buah.\n3. Sekarang setiap tetangga memiliki $6 + 3 = 9$ buah.\n\nKunci Jawaban: **B (9 buah)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q05_opt_a",
+        "label": "A",
+        "content": "11 buah",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q05_opt_b",
+        "label": "B",
+        "content": "9 buah",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q05_opt_c",
+        "label": "C",
+        "content": "10 buah",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q05_opt_d",
+        "label": "D",
+        "content": "8 buah",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q06",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Di kelas terdapat 17 siswa laki-laki dan 14 siswa perempuan. Guru meminta seluruh siswa duduk di meja kelompok yang masing-masing dapat diisi paling banyak 4 siswa. Jika semua siswa harus mendapat tempat duduk, berapa banyak kursi kosong yang tersisa pada meja terakhir?",
+    "imageUrl": null,
+    "explanation": "1. Jumlah siswa $= 17 + 14 = 31$ siswa.\n2. $7$ meja penuh menampung $7 \\times 4 = 28$ siswa, sisa $31 - 28 = 3$ siswa duduk di meja ke-8.\n3. Kursi kosong di meja terakhir $= 4 - 3 = 1$ kursi.\n\nKunci Jawaban: **D (1 kursi)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q06_opt_a",
+        "label": "A",
+        "content": "4 kursi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q06_opt_b",
+        "label": "B",
+        "content": "3 kursi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q06_opt_c",
+        "label": "C",
+        "content": "2 kursi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q06_opt_d",
+        "label": "D",
+        "content": "1 kursi",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q07",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Rina mempunyai 2 buah segitiga dan 3 buah persegi yang terpisah. Andi mempunyai 4 buah segi lima yang terpisah. Berapakah selisih jumlah seluruh sisi bangun datar milik Andi dengan jumlah seluruh sisi bangun datar milik Rina?",
+    "imageUrl": null,
+    "explanation": "1. Sisi milik Rina $= (2 \\times 3) + (3 \\times 4) = 6 + 12 = 18$ sisi.\n2. Sisi milik Andi $= 4 \\times 5 = 20$ sisi.\n3. Selisih $= 20 - 18 = 2$ sisi.\n\nKunci Jawaban: **C (2 sisi)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q07_opt_a",
+        "label": "A",
+        "content": "0 sisi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q07_opt_b",
+        "label": "B",
+        "content": "1 sisi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q07_opt_c",
+        "label": "C",
+        "content": "2 sisi",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q07_opt_d",
+        "label": "D",
+        "content": "3 sisi",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q08",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Sebuah lantai berbentuk persegi panjang ditutupi penuh oleh 4 baris ubin persegi, dan setiap baris terdiri dari 5 ubin. Jika semua ubin yang berada tepat di bagian tepi luar lantai berwarna biru dan sisanya di bagian dalam berwarna putih, berapa banyak ubin yang berwarna putih?",
+    "imageUrl": null,
+    "explanation": "1. Baris paling atas dan paling bawah seluruhnya berada di tepi (biru).\n2. Pada baris ke-2 dan ke-3, hanya ubin paling kiri dan paling kanan yang biru, sehingga ada $5 - 2 = 3$ ubin putih per baris.\n3. Ubin putih $= 3 + 3 = 6$ ubin (atau $(4-2) \\times (5-2) = 6$).\n\nKunci Jawaban: **A (6 ubin)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q08_opt_a",
+        "label": "A",
+        "content": "6 ubin",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q08_opt_b",
+        "label": "B",
+        "content": "8 ubin",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q08_opt_c",
+        "label": "C",
+        "content": "10 ubin",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q08_opt_d",
+        "label": "D",
+        "content": "14 ubin",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q09",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "EASY",
+    "content": "Nadia menimbang empat mainannya menggunakan timbangan dua lengan. Mobil-mobilan lebih berat daripada bola, dan bola lebih berat daripada boneka beruang. Sementara itu, robot lebih berat daripada bola tetapi lebih ringan daripada mobil-mobilan. Jika diurutkan dari yang paling berat hingga paling ringan, mainan apakah yang berada di urutan kedua?",
+    "imageUrl": null,
+    "explanation": "1. Mobil-mobilan $>$ bola $>$ boneka beruang.\n2. Robot lebih berat dari bola tetapi lebih ringan dari mobil-mobilan, jadi robot berada di antara keduanya.\n3. Urutan dari paling berat: mobil-mobilan, **robot**, bola, boneka beruang.\n\nKunci Jawaban: **C (Robot)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q09_opt_a",
+        "label": "A",
+        "content": "Boneka beruang",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q09_opt_b",
+        "label": "B",
+        "content": "Bola",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q09_opt_c",
+        "label": "C",
+        "content": "Robot",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q09_opt_d",
+        "label": "D",
+        "content": "Mobil-mobilan",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "id": "pkg_kmsn2_mtk_peny_l1_p3_q10",
+    "topicId": "top_kmsn2_mtk_peny_1",
+    "type": "SINGLE_CHOICE",
+    "difficulty": "MEDIUM",
+    "content": "Kereta api berangkat dari stasiun pukul 07.25 dan seharusnya tiba di stasiun tujuan 1 jam 20 menit kemudian. Karena ada perbaikan rel, kereta mengalami keterlambatan selama 15 menit. Jika ayah sudah menunggu di stasiun tujuan sejak pukul 08.35, berapa menit ayah harus menunggu hingga kereta tiba?",
+    "imageUrl": null,
+    "explanation": "1. Jadwal tiba $= 07.25 + 1$ jam $20$ menit $= 08.45$.\n2. Terlambat $15$ menit, sehingga kereta tiba pukul $09.00$.\n3. Ayah menunggu dari $08.35$ sampai $09.00$, yaitu $25$ menit.\n\nKunci Jawaban: **B (25 menit)**",
+    "explanationImageUrl": null,
+    "options": [
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q10_opt_a",
+        "label": "A",
+        "content": "20 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 1
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q10_opt_b",
+        "label": "B",
+        "content": "25 menit",
+        "imageUrl": null,
+        "isCorrect": true,
+        "scoreValue": 4,
+        "order": 2
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q10_opt_c",
+        "label": "C",
+        "content": "30 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 3
+      },
+      {
+        "id": "pkg_kmsn2_mtk_peny_l1_p3_q10_opt_d",
+        "label": "D",
+        "content": "35 menit",
+        "imageUrl": null,
+        "isCorrect": false,
+        "scoreValue": 0,
+        "order": 4
+      }
+    ]
+  }
+]
