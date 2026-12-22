@@ -11,6 +11,8 @@ import { replaySprint, sprintLogPlausible, type SprintLogEntry } from './math-sp
 import { replayCrossMath, type CrossMathRoundLog } from './crossmath';
 import { gradeVocab, type VocabAnswer, type VocabRoundItem } from './vocab';
 import { buildQuranRound, gradeQuranRound, isValidQuranLog } from './quran';
+import { buildTypingPrompts, buildRainSchedule, rainEnd, rainResult, replayRain, replayTyping, typingResult, validKeyLog } from './typing';
+import { buildMouseTasks, mouseResult, replayMouse, validMouseLog } from './mouse';
 import {
   balloonResult,
   buildDefenseSchedule,
@@ -43,7 +45,10 @@ import type {
   MathSprintConfig,
   MemoryConfig,
   PlayableSet,
+  MouseConfig,
   QuranAyatConfig,
+  TypingConfig,
+  TypingRainConfig,
   VocabCard,
 } from './types';
 
@@ -244,6 +249,32 @@ export function gradeLog(params: {
       const st = replayDefense(robots, cfg, log);
       if (defenseEnd(robots, st) > elapsedMs + 5000) return { ok: false, reason: 'Durasi melebihi waktu sesi' };
       return { ok: true, result: defenseResult(robots, cfg, st) };
+    }
+    case 'TYPING_RAIN': {
+      const cfg = config as TypingRainConfig;
+      if (!validKeyLog(log)) return { ok: false, reason: 'Format log tidak valid' };
+      const schedule = buildRainSchedule(seed, cfg, items);
+      const st = replayRain(schedule, cfg, log);
+      if (rainEnd(schedule, st) > elapsedMs + 5000) return { ok: false, reason: 'Durasi melebihi waktu sesi' };
+      return { ok: true, result: rainResult(schedule, st) };
+    }
+    // ── Keterampilan komputer ──
+    case 'TYPING': {
+      const cfg = config as TypingConfig;
+      if (!validKeyLog(log)) return { ok: false, reason: 'Format log tidak valid' };
+      const st = replayTyping(buildTypingPrompts(seed, cfg, items), cfg, log);
+      if (!st) return { ok: false, reason: 'Ketikan belum tuntas atau tidak wajar' };
+      if (st.lastMs > elapsedMs + 5000) return { ok: false, reason: 'Durasi melebihi waktu sesi' };
+      return { ok: true, result: typingResult(cfg, st), review: { missed: st.missed } };
+    }
+    case 'MOUSE_SKILL': {
+      const cfg = config as MouseConfig;
+      if (!validMouseLog(log)) return { ok: false, reason: 'Format log tidak valid' };
+      const tasks = buildMouseTasks(seed, cfg);
+      const st = replayMouse(tasks, cfg, log);
+      if (!st) return { ok: false, reason: 'Tugas belum tuntas atau tidak wajar' };
+      if (st.lastMs > elapsedMs + 5000) return { ok: false, reason: 'Durasi melebihi waktu sesi' };
+      return { ok: true, result: mouseResult(tasks, cfg, st) };
     }
     case 'VOCAB_PICTURE': {
       const round = state.round;

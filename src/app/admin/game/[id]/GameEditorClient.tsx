@@ -92,6 +92,28 @@ const TEMPLATES: Record<GameEngine, { config: object; help: string[] }> = {
       'TEBAK_AYAT: guessTarget SURAH atau SURAH_AYAT · options: jumlah pill pilihan (2–4) · showLatin / showMeaning / showSurahHint / nextSlug',
     ],
   },
+  TYPING: {
+    config: { mode: 'WORDS', lang: 'id', rounds: 10, targetCpm: [40, 80], showFinger: true, speak: true },
+    help: [
+      'mode: KEYS (rangkaian huruf dari "keys", panjang "groupLen") · WORDS (daftar kata) · TEXT (kalimat; huruf besar & tanda baca dinilai)',
+      'lang: id atau en · rounds: jumlah rangkaian/kata/kalimat per permainan · showFinger: petunjuk jari · speak: ucapkan kata (mode WORDS)',
+      'targetCpm: karakter per menit minimal untuk [★★, ★★★]; ★★ juga butuh ketepatan ≥ 80%, ★★★ ≥ 92%',
+    ],
+  },
+  TYPING_RAIN: {
+    config: { source: 'WORDS', durationSec: 75, pace: 'normal', hearts: 5 },
+    help: [
+      'source: WORDS (daftar kata a–z maks. 10 huruf, minimal 6 huruf awal berbeda) · KEYS (satu huruf per tetes, isi "keys" minimal 6 tombol)',
+      'durationSec: lama permainan (30–180) · pace: slow / normal / fast · hearts: nyawa',
+    ],
+  },
+  MOUSE_SKILL: {
+    config: { tasks: ['CLICK', 'DOUBLE', 'RIGHT', 'DRAG'], rounds: 12, size: 'medium', avgSec: [5, 3] },
+    help: [
+      'tasks: CLICK (klik) · DOUBLE (klik dua kali) · RIGHT (klik kanan) · DRAG (seret & lepas)',
+      'rounds: jumlah tugas · size: ukuran sasaran big / medium / small · avgSec: rata-rata detik per tugas maksimal untuk [★★, ★★★]',
+    ],
+  },
   BALLOON_POP: {
     config: { durationSec: 60, waveSec: 20, pace: 'normal', rules: [{ type: 'MULTIPLE', n: 3, max: 30 }, { type: 'EVEN', max: 20 }] },
     help: RULE_HELP,
@@ -123,12 +145,14 @@ const TEMPLATES: Record<GameEngine, { config: object; help: string[] }> = {
   },
 };
 
-type ItemFormat = 'vocab' | 'pairs' | 'crossword' | null;
+type ItemFormat = 'vocab' | 'texts' | 'pairs' | 'crossword' | null;
 
 function itemFormat(engine: GameEngine, config: unknown): ItemFormat {
   const c = (config ?? {}) as Record<string, unknown>;
   if (engine === 'VOCAB_PICTURE') return 'vocab';
   if (engine === 'LANE_RUNNER') return c.source === 'VOCAB' ? 'vocab' : null;
+  if (engine === 'TYPING') return c.mode === 'KEYS' ? null : c.mode === 'TEXT' ? 'texts' : 'vocab';
+  if (engine === 'TYPING_RAIN') return c.source === 'KEYS' ? null : 'vocab';
   if (engine === 'CROSSWORD') return 'crossword';
   if (engine === 'MEMORY_MATCH' && c.source !== 'CONTENT_VOCAB') {
     if (c.pairMode === 'WORD_EMOJI' || c.pairMode === 'WORD_MEANING') return 'vocab';
@@ -139,6 +163,7 @@ function itemFormat(engine: GameEngine, config: unknown): ItemFormat {
 
 const FORMAT_HELP: Record<Exclude<ItemFormat, null>, string> = {
   vocab: 'Satu kata per baris: kata | arti | emoji — contoh: cat | kucing | 🐱',
+  texts: 'Satu kalimat per baris: kalimat | arti/keterangan (opsional) — contoh: The sun is hot. | Matahari itu panas.',
   pairs: 'Satu pasangan per baris: sisi A | sisi B — contoh: Luas persegi | s × s',
   crossword: 'Satu kata per baris: JAWABAN | petunjuk | emoji (opsional) — contoh: PRIMA | Bilangan yang tepat memiliki dua faktor',
 };
@@ -148,6 +173,7 @@ function itemsToText(items: unknown): string {
   return (list as Record<string, string>[])
     .map((x) => {
       if ('word' in x) return [x.word, x.meaning, x.emoji].join(' | ');
+      if ('text' in x) return [x.text, x.note].filter(Boolean).join(' | ');
       if ('answer' in x) return [x.answer, x.clue, x.emoji].filter(Boolean).join(' | ');
       if ('a' in x) return [x.a, x.b].join(' | ');
       return '';
@@ -163,6 +189,7 @@ function textToItems(text: string, format: ItemFormat): unknown {
     .filter(Boolean)
     .map((l) => l.split('|').map((p) => p.trim()));
   if (format === 'vocab') return lines.map(([word = '', meaning = '', emoji = '']) => ({ word, meaning, emoji }));
+  if (format === 'texts') return lines.map(([text = '', note]) => ({ text, ...(note ? { note } : {}) }));
   if (format === 'pairs') return lines.map(([a = '', b = '']) => ({ a, b }));
   if (format === 'crossword') return { words: lines.map(([answer = '', clue = '', emoji]) => ({ answer, clue, ...(emoji ? { emoji } : {}) })) };
   return null;

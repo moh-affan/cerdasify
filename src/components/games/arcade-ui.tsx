@@ -28,6 +28,21 @@ export function useGameTime(paused: boolean) {
   return { now, read };
 }
 
+/** Jam permainan tanpa render ulang: hanya dibaca saat pemain beraksi (mengetik, mengeklik). */
+export function useActiveClock(paused: boolean) {
+  const acc = useRef(0);
+  const start = useRef<number | null>(null);
+  useEffect(() => {
+    if (paused) return;
+    start.current = performance.now();
+    return () => {
+      if (start.current !== null) acc.current += performance.now() - start.current;
+      start.current = null;
+    };
+  }, [paused]);
+  return useCallback(() => Math.round(acc.current + (start.current === null ? 0 : performance.now() - start.current)), []);
+}
+
 /** Panggil `onEnd` sekali saat `ended` menjadi true. */
 export function useEndOnce(ended: boolean, onEnd: () => void) {
   const fired = useRef(false);

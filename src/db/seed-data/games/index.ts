@@ -31,6 +31,7 @@ import {
   DECK_TRANSPORT,
   DECK_VERBS,
 } from './vocab-decks';
+import { COMPUTER_SETS } from './computer';
 
 export interface SeedGameSet {
   slug: string;
@@ -507,4 +508,4 @@ const ISLAM_SETS: SeedGameSet[] = [
   }),
 ];
 
-export const GAME_SETS: SeedGameSet[] = [...MATH_SETS, ...ENGLISH_SETS, ...SCIENCE_SETS, ...ISLAM_SETS, ...ARCADE_SETS];
+export const GAME_SETS: SeedGameSet[] = [...MATH_SETS, ...ENGLISH_SETS, ...SCIENCE_SETS, ...ISLAM_SETS, ...ARCADE_SETS, ...COMPUTER_SETS];

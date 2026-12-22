@@ -448,7 +448,7 @@ Desain lengkap & alasan keputusan: [DESAIN_FITUR_GAME_EDUKASI.md](DESAIN_FITUR_G
 ### 12.2 Skema
 | Tabel | Keterangan |
 |---|---|
-| `game_sets` | `engine` (`MATH_SPRINT`, `MEMORY_MATCH`, `CROSSMATH`, `CROSSWORD`, `VOCAB_PICTURE`, arcade: `BALLOON_POP`, `CATCHER`, `LANE_RUNNER`, `TOWER_DEFENSE`), `subject_id`, `phase_min/max`, `config_json`, `items_json`, `edited_at` |
+| `game_sets` | `engine` (`MATH_SPRINT`, `MEMORY_MATCH`, `CROSSMATH`, `CROSSWORD`, `VOCAB_PICTURE`, arcade: `BALLOON_POP`, `CATCHER`, `LANE_RUNNER`, `TOWER_DEFENSE`, `TYPING_RAIN`; komputer: `TYPING`, `MOUSE_SKILL`), `subject_id`, `phase_min/max`, `config_json`, `items_json`, `edited_at` |
 | `game_sessions` | Satu permainan: `seed`, `context` (slug bacaan untuk kartu kosakata bacaan), `state_json` (ronde kosakata, jumlah bantuan TTS), `play_date` (Asia/Jakarta), skor, bintang, `duration_ms`, `status` (`IN_PROGRESS`/`COMPLETED`/`REJECTED`) |
 | `game_progress` | PK (`user_id`, `game_set_id`): skor & bintang terbaik, jumlah main |
 | `vocab_mastery` | PK (`user_id`, `word_key` mis. `en:cat`): kotak Leitner 1–5 & `due_date`; kotak ≥ 4 = dikuasai |
@@ -483,3 +483,14 @@ Desain lengkap & alasan keputusan: [DESAIN_FITUR_GAME_EDUKASI.md](DESAIN_FITUR_G
 - **Bintang** memperhitungkan ketepatan (ketukan/jawaban salah), sehingga mengetuk atau mengetik asal tidak menguntungkan.
 - **Render**: DOM + `requestAnimationFrame` (`useGameTime` di `src/components/games/arcade-ui.tsx`), tanpa canvas engine; jam permainan berhenti saat jeda.
 - `npm run test:games` memeriksa: label sesuai aturan (dihitung ulang terpisah), benda hilang sebelum aturan berganti, permainan ideal = ★★★ di semua set, Tangkap Benda selalu bisa dimainkan tanpa salah tangkap (30 seed), opsi Lari Jawaban unik dengan satu kunci, jawaban soal cerita bos selalu bulat.
+
+### 12.6 Game Keterampilan Komputer
+| Engine | Log aksi klien | Penilaian server |
+|---|---|---|
+| `TYPING` Ketik Cepat | `[karakter, ms][]` | `replayTyping` (`typing.ts`): huruf salah tidak memajukan kursor; wajib tuntas; rata-rata jarak ketukan ≥ 45 ms. Skor = huruf/menit × ketepatan; ★★/★★★ dari `targetCpm` + ketepatan 80%/92% |
+| `TYPING_RAIN` Hujan Kata | `[karakter, ms][]` (`\b` = lepas kata) | `replayRain`: jadwal deterministik; kata yang tampil bersamaan selalu berbeda huruf awal |
+| `MOUSE_SKILL` Jago Mouse | `['C'/'D'/'R', ms, x, y]` atau `['G', ms, x, y, x2, y2]` (koordinat 0–1 arena) | `replayMouse` (`mouse.ts`): jenis aksi & jarak ke sasaran diperiksa ulang |
+
+- Papan ketik layar + pemetaan jari: `src/components/games/Keyboard.tsx`; huruf besar/kecil hanya dinilai pada mode `TEXT`.
+- Saat bermain, banner pasang aplikasi disembunyikan (`data-game-playing`); pada engine `COMPUTER_ENGINES` tombol coret-coret juga disembunyikan (`data-computer-game`) agar tidak menutupi papan ketik.
+- Set: `src/db/seed-data/games/computer.ts` (mapel `subj_computer`, dibuat otomatis oleh `npm run seed:games`).

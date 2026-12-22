@@ -61,7 +61,7 @@ export default function InstallPrompt() {
       {showBanner && (
         <aside
           aria-label="Prompt pemasangan aplikasi"
-          className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-300"
+          className="[body:has([data-game-playing])_&]:hidden fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-300"
         >
           <div className="bg-slate-900/95 backdrop-blur-md text-white border border-slate-700/60 p-4 rounded-2xl shadow-2xl flex items-center justify-between gap-3">
             <div className="flex items-center gap-3 min-w-0">

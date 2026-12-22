@@ -6,4 +6,5 @@ export const SUBJECTS = [
   { id: 'subj_science', name: 'IPA', slug: 'ipa', icon: '🔬', orderIndex: 4 },
   { id: 'subj_islam', name: 'Pendidikan Agama Islam', slug: 'pendidikan-agama-islam', icon: '🕌', orderIndex: 5 },
   { id: 'subj_general', name: 'Pengetahuan Umum', slug: 'pengetahuan-umum', icon: '🌏', orderIndex: 6 },
+  { id: 'subj_computer', name: 'Informatika', slug: 'informatika', icon: '💻', orderIndex: 7 },
 ];

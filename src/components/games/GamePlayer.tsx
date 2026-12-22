@@ -5,7 +5,7 @@ import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { Pause, Play, Volume2, VolumeX, X, RotateCcw, Gamepad2, LogIn, Trophy, WifiOff } from 'lucide-react';
 import { requestJson, RequestError, withRetry } from '@/lib/fetch-json';
-import { ENGINE_INFO, type GameResult, type PlayableSet } from '@/lib/games/types';
+import { COMPUTER_ENGINES, ENGINE_INFO, type GameResult, type PlayableSet } from '@/lib/games/types';
 import { newSeed } from '@/lib/games/rng';
 import { isSoundOn, playSfx, setSoundOn, subscribeSound } from '@/lib/games/sfx';
 import { stopSpeaking } from '@/lib/games/speech';
@@ -28,6 +28,9 @@ const ENGINES: Record<PlayableSet['engine'], React.ComponentType<EngineProps>> =
   CROSSWORD: dynamic(() => import('./Crossword'), { loading: Loading }),
   VOCAB_PICTURE: dynamic(() => import('./VocabPicture'), { loading: Loading }),
   QURAN_AYAT: dynamic(() => import('./QuranAyat'), { loading: Loading }),
+  TYPING: dynamic(() => import('./Typing'), { loading: Loading }),
+  MOUSE_SKILL: dynamic(() => import('./MouseSkill'), { loading: Loading }),
+  TYPING_RAIN: dynamic(() => import('./TypingRain'), { loading: Loading }),
   BALLOON_POP: dynamic(() => import('./BalloonPop'), { loading: Loading }),
   CATCHER: dynamic(() => import('./Catcher'), { loading: Loading }),
   LANE_RUNNER: dynamic(() => import('./LaneRunner'), { loading: Loading }),
@@ -361,7 +364,12 @@ export default function GamePlayer({
         )}
 
         {(phase === 'playing' || phase === 'finishing') && session && (
-          <div className={cn('flex-1 flex flex-col relative', phase === 'finishing' && 'pointer-events-none opacity-60')}>
+          // Penanda untuk menyembunyikan banner pasang aplikasi & tombol coret-coret yang menutupi papan
+          <div
+            data-game-playing
+            data-computer-game={COMPUTER_ENGINES.includes(set.engine) || undefined}
+            className={cn('flex-1 flex flex-col relative', phase === 'finishing' && 'pointer-events-none opacity-60')}
+          >
             <Engine
               key={session.key}
               set={set}
@@ -415,7 +423,13 @@ export default function GamePlayer({
                           ? 'Gerbang benar'
                           : set.engine === 'BALLOON_POP' || set.engine === 'CATCHER'
                             ? 'Benda benar'
-                            : 'Benar'}
+                            : set.engine === 'TYPING'
+                              ? 'Ketukan tepat'
+                              : set.engine === 'TYPING_RAIN'
+                                ? 'Kata selesai'
+                                : set.engine === 'MOUSE_SKILL'
+                                  ? 'Aksi tepat'
+                                  : 'Benar'}
                 </div>
                 <div className="text-2xl font-extrabold">
                   {set.engine === 'MEMORY_MATCH' ? outcome.result.total : `${outcome.result.correct}/${outcome.result.total}`}

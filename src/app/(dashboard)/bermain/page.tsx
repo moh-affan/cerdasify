@@ -283,7 +283,7 @@ export default async function GamesHubPage({ searchParams }: { searchParams: Pro
             <div>
               <h2 className="text-xl font-extrabold text-white">🕹️ Arcade</h2>
               <p className="text-xs font-semibold text-white/80">
-                Balon, tangkap, lari & jaga benteng · {arcadeItems.filter((i) => progressMap.has(i.id)).length}/{arcadeItems.length} dimainkan
+                Balon, tangkap, lari, benteng & hujan kata · {arcadeItems.filter((i) => progressMap.has(i.id)).length}/{arcadeItems.length} dimainkan
               </p>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">{arcadeItems.map((r) => card(r))}</div>

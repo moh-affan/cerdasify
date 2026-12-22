@@ -14,6 +14,22 @@ import { checkCrossword, entryCells, gradeCrossword, publicCrossword } from '../
 import { buildVocabRound, gradeVocab, nextMastery, wordKey } from '../src/lib/games/vocab';
 import { JUZ30_SURAHS } from '../src/lib/games/juz30-data';
 import { buildQuranRound, gradeQuranRound, isValidQuranLog, type QuranAnswer } from '../src/lib/games/quran';
+import {
+  buildRainSchedule,
+  buildTypingPrompts,
+  keyInfo,
+  rainEnd,
+  rainResult,
+  RELEASE_KEY,
+  replayRain,
+  replayTyping,
+  shiftKey,
+  typingResult,
+  validKeyLog,
+  type KeyLog,
+} from '../src/lib/games/typing';
+import { buildMouseTasks, mouseDistance, mouseResult, MOUSE_RADIUS, DROP_RADIUS, replayMouse, validMouseLog, type MouseAct } from '../src/lib/games/mouse';
+import type { MouseConfig, TypingConfig, TypingRainConfig } from '../src/lib/games/types';
 import type { CrossMathConfig, CrosswordItems, MathSprintConfig, MemoryConfig, Op, QuranAyatConfig, VocabCard, VocabConfig } from '../src/lib/games/types';
 import { mulberry32 } from '../src/lib/games/rng';
 import {
@@ -424,6 +440,112 @@ test('Tantangan Ayat Juz 30: 37 surat lengkap, deterministik, level makin sulit,
   assert.ok(avgBlanks('lengkapi-ayat-juz30-lv1') < avgBlanks('lengkapi-ayat-juz30-lv2'));
   assert.ok(avgBlanks('lengkapi-ayat-juz30-lv2') < avgBlanks('lengkapi-ayat-juz30-lv4'));
   assert.ok(avgBlanks('lengkapi-ayat-juz30-lv4') < avgBlanks('lengkapi-ayat-juz30-lv5'));
+});
+
+test('Ketik Cepat: semua karakter bisa diketik, main sempurna = ★★★, salah ketik & log curang ditangani', () => {
+  for (const key of "1234567890-qwertyuiopasdfghjkl;'zxcvbnm,./") assert.deepEqual([keyInfo(key)?.key, keyInfo(key)?.shift], [key, false]);
+  for (const ch of '!():"?AZ') assert.equal(shiftKey(keyInfo(ch)!.key), ch, `Shift untuk ${ch}`);
+  assert.equal(keyInfo('é'), null);
+
+  for (const { s, config, items } of validated.filter((v) => v.s.engine === 'TYPING')) {
+    const cfg = config as TypingConfig;
+    for (let seed = 1; seed <= 25; seed++) {
+      const prompts = buildTypingPrompts(seed, cfg, items);
+      assert.deepEqual(buildTypingPrompts(seed, cfg, items), prompts, `${s.slug}: tidak deterministik`);
+      assert.equal(prompts.length, cfg.rounds, s.slug);
+      const chars = prompts.flatMap((p) => [...p.text]);
+      for (const c of chars) assert.ok(keyInfo(c), `${s.slug}: karakter "${c}" tidak ada di papan ketik`);
+
+      const gap = Math.floor(60000 / cfg.targetCpm[1]);
+      const perfect: KeyLog = chars.map((c, i) => [c, 1000 + i * gap]);
+      const done = replayTyping(prompts, cfg, perfect);
+      assert.ok(done && validKeyLog(perfect), s.slug);
+      assert.deepEqual(typingResult(cfg, done).stars, 3, `${s.slug}: sempurna harus ★★★`);
+      assert.equal(typingResult(cfg, done).correct, chars.length);
+
+      // Setiap huruf salah sekali: tetap tuntas, ketepatan 50% → paling banyak ★
+      const sloppy: KeyLog = chars.flatMap((c, i): KeyLog => [[c === 'x' ? 'q' : 'x', 1000 + i * 2 * gap], [c, 1000 + (i * 2 + 1) * gap]]);
+      const messy = typingResult(cfg, replayTyping(prompts, cfg, sloppy)!);
+      assert.deepEqual([messy.correct, messy.total, messy.stars], [chars.length, chars.length * 2, 1], s.slug);
+
+      assert.equal(replayTyping(prompts, cfg, perfect.slice(0, -1)), null, 'belum tuntas');
+      assert.equal(replayTyping(prompts, cfg, [...perfect, ['a', 1e6]]), null, 'ketukan sesudah selesai');
+      assert.equal(replayTyping(prompts, cfg, chars.map((c, i) => [c, i])), null, 'terlalu cepat');
+    }
+  }
+  assert.equal(validKeyLog([['ab', 1]]), false);
+  assert.equal(validKeyLog([['a', 5], ['b', 4]]), false);
+  assert.equal(validKeyLog('abc'), false);
+  const text = { mode: 'TEXT', lang: 'id', rounds: 1, targetCpm: [1, 2] } as TypingConfig;
+  assert.equal(replayTyping([{ text: 'Ibu' }], text, [['i', 0], ['b', 500], ['u', 900]]), null, 'huruf besar wajib pada TEXT');
+  assert.ok(replayTyping([{ text: 'ibu' }], { ...text, mode: 'WORDS' }, [['I', 0], ['B', 500], ['U', 900]]), 'Caps Lock tidak masalah pada WORDS');
+});
+
+test('Hujan Kata: huruf awal selalu berbeda di layar, pengetik wajar = ★★★, asal tekan tidak menang', () => {
+  // Kecepatan mengetik yang diandaikan per tempo (ms per huruf)
+  const speed = { slow: 900, normal: 450, fast: 260 };
+  for (const { s, config, items } of validated.filter((v) => v.s.engine === 'TYPING_RAIN')) {
+    const cfg = config as TypingRainConfig;
+    for (let seed = 1; seed <= 30; seed++) {
+      const schedule = buildRainSchedule(seed, cfg, items);
+      assert.deepEqual(buildRainSchedule(seed, cfg, items), schedule);
+      assert.ok(schedule.drops.length >= 8, `${s.slug}: hanya ${schedule.drops.length} kata`);
+      for (const a of schedule.drops) {
+        assert.ok(a.t + a.life <= schedule.durationMs);
+        for (const b of schedule.drops) if (b.id > a.id && b.t <= a.t + a.life) assert.notEqual(a.text[0], b.text[0], `${s.slug}: ${a.text}/${b.text}`);
+      }
+      const log: KeyLog = [];
+      let t = 0;
+      for (const d of schedule.drops) {
+        t = Math.max(t, d.t + 300);
+        for (const c of d.text) log.push([c, (t += speed[cfg.pace])]);
+      }
+      const st = replayRain(schedule, cfg, log);
+      const res = rainResult(schedule, st);
+      assert.equal(res.stars, 3, `${s.slug} seed ${seed}: ${res.correct}/${res.total}`);
+      assert.ok(rainEnd(schedule, st) <= schedule.durationMs);
+
+      const idle = replayRain(schedule, cfg, []);
+      assert.equal(idle.leaked.size, cfg.hearts);
+      assert.equal(rainResult(schedule, idle).stars, 0);
+      const alphabet = 'abcdefghijklmnopqrstuvwxyz';
+      const mash: KeyLog = Array.from({ length: Math.floor(schedule.durationMs / 50) }, (_, i) => [alphabet[i % 26], i * 50]);
+      assert.ok(rainResult(schedule, replayRain(schedule, cfg, mash)).stars <= 1, `${s.slug}: asal tekan`);
+    }
+  }
+  const cfg: TypingRainConfig = { source: 'WORDS', durationSec: 30, pace: 'slow', hearts: 3 };
+  const schedule = { durationMs: 30000, drops: [{ id: 0, t: 0, life: 9000, x: 0.5, text: 'apel' }, { id: 1, t: 0, life: 9000, x: 0.2, text: 'es' }] };
+  const st = replayRain(schedule, cfg, [['a', 100], ['e', 200], [RELEASE_KEY, 300], ['e', 400], ['s', 500]]);
+  assert.deepEqual([...st.cleared.keys(), st.wrong], [1, 1], 'Backspace melepas kata');
+});
+
+test('Jago Mouse: sasaran di dalam arena, main tepat = ★★★, aksi salah/meleset dihitung', () => {
+  for (const { s, config } of validated.filter((v) => v.s.engine === 'MOUSE_SKILL')) {
+    const cfg = config as MouseConfig;
+    for (let seed = 1; seed <= 50; seed++) {
+      const tasks = buildMouseTasks(seed, cfg);
+      assert.deepEqual(buildMouseTasks(seed, cfg), tasks);
+      assert.equal(tasks.length, cfg.rounds);
+      assert.deepEqual(new Set(tasks.map((t) => t.kind)), new Set(cfg.tasks), `${s.slug}: semua gerakan muncul`);
+      for (const t of tasks) {
+        const r = MOUSE_RADIUS[cfg.size];
+        assert.ok(t.x - r >= 0 && t.x + r <= 1 && t.y - r * (4 / 3) >= 0 && t.y + r * (4 / 3) <= 1, `${s.slug}: sasaran keluar arena`);
+        if (t.to) assert.ok(mouseDistance(t.x, t.y, t.to.x, t.to.y) > r + DROP_RADIUS, `${s.slug}: tujuan seret menimpa benda`);
+      }
+      const step = cfg.avgSec[1] * 900;
+      const code = { CLICK: 'C', DOUBLE: 'D', RIGHT: 'R' } as const;
+      const perfect = tasks.map((t, i): MouseAct => (t.kind === 'DRAG' ? ['G', (i + 1) * step, t.x, t.y, t.to!.x, t.to!.y] : [code[t.kind], (i + 1) * step, t.x, t.y]));
+      assert.ok(validMouseLog(perfect));
+      assert.equal(mouseResult(tasks, cfg, replayMouse(tasks, cfg, perfect)!).stars, 3, s.slug);
+      const missed: MouseAct = [tasks[0].kind === 'CLICK' ? 'R' : 'C', 1, tasks[0].x, tasks[0].y];
+      assert.equal(replayMouse(tasks, cfg, [missed, ...perfect])!.misses, 1, 'jenis klik salah = meleset');
+      assert.equal(replayMouse(tasks, cfg, perfect.slice(1)), null);
+      assert.equal(replayMouse(tasks, cfg, [...perfect, missed]), null);
+    }
+  }
+  assert.equal(validMouseLog([['C', 1, 0.5]]), false);
+  assert.equal(validMouseLog([['C', 1, NaN, 0.5]]), false);
+  assert.equal(validMouseLog([['Z', 1, 0.5, 0.5]]), false);
 });
 
 console.log(`\n${passed} uji lolos.`);
