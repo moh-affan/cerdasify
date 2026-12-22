@@ -198,6 +198,9 @@ Buka **Bermain** dari beranda atau Pustaka Belajar. Game tampil sesuai kelas (Fa
 | 🧺 **Tangkap Benda** *(Arcade)* | Seret keranjang (atau tombol ◀ ▶ / panah) untuk menangkap benda yang sesuai aturan. Menangkap benda yang salah mengurangi nyawa ❤️. |
 | 🏃 **Lari Jawaban** *(Arcade)* | Baca soal (atau dengarkan kata), lalu pindah ke jalur berisi jawaban benar sebelum gerbang sampai. Ketuk jalur, geser, atau tekan panah/1-2-3. Lari makin cepat. |
 | 🏰 **Jaga Benteng** *(Arcade)* | Ketik jawaban soal di atas robot lalu tekan ✓ untuk menghentikannya sebelum sampai ke benteng. Di akhir gelombang datang robot BOS dengan soal cerita. |
+| 🌧️ **Hujan Kata** *(Arcade)* | Ketik kata yang jatuh sebelum menyentuh tanah. Huruf pertama memilih katanya; Backspace (⌫) melepas kata yang salah pilih. |
+| ⌨️ **Ketik Cepat** | Ketik huruf yang menyala dengan jari sesuai petunjuk. Huruf salah harus diulang. Di akhir tampil huruf/menit, ketepatan, dan tombol yang perlu dilatih. Mulai dari "1. Rumah Jari", lalu kata dan kalimat bahasa Indonesia/Inggris. Paling baik dengan keyboard fisik; di ponsel ketuk papan ketik layar. |
+| 🖱️ **Jago Mouse** | Ikuti perintah klik, klik dua kali, klik kanan, atau seret. Di layar sentuh: ketuk, ketuk dua kali, tekan lama, atau seret. |
 
 - **Tantangan Hari Ini** menampilkan dek kosakata yang perlu diulang atau game yang belum pernah dimainkan.
 - Di akhir bacaan bahasa Inggris yang punya kosakata bergambar ada tombol **Main Kartu Kembar** dengan kosakata bacaan itu.
@@ -315,6 +318,7 @@ Jika Anda memiliki ratusan butir soal atau daftar ratusan siswa dari berkas spre
    - Kosakata/Kartu kata: `cat | kucing | 🐱`
    - Kartu pasangan bebas: `Luas persegi | s × s`
    - TTS: `PRIMA | Bilangan yang tepat memiliki dua faktor` (tata letak grid dibuat otomatis; kata yang tidak bisa disilangkan dilaporkan sebagai peringatan).
+   - Kalimat Ketik Cepat (mode TEXT): `The sun is hot. | Matahari itu panas.`
 5. Periksa ulang arti, emoji, dan petunjuk sebelum menerbitkan; gunakan **Coba main** untuk menguji.
 6. Minta pengembang menjalankan `npm run games:export` lalu commit agar perubahan tidak hilang saat seeding ulang.
 

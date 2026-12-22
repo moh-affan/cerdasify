@@ -100,7 +100,7 @@ export const FloatingScratchButton: React.FC = () => {
           ? 'Tutup kertas coretan'
           : 'Buka kertas coretan (bisa digeser ke mana saja)'
       }
-      className={`fixed z-40 select-none print:hidden flex items-center gap-2 rounded-full border shadow-xl transition-all duration-200 cursor-pointer touch-none active:scale-95 ${
+      className={`[body:has([data-computer-game])_&]:hidden fixed z-40 select-none print:hidden flex items-center gap-2 rounded-full border shadow-xl transition-all duration-200 cursor-pointer touch-none active:scale-95 ${
         isDragging ? 'opacity-90 scale-105 shadow-2xl' : ''
       } ${
         isOpen

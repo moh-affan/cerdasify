@@ -7,14 +7,20 @@ export const GAME_ENGINES = [
   'CROSSWORD',
   'VOCAB_PICTURE',
   'QURAN_AYAT',
+  // Keterampilan komputer
+  'TYPING',
+  'MOUSE_SKILL',
   // Arcade
   'BALLOON_POP',
   'CATCHER',
   'LANE_RUNNER',
   'TOWER_DEFENSE',
+  'TYPING_RAIN',
 ] as const;
 
-export const ARCADE_ENGINES: readonly GameEngine[] = ['BALLOON_POP', 'CATCHER', 'LANE_RUNNER', 'TOWER_DEFENSE'];
+export const ARCADE_ENGINES: readonly GameEngine[] = ['BALLOON_POP', 'CATCHER', 'LANE_RUNNER', 'TOWER_DEFENSE', 'TYPING_RAIN'];
+/** Game yang memakai papan ketik / arena mouse penuh. */
+export const COMPUTER_ENGINES: readonly GameEngine[] = ['TYPING', 'TYPING_RAIN', 'MOUSE_SKILL'];
 export type GameEngine = (typeof GAME_ENGINES)[number];
 
 export const isGameEngine = (v: unknown): v is GameEngine =>
@@ -75,6 +81,24 @@ export const ENGINE_INFO: Record<GameEngine, { label: string; emoji: string; how
       'Semakin tinggi level, cakupan surat makin luas dan tantangan makin seru!',
     ],
   },
+  TYPING: {
+    label: 'Ketik Cepat',
+    emoji: '⌨️',
+    howTo: [
+      'Letakkan telunjuk kiri di F dan telunjuk kanan di J.',
+      'Ketik huruf yang menyala. Warna tombol menunjukkan jari yang dipakai.',
+      'Utamakan ketepatan dulu, kecepatan akan menyusul!',
+    ],
+  },
+  MOUSE_SKILL: {
+    label: 'Jago Mouse',
+    emoji: '🖱️',
+    howTo: [
+      'Baca perintah di atas: klik, klik dua kali, klik kanan, atau seret.',
+      'Arahkan mouse ke gambar, lalu lakukan perintahnya.',
+      'Tanpa mouse? Ketuk, ketuk dua kali, tekan lama, atau seret dengan jari.',
+    ],
+  },
   BALLOON_POP: {
     label: 'Balon Hitung',
     emoji: '🎈',
@@ -109,6 +133,15 @@ export const ENGINE_INFO: Record<GameEngine, { label: string; emoji: string; how
       'Robot pembawa soal berjalan menuju benteng.',
       'Ketik jawaban soal untuk menghentikan robotnya.',
       'Di akhir gelombang datang robot BOS dengan soal cerita!',
+    ],
+  },
+  TYPING_RAIN: {
+    label: 'Hujan Kata',
+    emoji: '🌧️',
+    howTo: [
+      'Kata berjatuhan dari langit. Ketik sebelum menyentuh tanah!',
+      'Huruf pertama memilih katanya, lalu selesaikan sampai habis.',
+      'Salah pilih kata? Tekan Backspace (⌫) untuk melepasnya.',
     ],
   },
 };
@@ -218,7 +251,54 @@ export interface QuranAyatConfig {
   nextSlug?: string;
 }
 
+export const TYPING_MODES = ['KEYS', 'WORDS', 'TEXT'] as const;
+
+export interface TypingConfig {
+  /** KEYS = rangkaian huruf dari `keys`; WORDS = kata bergambar; TEXT = kalimat (huruf besar & tanda baca dinilai) */
+  mode: (typeof TYPING_MODES)[number];
+  /** Bahasa isi (untuk pengucapan kata) */
+  lang: 'id' | 'en';
+  /** Jumlah rangkaian/kata/kalimat per permainan */
+  rounds: number;
+  keys?: string;
+  groupLen?: number;
+  /** Karakter per menit minimal untuk ★★ dan ★★★ */
+  targetCpm: [number, number];
+  /** Tampilkan petunjuk jari */
+  showFinger?: boolean;
+  /** Ucapkan kata setelah selesai diketik */
+  speak?: boolean;
+}
+
+/** Satu kalimat latihan mengetik. */
+export interface TypingText {
+  text: string;
+  note?: string;
+}
+
+export interface TypingRainConfig {
+  source: 'KEYS' | 'WORDS';
+  keys?: string;
+  durationSec: number;
+  pace: 'slow' | 'normal' | 'fast';
+  hearts: number;
+}
+
+export const MOUSE_TASKS = ['CLICK', 'DOUBLE', 'RIGHT', 'DRAG'] as const;
+export type MouseTaskKind = (typeof MOUSE_TASKS)[number];
+
+export interface MouseConfig {
+  tasks: MouseTaskKind[];
+  rounds: number;
+  size: 'big' | 'medium' | 'small';
+  /** Rata-rata detik per tugas maksimal untuk ★★ dan ★★★ */
+  avgSec: [number, number];
+}
+
 export type GameConfig =
+  | TypingConfig
+  | TypingRainConfig
+  | MouseConfig
   | MathSprintConfig
   | MemoryConfig
   | CrossMathConfig

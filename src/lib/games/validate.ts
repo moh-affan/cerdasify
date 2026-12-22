@@ -3,9 +3,12 @@
 
 import { buildCrosswordLayout, normalizeAnswer } from './crossword';
 import type { ArcadeMath, ArcadeRule, DefenseConfig, FallingConfig, RunnerConfig } from './arcade';
+import { isTypeable, keyInfo } from './typing';
 import {
+  MOUSE_TASKS,
   OPS,
   QURAN_AYAT_MODES,
+  TYPING_MODES,
   VOCAB_MODES,
   type CrossMathConfig,
   type CrosswordConfig,
@@ -16,8 +19,12 @@ import {
   type GameEngine,
   type MathSprintConfig,
   type MemoryConfig,
+  type MouseConfig,
   type Op,
   type QuranAyatConfig,
+  type TypingConfig,
+  type TypingRainConfig,
+  type TypingText,
   type VocabCard,
   type VocabConfig,
 } from './types';
@@ -65,6 +72,32 @@ function vocabCards(items: unknown, min: number): VocabCard[] {
   }
   if (cards.length < min) throw new GameDataError(`Minimal ${min} kata`);
   return cards;
+}
+
+/** Kumpulan tombol untuk latihan huruf: tanpa Shift, tanpa duplikat. */
+function typingKeys(o: Obj, min: number): string {
+  const v = o.keys;
+  if (typeof v !== 'string' || v.length < min || new Set(v).size !== v.length || v.includes(' ') || ![...v].every((ch) => keyInfo(ch)?.shift === false)) {
+    throw new GameDataError(`config.keys harus berisi minimal ${min} tombol berbeda (huruf kecil, angka, atau ; ' , . / -)`);
+  }
+  return v;
+}
+
+/** Kata untuk mode mengetik: satu kata huruf a–z agar bisa diketik di papan ketik layar. */
+function typingWords(items: unknown, min: number, maxLen: number): VocabCard[] {
+  const cards = vocabCards(items, min);
+  const bad = cards.filter((w) => !/^[a-z]+$/i.test(w.word) || w.word.length > maxLen).map((w) => w.word);
+  if (bad.length) throw new GameDataError(`Kata harus satu kata huruf a–z, maks. ${maxLen} huruf: ${bad.join(', ')}`);
+  return cards;
+}
+
+/** Dua ambang bintang (★★, ★★★). */
+function pair(o: Obj, k: string, min: number, max: number, order: 'naik' | 'turun'): [number, number] {
+  const v = o[k];
+  if (!Array.isArray(v) || v.length !== 2 || !v.every((n) => typeof n === 'number' && Number.isFinite(n) && n >= min && n <= max) || (order === 'naik' ? v[0] > v[1] : v[0] < v[1])) {
+    throw new GameDataError(`config.${k} harus [★★, ★★★] berisi angka ${min}–${max} dan ${order}`);
+  }
+  return [v[0], v[1]];
 }
 
 function arcadeMath(raw: unknown, allowTiu = true): ArcadeMath {
@@ -267,6 +300,57 @@ export function validateGameData(engine: GameEngine, rawConfig: unknown, rawItem
         startLife,
         minLife: int(c, 'minLife', 4000, startLife, Math.min(9000, startLife)),
         math: arcadeMath(c.math),
+      };
+      return { config, items: null, warnings };
+    }
+    case 'TYPING': {
+      const mode = oneOf(c, 'mode', TYPING_MODES, 'WORDS');
+      const config: TypingConfig = {
+        mode,
+        lang: oneOf(c, 'lang', ['id', 'en'] as const, 'id'),
+        rounds: int(c, 'rounds', 1, 40, 10),
+        ...(mode === 'KEYS' ? { keys: typingKeys(c, 2), groupLen: int(c, 'groupLen', 2, 8, 4) } : {}),
+        targetCpm: pair(c, 'targetCpm', 1, 600, 'naik'),
+        ...(c.showFinger ? { showFinger: true } : {}),
+        ...(c.speak && mode === 'WORDS' ? { speak: true } : {}),
+      };
+      if (mode === 'KEYS') return { config, items: null, warnings };
+      if (mode === 'WORDS') return { config, items: typingWords(rawItems, config.rounds, 20), warnings };
+      if (!Array.isArray(rawItems) || rawItems.length < config.rounds) throw new GameDataError(`Minimal ${config.rounds} kalimat (sesuai rounds)`);
+      const items: TypingText[] = rawItems.map((x, i) => {
+        const text = isObj(x) && typeof x.text === 'string' ? x.text.trim() : '';
+        if (!isTypeable(text) || text.includes('  ') || text.length > 200) {
+          throw new GameDataError(`Kalimat #${i + 1}: 1–200 karakter; hanya huruf, angka, spasi tunggal, dan tanda baca . , ; : ' " ? ! / - ( )`);
+        }
+        return { text, ...(isObj(x) && typeof x.note === 'string' && x.note.trim() ? { note: x.note.trim() } : {}) };
+      });
+      if (new Set(items.map((t) => t.text)).size !== items.length) throw new GameDataError('Ada kalimat ganda');
+      return { config, items, warnings };
+    }
+    case 'TYPING_RAIN': {
+      const source = oneOf(c, 'source', ['KEYS', 'WORDS'] as const, 'WORDS');
+      const config: TypingRainConfig = {
+        source,
+        ...(source === 'KEYS' ? { keys: typingKeys(c, 6) } : {}),
+        durationSec: int(c, 'durationSec', 30, 180, 75),
+        pace: oneOf(c, 'pace', ['slow', 'normal', 'fast'] as const, 'normal'),
+        hearts: int(c, 'hearts', 1, 10, 5),
+      };
+      if (source === 'KEYS') return { config, items: null, warnings };
+      const items = typingWords(rawItems, 8, 10);
+      if (new Set(items.map((w) => w.word[0].toLowerCase())).size < 6) throw new GameDataError('Kata Hujan Kata butuh minimal 6 huruf awal yang berbeda');
+      return { config, items, warnings };
+    }
+    case 'MOUSE_SKILL': {
+      const tasks = c.tasks;
+      if (!Array.isArray(tasks) || !tasks.length || new Set(tasks).size !== tasks.length || !tasks.every((t) => (MOUSE_TASKS as readonly unknown[]).includes(t))) {
+        throw new GameDataError(`config.tasks harus berisi (tanpa duplikat): ${MOUSE_TASKS.join(', ')}`);
+      }
+      const config: MouseConfig = {
+        tasks: tasks as MouseConfig['tasks'],
+        rounds: int(c, 'rounds', 4, 40, 12),
+        size: oneOf(c, 'size', ['big', 'medium', 'small'] as const, 'medium'),
+        avgSec: pair(c, 'avgSec', 0.5, 30, 'turun'),
       };
       return { config, items: null, warnings };
     }

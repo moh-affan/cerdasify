@@ -103,6 +103,7 @@ export const db = drizzle(client, { schema });
 - Jawaban **TTS Kata** tidak boleh dikirim ke browser (pakai `publicCrossword()`; cek/bantuan lewat `/api/games/crossword`).
 - Ramah anak: tanpa papan peringkat publik, tanpa skor minus, papan ditutup saat jeda, batas `users.daily_game_minutes` dari orang tua wajib dihormati di `start`.
 - **Arcade** (`src/lib/games/arcade.ts`): jadwal benda wajib deterministik dan tidak bergantung pada aksi pemain; klien menampilkan hasil dari fungsi replay yang sama dengan server. Jangan menambah keacakan berbasis `Math.random()` atau waktu nyata di engine game.
+- **Mengetik & mouse** (`src/lib/games/typing.ts`, `mouse.ts`): log berisi tombol/koordinat mentah, server yang menentukan benar/meleset. Isi mengetik hanya boleh memakai karakter di `keyInfo()`; kata `WORDS` satu kata a–z. Set-nya di `src/db/seed-data/games/computer.ts`. Papan ketik layar wajib tetap bisa dipakai di ponsel 360px.
 - Konten set di `src/db/seed-data/games/` + `npm run seed:games`; dek kosakata wajib dikurasi manual (emoji jelas, satu kata a–z). Set yang diedit admin disimpan lewat `npm run games:export` (`admin-overrides.json`). Jalankan `npm run test:games` setelah mengubah logika game.
 
 ---

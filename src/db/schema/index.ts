@@ -249,6 +249,9 @@ export const gameSets = pgTable('game_sets', {
       'CATCHER',
       'LANE_RUNNER',
       'TOWER_DEFENSE',
+      'TYPING',
+      'MOUSE_SKILL',
+      'TYPING_RAIN',
     ],
   }).notNull(),
   subjectId: text('subject_id')
